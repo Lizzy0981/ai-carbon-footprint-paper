@@ -8,7 +8,7 @@
 [![Models](https://img.shields.io/badge/Modelos_Analizados-30%2B-orange?style=for-the-badge&logo=openai)](es/resultados.html)
 [![References](https://img.shields.io/badge/Referencias-47_verificadas-success?style=for-the-badge&logo=googlescholar)](es/referencias.html)
 [![Languages](https://img.shields.io/badge/Paper-14_idiomas-purple?style=for-the-badge&logo=googletranslate)](#-idiomas--languages)
-[![License](https://img.shields.io/badge/Licencia-CC_BY_4.0-yellow?style=for-the-badge&logo=creativecommons)](LICENSE)
+[![License](https://img.shields.io/badge/Licencia-CC_BY--NC_4.0-yellow?style=for-the-badge&logo=creativecommons)](LICENSE)
 
 Marco científico integral que cuantifica el impacto ambiental de los modelos de inteligencia artificial en **cinco dimensiones**: carbono, agua, residuos electrónicos, minerales críticos y biodiversidad — con **validación empírica** (R²=0.89, error <6% vs. datos oficiales) y una **calculadora pública interactiva** con 3 módulos, disponible en 14 idiomas.
 
@@ -45,12 +45,12 @@ También disponible en 12 idiomas adicionales — ver la tabla completa en [🌍
 
 ## 🌍 Idiomas / Languages
 
-Este paper está disponible en **14 idiomas completos**, con estructura idéntica (13 secciones cada uno) y navegación cruzada entre todos ellos. Español e inglés son las **ediciones originales validadas**; las 12 restantes son traducciones con nota de traducción visible en cada página.
+Este paper está disponible en **14 idiomas completos**, con estructura idéntica (13 secciones cada uno) y navegación cruzada entre todos ellos. Las 12 traducciones llevan una nota de traducción visible en cada página.
 
 | Idioma | Carpeta | Estado |
 |--------|---------|--------|
 | 🇪🇸 Español | [`/es`](es/) | ✅ Original — 13 secciones |
-| 🇺🇸 English | [`/en`](en/) | ✅ Original validado — 13 secciones |
+| 🇺🇸 English | [`/en`](en/) | ✅ Completo — 13 secciones |
 | 🇫🇷 Français | [`/fr`](fr/) | ✅ Traducción — 13 secciones |
 | 🇵🇹 Português | [`/pt`](pt/) | ✅ Traducción — 13 secciones |
 | 🇩🇪 Deutsch | [`/de`](de/) | ✅ Traducción — 13 secciones |
@@ -73,7 +73,7 @@ Este paper está disponible en **14 idiomas completos**, con estructura idéntic
 ## ✨ Contenido del Paper
 
 ### 📐 **13 Secciones Científicas**
-- 🎓 **Portada** — autora, versión, licencia CC BY 4.0, código QR de acceso
+- 🎓 **Portada** — autora, versión, licencia CC BY-NC 4.0, código QR de acceso
 - 📋 **Tabla de Contenidos** — navegación completa con estadísticas
 - 📝 **Resumen / Abstract** — bilingüe ES–EN, hallazgos clave
 - 🌐 **Introducción** — cronología científica 2019–2025, objetivos del estudio
@@ -143,7 +143,7 @@ Agua (L)  = Energía (kWh) × 1.8 L/kWh    [Li et al., UC Riverside, 2023]
 📂 ai-carbon-footprint-paper/
 ├── 📄 CITATION.cff                   # 🌟 Citación académica (APA/BibTeX vía GitHub)
 ├── 📄 README.md                      # 📖 Este documento
-├── 📄 LICENSE                        # ⚖️ CC BY 4.0
+├── 📄 LICENSE                        # ⚖️ CC BY-NC 4.0
 ├── 📄 index.html                     # 🌍 Selector de idioma con detección automática
 │
 ├── 📂 es/                            # 🇪🇸 Paper completo en español — ORIGINAL
@@ -161,7 +161,7 @@ Agua (L)  = Energía (kWh) × 1.8 L/kWh    [Li et al., UC Riverside, 2023]
 │   ├── conclusiones.html
 │   └── referencias.html
 │
-├── 📂 en/                            # 🇺🇸 Full paper in English — ORIGINAL VALIDADO
+├── 📂 en/                            # 🇺🇸 Full paper in English
 ├── 📂 fr/                            # 🇫🇷 Paper complet en français
 ├── 📂 pt/                            # 🇵🇹 Artigo completo em português
 ├── 📂 de/                            # 🇩🇪 Vollständiges Paper auf Deutsch
@@ -207,7 +207,7 @@ Este repositorio incluye un archivo [`CITATION.cff`](CITATION.cff) — GitHub ge
 
 **Formato de cita sugerido:**
 
-> Díaz Familia, E. (2026). *Scientific Methodology for Measuring the Carbon Footprint of Artificial Intelligence Models* (Versión 1.1.0). Investigación Independiente. Licencia CC BY 4.0.
+> Díaz Familia, E. (2026). *Scientific Methodology for Measuring the Carbon Footprint of Artificial Intelligence Models* (Versión 1.1.0). Investigación Independiente. Licencia CC BY-NC 4.0.
 > ORCID: [0009-0009-0274-5624](https://orcid.org/0009-0009-0274-5624)
 > https://lizzy0981.github.io/ai-carbon-footprint-paper/
 
@@ -327,6 +327,6 @@ Este trabajo se construye sobre la investigación fundacional de:
 🌍 │           14 LANGUAGES · ES/EN ORIGINALS — 13 SECTIONS EACH      │ 🌍
 📊 │            30+ MODELS ANALYZED · 47 VERIFIED REFERENCES         │ 📊
 💧 │        5 DIMENSIONS — CARBON · WATER · E-WASTE · MINERALS       │ 💧
-🆔 │             ORCID 0009-0009-0274-5624 · CC BY 4.0               │ 🆔
+🆔 │             ORCID 0009-0009-0274-5624 · CC BY-NC 4.0            │ 🆔
 ✨ └──────────────────────────────────────────────────────────────────┘ ✨
 ```
