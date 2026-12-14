@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!--
+  Archivo: viewer.html
+  Autora: Elizabeth Díaz Familia
+  Licencia: CC BY-NC 4.0
+  Descripción: Visor de PDF con Adobe PDF Embed API (descarga e impresión incluidas).
+  Uso: viewer.html?lang=es            -> paper completo en el idioma indicado
+       viewer.html?doc=nombre&lang=es -> assets/pdf/<nombre>-<lang>.pdf (otros documentos)
+  Sin parámetro lang usa el idioma del navegador (14 idiomas, español por defecto).
+-->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paper — Elizabeth Díaz Familia</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<style>
+  html,body{margin:0;height:100%;background:#0f0c29;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;}
+  #adobe-dc-view{height:100%;width:100%;}
+  #fallback{display:none;position:fixed;inset:0;align-items:center;justify-content:center;flex-direction:column;gap:16px;color:#fff;text-align:center;padding:24px;}
+  #fallback a{color:#0f0c29;background:#00f2fe;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700;}
+</style>
+</head>
+<body>
+<div id="adobe-dc-view"></div>
+<div id="fallback"><p id="fb-text">Abrir el PDF</p><a id="fb-link" href="#">PDF</a></div>
+<script src="https://acrobatservices.adobe.com/view-sdk/viewer.js"></script>
+<script>
+(function(){
+  var CLIENT_ID = '84bc2fd6a3314196a9f21e7656e5016c'; // Client ID público de Adobe, ligado al dominio lizzy0981.github.io
+  var LANGS = ['es','en','fr','pt','de','it','ru','tr','ar','he','ja','ko','zh','id'];
+  var q = new URLSearchParams(location.search);
+  var lang = (q.get('lang') || '').toLowerCase();
+  if (LANGS.indexOf(lang) === -1) {
+    var nav = (navigator.language || 'es').slice(0,2).toLowerCase();
+    lang = LANGS.indexOf(nav) !== -1 ? nav : 'es';
+  }
+  var doc = (q.get('doc') || 'paper-completo').replace(/[^a-z0-9_-]/gi,'');
+  var rel = 'assets/pdf/' + doc + '-' + lang + '.pdf';
+  var url = new URL(rel, location.href).href;
+  var names = {es:'Metodología Científica para Medición de Huella de Carbono en Modelos de IA',en:'Scientific Methodology for Measuring the Carbon Footprint of AI Models'};
+  var fileName = (names[lang] || names.en) + ' — Elizabeth Díaz Familia.pdf';
+  document.documentElement.lang = lang;
+  document.title = names[lang] || names.en;
+  function fallback(){
+    document.getElementById('adobe-dc-view').style.display='none';
+    var f=document.getElementById('fallback'); f.style.display='flex';
+    var a=document.getElementById('fb-link'); a.href=url; a.textContent='PDF ('+lang.toUpperCase()+')';
+  }
+  function start(){
+    try{
+      var view = new AdobeDC.View({clientId: CLIENT_ID, divId: 'adobe-dc-view'});
+      view.previewFile({content:{location:{url:url}}, metaData:{fileName:fileName}},
+        {embedMode:'FULL_WINDOW', defaultViewMode:'FIT_PAGE', showDownloadPDF:true, showPrintPDF:true, showAnnotationTools:false, locale: lang==='zh'?'zh-CN':lang});
+    }catch(e){ fallback(); }
+  }
+  if (window.AdobeDC) start();
+  else {
+    document.addEventListener('adobe_dc_view_sdk.ready', start);
+    setTimeout(function(){ if(!window.AdobeDC) fallback(); }, 6000);
+  }
+})();
+</script>
+</body>
+</html>

@@ -12,6 +12,8 @@
 
 Marco científico integral que cuantifica el impacto ambiental de los modelos de inteligencia artificial en **cinco dimensiones**: carbono, agua, residuos electrónicos, minerales críticos y biodiversidad — con **validación empírica** (R²=0.56, fórmula reproduce 12 cifras oficiales con error medio 0.09 %) y una **calculadora pública interactiva** con 3 módulos, disponible en 14 idiomas.
 
+📥 **Leer o descargar el paper completo (PDF, visor de Adobe Acrobat, 14 idiomas):** https://lizzy0981.github.io/ai-carbon-footprint-paper/viewer.html — se abre en el idioma del navegador; añade `?lang=es`, `?lang=en`, etc. para elegir uno.
+
 *A comprehensive scientific framework quantifying the environmental impact of AI models across five dimensions: carbon, water, e-waste, critical minerals, and biodiversity — with empirical validation and a public interactive calculator available in 14 languages.*
 
 ---

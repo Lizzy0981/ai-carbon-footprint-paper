@@ -36,12 +36,12 @@
   var SUFFIX = detectSuffix();
   var SECTIONS = BASE_SECTIONS.map(function (name) { return name + SUFFIX + '.html'; });
 
-  // PDF completo ya generado: se abre en el visor del navegador (con botón de descarga).
+  // PDF completo ya generado: se abre en el visor de Adobe Acrobat (viewer.html) con descarga e impresión.
   var LANGS = ['es','en','fr','pt','de','it','ru','tr','ar','he','ja','ko','zh','id'];
   window.downloadFullPaper = function () {
     var m = window.location.pathname.match(/\/([a-z]{2})\/[^\/]*$/);
     if (m && LANGS.indexOf(m[1]) !== -1) {
-      window.open('../assets/pdf/paper-completo-' + m[1] + '.pdf', '_blank', 'noopener');
+      window.open('../viewer.html?lang=' + m[1], '_blank', 'noopener');
       return;
     }
     window.printFullPaper();
