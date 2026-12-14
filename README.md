@@ -105,12 +105,12 @@ Agua (L)  = Energía (kWh) × 1.8 L/kWh    [Li et al., UC Riverside, 2023]
 📈 Correlación (R²):        0.56  (p < 0.001, 27 modelos con CO₂ publicado; 0.74 en modelos densos)
 🎯 Error promedio:          0.09 % (máx. 0.45 %) al reproducir 12 cifras oficiales con sus insumos publicados
 🤖 Modelos analizados:      27   (LLMs, visión, especializados)
-🌍 Validado contra:         Google, Microsoft, Meta AI reports
+🌍 Validado con:           cifras publicadas por Meta, Google, Patterson et al., BigScience y BigCode
 ```
 
 ### 🔍 **Hallazgos Principales**
 ```
-🔴 GPT-4 vs Claude Sonnet:  100× diferencia en CO₂ (1.82M kg vs 18,200 kg)
+🔴 Llama 2 70B vs 7B:      ×9.3 de CO₂ con 10× más parámetros (291,420 kg vs 31,220 kg)
 🌍 Variación geográfica:    90× — Islandia (0.012) vs Polonia (1.085 kg CO₂/kWh)
 💧 Entrenamiento GPT-3:     700,000 litros de agua dulce evaporada
 🗑️ E-waste proyectado 2030: 1.2–5 millones de toneladas métricas

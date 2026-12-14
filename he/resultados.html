@@ -131,8 +131,8 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
 
   <div class="key-findings">
     <div class="kf a"><span class="kf-val">R²=0.56</span><div class="kf-label">מתאם פרמטרים ל-CO₂</div><div class="kf-note">p&lt;0.001 — מובהק סטטיסטית</div></div>
-    <div class="kf b"><span class="kf-val">×100</span><div class="kf-label">הפרש GPT-4 לעומת Claude</div><div class="kf-note">אותה משימה, השפעה שונה בתכלית</div></div>
-    <div class="kf c"><span class="kf-val">1,820,000</span><div class="kf-label">ק"ג CO₂ — אימון GPT-4</div><div class="kf-note">≈ 400 מכוניות לאורך כל חייהן</div></div>
+    <div class="kf b"><span class="kf-val">×9.3</span><div class="kf-label">Llama 2: 70B לעומת 7B</div><div class="kf-note">פי 10 יותר פרמטרים, פי 9.3 יותר CO₂ (Touvron et al., 2023b)</div></div>
+    <div class="kf c"><span class="kf-val">1,900,000</span><div class="kf-label">ק"ג CO₂ — Llama 3 70B, אימון</div><div class="kf-note">≈ 33 מכוניות לאורך כל חיי השירות שלהן (Strubell et al., 2019)</div></div>
     <div class="kf d"><span class="kf-val">90%</span><div class="kf-label">שונות מקסימלית לפי גיאוגרפיה</div><div class="kf-note">איסלנד לעומת פולין — אותו מודל, השפעה שונה מאוד</div></div>
   </div>
 
@@ -177,13 +177,13 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p class="body-text">כאשר מאמנים את אותו מודל GPT-3 (175 מיליארד) עם אותה תשתית אך במיקומים גיאוגרפיים שונים, טביעת הרגל הפחמנית משתנה באופן דרמטי — עד פי 90 בין התרחיש היעיל ביותר לפחות היעיל.</p>
 
   <div class="geo-grid">
-    <div class="geo-card clean"><div class="geo-title">🇮🇸 איסלנד</div><span class="geo-val">28,800 ק"ג</span><p class="geo-note">100% גיאותרמי · C_factor: 0.012 ק"ג/קוט"ש</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇳🇴 נורווגיה</div><span class="geo-val">38,400 ק"ג</span><p class="geo-note">98% הידרואלקטרי · C_factor: 0.016 ק"ג/קוט"ש</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇫🇷 צרפת</div><span class="geo-val">79,200 ק"ג</span><p class="geo-note">70% גרעיני · C_factor: 0.033 ק"ג/קוט"ש</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 קליפורניה</div><span class="geo-val">558,000 ק"ג</span><p class="geo-note">תמהיל מתחדש · C_factor: 0.233 ק"ג/קוט"ש</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 ממוצע ארה"ב</div><span class="geo-val">926,400 ק"ג</span><p class="geo-note">ממוצע ארצי · C_factor: 0.386 ק"ג/קוט"ש</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇮🇳 הודו</div><span class="geo-val">1,519,200 ק"ג</span><p class="geo-note">תלות גבוהה בפחם · C_factor: 0.633 ק"ג/קוט"ש</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇵🇱 פולין</div><span class="geo-val">2,604,000 ק"ג</span><p class="geo-note">~70% פחם · C_factor: 1.085 ק"ג/קוט"ש</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇮🇸 איסלנד</div><span class="geo-val">15,444 ק"ג</span><p class="geo-note">100% גיאותרמי · C_factor: 0.012 ק"ג/קוט"ש</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇳🇴 נורווגיה</div><span class="geo-val">20,592 ק"ג</span><p class="geo-note">98% הידרואלקטרי · C_factor: 0.016 ק"ג/קוט"ש</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇫🇷 צרפת</div><span class="geo-val">42,471 ק"ג</span><p class="geo-note">70% גרעיני · C_factor: 0.033 ק"ג/קוט"ש</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 קליפורניה</div><span class="geo-val">299,871 ק"ג</span><p class="geo-note">תמהיל מתחדש · C_factor: 0.233 ק"ג/קוט"ש</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 ממוצע ארה"ב</div><span class="geo-val">496,782 ק"ג</span><p class="geo-note">ממוצע ארצי · C_factor: 0.386 ק"ג/קוט"ש</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇮🇳 הודו</div><span class="geo-val">814,671 ק"ג</span><p class="geo-note">תלות גבוהה בפחם · C_factor: 0.633 ק"ג/קוט"ש</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇵🇱 פולין</div><span class="geo-val">1,396,395 ק"ג</span><p class="geo-note">~70% פחם · C_factor: 1.085 ק"ג/קוט"ש</p></div>
   </div>
 
   <div class="chart-box reveal-on-scroll">
@@ -263,7 +263,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
       labels:['🇮🇸 איסלנד','🇳🇴 נורווגיה','🇫🇷 צרפת','🇺🇸 קליפורניה','🇺🇸 ממוצע ארה"ב','🇮🇳 הודו','🇵🇱 פולין'],
       datasets:[{
         label:'kg CO₂',
-        data:[28800,38400,79200,558000,926400,1519200,2604000],
+        data:[15444,20592,42471,299871,496782,814671,1396395],
         backgroundColor:['#27ae60','#27ae60','#27ae60','#f39c12','#f39c12','#e74c3c','#e74c3c'],
         borderRadius:8,
       }]

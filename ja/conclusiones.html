@@ -181,7 +181,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
       <div class="conc-body">
         <div class="conc-title">モデルの規模は炭素排出量の最も信頼できる予測因子である</div>
         <p class="conc-text">公開されているトレーニング用CO₂データを用いた27のモデルの分析によると、パラメータ数とCO₂排出量との間に統計的に有意な相関関係（R²=0.56、p&lt;0.001；高密度モデルではR²=0.74）が認められ、これはべき乗則に従っている。モデルの規模は、トレーニング用トークン数やデータセンターのカーボン強度と並んで、その初期の気候への影響を予測する重要な要因である。</p>
-        <span class="conc-data">R²=0.56 · p&lt;0.001 · 30以上のモデル</span>
+        <span class="conc-data">R²=0.56 · p&lt;0.001 · 27のモデル</span>
       </div>
     </li>
     <li class="conc-item">
@@ -195,9 +195,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <li class="conc-item">
       <div class="conc-num">C3</div>
       <div class="conc-body">
-        <div class="conc-title">効率的なモデルは影響の一部で同等の性能を達成する</div>
-        <p class="conc-text">同等のタスクにおけるGPT-4（1,820,000kg CO₂）とClaude Sonnet（18,200kg CO₂）のカーボンフットプリントの100倍の差は、環境効率が技術的な妥協ではなく設計上の選択であることを証明しています。DeepSeek-R1（2025年1月）は、約96%少ないリソースでGPT-4oに匹敵する性能を達成することで、この結論を裏付けました。</p>
-        <span class="conc-data">100倍の差 · 同等の機能</span>
+        <div class="conc-title">Llama 2：70B 対 7B</div>
+        <p class="conc-text">パラメータを7Bから70Bに変更すると、トレーニング時のCO₂排出量は9.3倍になります。データセンターの電力構成によって、地域ごとの変動は最大90%に達します。</p>
+        <span class="conc-data">×9.3の差 · 10倍のパラメータ</span>
       </div>
     </li>
     <li class="conc-item">
@@ -240,7 +240,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <div class="id-grid">
       <div class="id-cell"><span class="id-val" style="color:#a8b8f8">27</span><span class="id-label">分析モデル数</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0.56</span><span class="id-label">科学的相関</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#fca5a5">100×</span><span class="id-label">GPT-4対Claudeの差</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#fca5a5">×9.3</span><span class="id-label">Llama 2：70B 対 7B</span></div>
       <div class="id-cell"><span class="id-val" style="color:#67e8f9">70万L</span><span class="id-label">GPT-3学習の水</span></div>
       <div class="id-cell"><span class="id-val" style="color:#fdba74">120万〜500万トン</span><span class="id-label">2030年AI電子廃棄物</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">945 TWh</span><span class="id-label">2030年データセンターエネルギー</span></div>
@@ -260,8 +260,8 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="contrib-grid">
     <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">公開かつ再現可能な計算式</div><p class="contrib-text">各情報源が公表したデータを用いて、この計算式は12の公式数値を再現しており（平均誤差0.09％）、CC BY-NC 4.0の下で一般に公開されています。</p></div>
     <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">27モデルの一覧（出典付き）</div><p class="contrib-text">トレーニングに使用したCO₂量が公開されているAIモデルの比較表。LLM、ビジョンモデル、特化型モデルを含み、各数値の出典も記載されている。</p></div>
-    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">水への影響の統合</div><p class="contrib-text">2023〜2025年の検証済みデータを用いて、水への影響を炭素と同じ方法論的枠組みに初めて統合。</p></div>
-    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">5次元フレームワーク</div><p class="contrib-text">CO₂、水、電子廃棄物、鉱物、生物多様性を、各次元の実証的エビデンスとともに単一の科学的枠組みに統合した初の論文。</p></div>
+    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">水への影響の統合</div><p class="contrib-text">2023年から2025年までの検証済みデータに基づき、水影響と炭素影響を同一の方法論的枠組みに統合する。</p></div>
+    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">5次元フレームワーク</div><p class="contrib-text">CO₂、水、電子廃棄物、鉱物、生物多様性を、単一の首尾一貫した科学的枠組みに統合したもので、各側面について公表済みの出典が示されている。</p></div>
     <div class="contrib c5"><span class="contrib-icon">⚡</span><div class="contrib-title">インタラクティブ公開計算機 — 3モジュール</div><p class="contrib-text">https://lizzy0981.github.io/calculadora-huella-carbono-ia/ でアクセス可能なツール。学習、推論（Jeghamら2025年）、グリーンROI計算機の各モジュールを11言語で提供し、誰もがあらゆるAIモデルの環境的・経済的影響を推定できる。</p></div>
   </div>
 
@@ -323,10 +323,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   new Chart(document.getElementById('chartFinalSynthesis'), {
     type:'bar',
     data:{
-      labels:['GPT-4対Claude Sonnetの差（炭素）','地理的変動（アイスランド対ポーランド）'],
+      labels:['Llama 2：70B 対 7B','地理的変動（アイスランド対ポーランド）'],
       datasets:[{
         label:'差の係数（×）',
-        data:[100, 90],
+        data:[9.3, 90],
         backgroundColor:['#f87171','#c4b5fd'],
         borderRadius:10,
       }]

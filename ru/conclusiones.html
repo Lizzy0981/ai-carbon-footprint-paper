@@ -195,9 +195,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <li class="conc-item">
       <div class="conc-num">C3</div>
       <div class="conc-body">
-        <div class="conc-title">Эффективные модели достигают сопоставимой производительности с малой долей воздействия</div>
-        <p class="conc-text">Разница в 100× в углеродном следе между GPT-4 (1 820 000 кг CO₂) и Claude Sonnet (18 200 кг CO₂) для эквивалентных задач демонстрирует, что экологическая эффективность — это выбор дизайна, а не технический компромисс. DeepSeek-R1 (январь 2025) подтвердил этот вывод, достигнув производительности, сопоставимой с GPT-4o, при примерно 96% меньших ресурсах.</p>
-        <span class="conc-data">100× разницы · одинаковые функциональные возможности</span>
+        <div class="conc-title">Llama 2: 70B против 7B</div>
+        <p class="conc-text">Изменение параметров с 7B до 70B приводит к увеличению выбросов CO₂ при работе в 9,3 раза. Географические колебания могут достигать 90 % в зависимости от структуры электроснабжения центра обработки данных.</p>
+        <span class="conc-data">разница в 9,3 · в 10 раз больше параметров</span>
       </div>
     </li>
     <li class="conc-item">
@@ -240,7 +240,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <div class="id-grid">
       <div class="id-cell"><span class="id-val" style="color:#a8b8f8">27</span><span class="id-label">Проанализированных моделей</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0.56</span><span class="id-label">Научная корреляция</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#fca5a5">100×</span><span class="id-label">Разница GPT-4 vs Claude</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#fca5a5">×9.3</span><span class="id-label">Llama 2: 70B против 7B</span></div>
       <div class="id-cell"><span class="id-val" style="color:#67e8f9">700K л</span><span class="id-label">Вода обучения GPT-3</span></div>
       <div class="id-cell"><span class="id-val" style="color:#fdba74">1,2–5 Мт</span><span class="id-label">E-waste ИИ к 2030</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">945 ТВт·ч</span><span class="id-label">Энергия дата-центров 2030</span></div>
@@ -260,8 +260,8 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="contrib-grid">
     <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">Публичная и воспроизводимая формула</div><p class="contrib-text">На основе данных, опубликованных каждым источником, формула воспроизводит 12 официальных показателей (средняя погрешность 0,09 %) и находится в открытом доступе по лицензии CC BY-NC 4.0.</p></div>
     <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">Таблица из 27 моделей с библиографическими ссылками</div><p class="contrib-text">Сравнительная таблица моделей искусственного интеллекта с опубликованными данными об объёме обучения с использованием CO₂, включающая LLM, модели для обработки изображений и специализированные модели, с библиографической ссылкой на каждый показатель.</p></div>
-    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Интеграция водного воздействия</div><p class="contrib-text">Первая интеграция водного воздействия наряду с углеродом в единой методологической основе с проверенными данными 2023–2025 годов.</p></div>
-    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Основа из 5 измерений</div><p class="contrib-text">Первая работа, интегрирующая CO₂, воду, e-waste, минералы и биоразнообразие в единой связной научной основе с эмпирическими доказательствами для каждого измерения.</p></div>
+    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Интеграция водного воздействия</div><p class="contrib-text">Объединение оценки воздействия на водные ресурсы и углеродного воздействия в единую методологическую структуру с использованием проверенных данных за 2023–2025 годы.</p></div>
+    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Основа из 5 измерений</div><p class="contrib-text">Концептуальная модель, объединяющая CO₂, воду, электронные отходы, минералы и биоразнообразие в единую целостную научную схему с указанием опубликованных источников по каждому аспекту.</p></div>
     <div class="contrib c5"><span class="contrib-icon">⚡</span><div class="contrib-title">Публичный интерактивный калькулятор — 3 модуля</div><p class="contrib-text">Инструмент, доступный по адресу https://lizzy0981.github.io/calculadora-huella-carbono-ia/, с модулями обучения, инференса (Jegham et al. 2025) и Carbon ROI Calculator, на 11 языках, позволяющий любому человеку оценить экологическое и финансовое воздействие любой модели ИИ.</p></div>
   </div>
 
@@ -323,10 +323,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   new Chart(document.getElementById('chartFinalSynthesis'), {
     type:'bar',
     data:{
-      labels:['Разница GPT-4 vs Claude Sonnet (углерод)','Географическая вариация (Исландия vs Польша)'],
+      labels:['Llama 2: 70B против 7B','Географическая вариация (Исландия vs Польша)'],
       datasets:[{
         label:'Коэффициент разницы (×)',
-        data:[100, 90],
+        data:[9.3, 90],
         backgroundColor:['#f87171','#c4b5fd'],
         borderRadius:10,
       }]

@@ -181,7 +181,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
       <div class="conc-body">
         <div class="conc-title">모델 규모는 탄소 배출량의 가장 신뢰할 수 있는 예측 지표다</div>
         <p class="conc-text">공개된 훈련용 CO₂ 데이터를 활용한 27개 모델에 대한 분석 결과, 매개변수 수와 CO₂ 배출량 사이에 통계적으로 유의미한 상관관계(R²=0.56, p&lt;0.001; 밀도 높은 모델의 경우 R²=0.74)가 나타났으며, 이는 지수 법칙을 따르는 것으로 확인되었다. 모델 규모는 훈련 토큰 수 및 데이터 센터의 탄소 집약도와 함께 모델의 초기 기후 영향에 대한 중요한 예측 변수이다.</p>
-        <span class="conc-data">R²=0.56 · p&lt;0.001 · 30개 이상 모델</span>
+        <span class="conc-data">R²=0.56 · p&lt;0.001 · 27개 모델</span>
       </div>
     </li>
     <li class="conc-item">
@@ -195,9 +195,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <li class="conc-item">
       <div class="conc-num">C3</div>
       <div class="conc-body">
-        <div class="conc-title">효율적인 모델은 영향의 일부만으로 동등한 성능을 달성한다</div>
-        <p class="conc-text">동등한 작업에서 GPT-4(1,820,000kg CO₂)와 Claude Sonnet(18,200kg CO₂)의 탄소발자국 100배 차이는 환경적 효율성이 기술적 타협이 아니라 설계 선택임을 입증합니다. DeepSeek-R1(2025년 1월)은 약 96% 적은 자원으로 GPT-4o에 필적하는 성능을 달성함으로써 이 결론을 뒷받침했습니다.</p>
-        <span class="conc-data">100배 차이 · 동등한 기능</span>
+        <div class="conc-title">Llama 2: 70B 대 7B</div>
+        <p class="conc-text">매개변수가 7B에서 70B로 변경되면 훈련용 CO₂ 배출량이 9.3배 증가합니다. 데이터센터의 전력 구성에 따라 지역별 차이는 최대 90%에 달할 수 있습니다.</p>
+        <span class="conc-data">×9.3의 차이 · 10배 더 많은 매개변수</span>
       </div>
     </li>
     <li class="conc-item">
@@ -240,7 +240,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <div class="id-grid">
       <div class="id-cell"><span class="id-val" style="color:#a8b8f8">27</span><span class="id-label">분석된 모델</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0.56</span><span class="id-label">과학적 상관관계</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#fca5a5">100×</span><span class="id-label">GPT-4 대 Claude 차이</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#fca5a5">×9.3</span><span class="id-label">Llama 2: 70B 대 7B</span></div>
       <div class="id-cell"><span class="id-val" style="color:#67e8f9">70만 L</span><span class="id-label">GPT-3 학습 물 소비</span></div>
       <div class="id-cell"><span class="id-val" style="color:#fdba74">120만〜500만 톤</span><span class="id-label">2030년 AI 전자폐기물</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">945 TWh</span><span class="id-label">2030년 데이터센터 에너지</span></div>
@@ -260,8 +260,8 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="contrib-grid">
     <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">공개적이고 재현 가능한 공식</div><p class="contrib-text">각 출처에서 공개한 데이터를 바탕으로, 이 공식은 12개의 공식 수치를 재현하며(평균 오차 0.09%), CC BY-NC 4.0 라이선스에 따라 공개되어 있습니다.</p></div>
     <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">27가지 모델 목록 (출처 포함)</div><p class="contrib-text">훈련에 사용된 CO₂ 양이 공개된 AI 모델(LLM, 비전 모델 및 특수 목적 모델 포함)의 비교표로, 각 수치의 출처가 명시되어 있습니다.</p></div>
-    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">물 영향의 통합</div><p class="contrib-text">2023〜2025년의 검증된 데이터를 사용하여, 물 영향을 탄소와 동일한 방법론적 프레임워크에 최초로 통합.</p></div>
-    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">5차원 프레임워크</div><p class="contrib-text">CO₂, 물, 전자폐기물, 광물, 생물다양성을 각 차원의 실증적 증거와 함께 단일 과학적 프레임워크로 통합한 최초의 논문.</p></div>
+    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">물 영향의 통합</div><p class="contrib-text">2023~2025년의 검증된 데이터를 바탕으로, 물 관련 영향과 탄소 관련 영향을 동일한 방법론적 틀에 통합한다.</p></div>
+    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">5차원 프레임워크</div><p class="contrib-text">CO₂, 물, 전자폐기물, 광물 및 생물다양성을 하나의 일관된 과학적 체계로 통합한 프레임워크로, 각 차원에 대한 출처가 공개되어 있다.</p></div>
     <div class="contrib c5"><span class="contrib-icon">⚡</span><div class="contrib-title">인터랙티브 공개 계산기 — 3개 모듈</div><p class="contrib-text">https://lizzy0981.github.io/calculadora-huella-carbono-ia/ 에서 접근 가능한 도구. 학습, 추론(Jegham 등 2025년), 그린 ROI 계산기의 각 모듈을 11개 언어로 제공하여 누구나 모든 AI 모델의 환경적·경제적 영향을 추정할 수 있게 함.</p></div>
   </div>
 
@@ -323,10 +323,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   new Chart(document.getElementById('chartFinalSynthesis'), {
     type:'bar',
     data:{
-      labels:['GPT-4 대 Claude Sonnet 차이(탄소)','지리적 변동(아이슬란드 대 폴란드)'],
+      labels:['Llama 2: 70B 대 7B','지리적 변동(아이슬란드 대 폴란드)'],
       datasets:[{
         label:'차이 계수(×)',
-        data:[100, 90],
+        data:[9.3, 90],
         backgroundColor:['#f87171','#c4b5fd'],
         borderRadius:10,
       }]

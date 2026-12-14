@@ -121,7 +121,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <div class="hdr-inner">
     <div class="badge">セクション2 — 結果</div>
     <h1>結果：モデル別カーボンフットプリント</h1>
-    <p>30以上のAIモデルの分析 — 言語モデル、視覚モデル、専用モデル — 統計的相関と地理的比較付き</p>
+    <p>27のAIモデルの分析 — 言語モデル、視覚モデル、専用モデル — 統計的相関と地理的比較付き</p>
   </div>
 </div>
 
@@ -131,8 +131,8 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
 
   <div class="key-findings">
     <div class="kf a"><span class="kf-val">R²=0.56</span><div class="kf-label">パラメータ→CO₂相関</div><div class="kf-note">p&lt;0.001 — 統計的に有意</div></div>
-    <div class="kf b"><span class="kf-val">100×</span><div class="kf-label">GPT-4対Claudeの差</div><div class="kf-note">同一タスク、根本的に異なる影響</div></div>
-    <div class="kf c"><span class="kf-val">1,820,000</span><div class="kf-label">kg CO₂ — GPT-4学習</div><div class="kf-note">≈自動車400台の全生涯分</div></div>
+    <div class="kf b"><span class="kf-val">×9.3</span><div class="kf-label">Llama 2：70B 対 7B</div><div class="kf-note">パラメータが10倍、CO₂が9.3倍（Touvron et al., 2023b）</div></div>
+    <div class="kf c"><span class="kf-val">1,900,000</span><div class="kf-label">kg CO₂ — Llama 3 70B、訓練</div><div class="kf-note">耐用年数全体で約33台（Strubell et al., 2019）</div></div>
     <div class="kf d"><span class="kf-val">90%</span><div class="kf-label">地理条件による最大変動</div><div class="kf-note">アイスランド対ポーランド — 同じモデルで大きく異なる影響</div></div>
   </div>
 
@@ -177,13 +177,13 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p class="body-text">GPT-3（175B）を同じインフラで異なる地理的位置で学習させると、カーボンフットプリントは劇的に変動します — 最も効率的なシナリオと最も非効率なシナリオの間で最大90倍の差が生じます。</p>
 
   <div class="geo-grid">
-    <div class="geo-card clean"><div class="geo-title">🇮🇸 アイスランド</div><span class="geo-val">28,800 kg</span><p class="geo-note">地熱100% · C_factor：0.012 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇳🇴 ノルウェー</div><span class="geo-val">38,400 kg</span><p class="geo-note">水力98% · C_factor：0.016 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇫🇷 フランス</div><span class="geo-val">79,200 kg</span><p class="geo-note">原子力70% · C_factor：0.033 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 カリフォルニア</div><span class="geo-val">558,000 kg</span><p class="geo-note">再生可能エネルギー混合 · C_factor：0.233 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 米国平均</div><span class="geo-val">926,400 kg</span><p class="geo-note">国家平均 · C_factor：0.386 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇮🇳 インド</div><span class="geo-val">1,519,200 kg</span><p class="geo-note">石炭への高い依存 · C_factor：0.633 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇵🇱 ポーランド</div><span class="geo-val">2,604,000 kg</span><p class="geo-note">石炭~70% · C_factor：1.085 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇮🇸 アイスランド</div><span class="geo-val">15,444 kg</span><p class="geo-note">地熱100% · C_factor：0.012 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇳🇴 ノルウェー</div><span class="geo-val">20,592 kg</span><p class="geo-note">水力98% · C_factor：0.016 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇫🇷 フランス</div><span class="geo-val">42,471 kg</span><p class="geo-note">原子力70% · C_factor：0.033 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 カリフォルニア</div><span class="geo-val">299,871 kg</span><p class="geo-note">再生可能エネルギー混合 · C_factor：0.233 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 米国平均</div><span class="geo-val">496,782 kg</span><p class="geo-note">国家平均 · C_factor：0.386 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇮🇳 インド</div><span class="geo-val">814,671 kg</span><p class="geo-note">石炭への高い依存 · C_factor：0.633 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇵🇱 ポーランド</div><span class="geo-val">1,396,395 kg</span><p class="geo-note">石炭~70% · C_factor：1.085 kg/kWh</p></div>
   </div>
 
   <div class="chart-box reveal-on-scroll">
@@ -263,7 +263,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
       labels:['🇮🇸 アイスランド','🇳🇴 ノルウェー','🇫🇷 フランス','🇺🇸 カリフォルニア','🇺🇸 米国平均','🇮🇳 インド','🇵🇱 ポーランド'],
       datasets:[{
         label:'kg CO₂',
-        data:[28800,38400,79200,558000,926400,1519200,2604000],
+        data:[15444,20592,42471,299871,496782,814671,1396395],
         backgroundColor:['#27ae60','#27ae60','#27ae60','#f39c12','#f39c12','#e74c3c','#e74c3c'],
         borderRadius:8,
       }]

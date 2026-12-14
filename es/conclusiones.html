@@ -168,7 +168,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
 <div class="body">
 
   <p class="body-text">
-    Este trabajo se propuso dos metas simultáneas: construir el primer marco metodológico validado para medir la huella de carbono de los modelos de IA, y ampliar ese marco hacia una visión integral del impacto ambiental que va más allá del CO₂. Ambas metas han sido alcanzadas. Las conclusiones que siguen sintetizan los hallazgos más significativos y su implicación para el futuro de la IA sostenible.
+    Este trabajo se propuso dos metas simultáneas: construir un marco metodológico para medir la huella de carbono de los modelos de IA, verificado con datos publicados, y ampliar ese marco hacia una visión integral del impacto ambiental que va más allá del CO₂. Las conclusiones que siguen sintetizan los hallazgos más significativos y su implicación para el futuro de la IA sostenible.
   </p>
 
   <div class="sh"><span class="sh-num">8.1</span>Conclusiones Principales</div>
@@ -193,9 +193,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <li class="conc-item">
       <div class="conc-num">C3</div>
       <div class="conc-body">
-        <div class="conc-title">Modelos eficientes logran rendimiento comparable con una fracción del impacto</div>
-        <p class="conc-text">La diferencia de 100× en huella de carbono entre GPT-4 (1,820,000 kg CO₂) y Claude Sonnet (18,200 kg CO₂) para tareas equivalentes demuestra que la eficiencia ambiental es una elección de diseño, no un compromiso técnico. DeepSeek-R1 (enero 2025) reafirmó esta conclusión al lograr rendimiento comparable a GPT-4o con aproximadamente 96% menos recursos.</p>
-        <span class="conc-data">100× diferencia · mismas capacidades funcionales</span>
+        <div class="conc-title">Llama 2: 70B vs 7B</div>
+        <p class="conc-text">Pasar de 7B a 70B de parámetros multiplica el CO₂ de entrenamiento por 9.3. Variación geográfica de hasta 90% según el mix eléctrico del datacenter.</p>
+        <span class="conc-data">×9.3 de diferencia · 10× más parámetros</span>
       </div>
     </li>
     <li class="conc-item">
@@ -238,7 +238,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <div class="id-grid">
       <div class="id-cell"><span class="id-val" style="color:#a8b8f8">27</span><span class="id-label">Modelos Analizados</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0.56</span><span class="id-label">Correlación Científica</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#fca5a5">100×</span><span class="id-label">Dif. GPT-4 vs Claude</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#fca5a5">×9.3</span><span class="id-label">Llama 2: 70B vs 7B</span></div>
       <div class="id-cell"><span class="id-val" style="color:#67e8f9">700K L</span><span class="id-label">Agua GPT-3 entrenamiento</span></div>
       <div class="id-cell"><span class="id-val" style="color:#fdba74">1.2–5 Mt</span><span class="id-label">E-waste IA para 2030</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">945 TWh</span><span class="id-label">Energía datacenters 2030</span></div>
@@ -258,8 +258,8 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="contrib-grid">
     <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">Fórmula Pública y Reproducible</div><p class="contrib-text">Con los insumos publicados por cada fuente, la fórmula reproduce 12 cifras oficiales (error medio 0.09 %) y está disponible públicamente bajo CC BY-NC 4.0.</p></div>
     <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">Tabla de 27 Modelos con Fuente</div><p class="contrib-text">Tabla comparativa de modelos de IA con CO₂ de entrenamiento publicado, que incluye LLMs, modelos de visión y modelos especializados, con la fuente de cada cifra.</p></div>
-    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Integración del Impacto Hídrico</div><p class="contrib-text">Primera integración del impacto hídrico junto al carbono en un mismo marco metodológico con datos verificados de 2023–2025.</p></div>
-    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Marco de 5 Dimensiones</div><p class="contrib-text">Primer paper que integra CO₂, agua, e-waste, minerales y biodiversidad en un único marco científico cohesivo con evidencia empírica para cada dimensión.</p></div>
+    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Integración del Impacto Hídrico</div><p class="contrib-text">Integración del impacto hídrico junto al carbono en un mismo marco metodológico con datos verificados de 2023–2025.</p></div>
+    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Marco de 5 Dimensiones</div><p class="contrib-text">Marco que integra CO₂, agua, e-waste, minerales y biodiversidad en un único esquema científico cohesivo, con fuentes publicadas para cada dimensión.</p></div>
     <div class="contrib c5"><span class="contrib-icon">⚡</span><div class="contrib-title">Calculadora Interactiva Pública — 3 Módulos</div><p class="contrib-text">Herramienta accesible en https://lizzy0981.github.io/calculadora-huella-carbono-ia/ con módulos de Entrenamiento, Inferencia (Jegham et al. 2025) y Carbon ROI Calculator, en 11 idiomas, que permite a cualquier persona estimar el impacto ambiental y financiero de cualquier modelo de IA.</p></div>
   </div>
 
@@ -321,10 +321,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   new Chart(document.getElementById('chartFinalSynthesis'), {
     type:'bar',
     data:{
-      labels:['Diferencia GPT-4 vs Claude Sonnet (carbono)','Variación geográfica (Islandia vs Polonia)'],
+      labels:['Llama 2: 70B vs 7B','Variación geográfica (Islandia vs Polonia)'],
       datasets:[{
         label:'Factor de diferencia (×)',
-        data:[100, 90],
+        data:[9.3, 90],
         backgroundColor:['#f87171','#c4b5fd'],
         borderRadius:10,
       }]

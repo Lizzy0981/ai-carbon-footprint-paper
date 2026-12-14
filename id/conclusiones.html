@@ -195,9 +195,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <li class="conc-item">
       <div class="conc-num">C3</div>
       <div class="conc-body">
-        <div class="conc-title">Model efisien mencapai kinerja setara dengan sebagian kecil dampak</div>
-        <p class="conc-text">Perbedaan 100× dalam jejak karbon antara GPT-4 (1.820.000 kg CO₂) dan Claude Sonnet (18.200 kg CO₂) untuk tugas yang setara menunjukkan bahwa efisiensi lingkungan adalah pilihan desain, bukan kompromi teknis. DeepSeek-R1 (Januari 2025) menegaskan kembali kesimpulan ini dengan mencapai kinerja setara GPT-4o menggunakan sekitar 96% lebih sedikit sumber daya.</p>
-        <span class="conc-data">Perbedaan 100× · kapabilitas fungsional yang sama</span>
+        <div class="conc-title">Llama 2: 70B vs 7B</div>
+        <p class="conc-text">Perubahan parameter dari 7B menjadi 70B akan melipatgandakan emisi CO₂ selama pelatihan hingga 9,3 kali lipat. Variasi geografis dapat mencapai 90% tergantung pada komposisi sumber listrik pusat data.</p>
+        <span class="conc-data">Selisih ×9,3 · 10× lebih banyak parameter</span>
       </div>
     </li>
     <li class="conc-item">
@@ -240,7 +240,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <div class="id-grid">
       <div class="id-cell"><span class="id-val" style="color:#a8b8f8">27</span><span class="id-label">Model Dianalisis</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0,56</span><span class="id-label">Korelasi Ilmiah</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#fca5a5">100×</span><span class="id-label">Perbedaan GPT-4 vs Claude</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#fca5a5">×9.3</span><span class="id-label">Llama 2: 70B vs 7B</span></div>
       <div class="id-cell"><span class="id-val" style="color:#67e8f9">700 Rb L</span><span class="id-label">Air pelatihan GPT-3</span></div>
       <div class="id-cell"><span class="id-val" style="color:#fdba74">1,2–5 Mt</span><span class="id-label">E-waste AI hingga 2030</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">945 TWh</span><span class="id-label">Energi pusat data 2030</span></div>
@@ -260,8 +260,8 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="contrib-grid">
     <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">Rumus yang Dipublikasikan dan Dapat Direproduksi</div><p class="contrib-text">Dengan data yang dipublikasikan oleh masing-masing sumber, rumus ini menghasilkan 12 angka resmi (kesalahan rata-rata 0,09%) dan tersedia untuk umum di bawah lisensi CC BY-NC 4.0.</p></div>
     <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">Tabel 27 Model dengan Referensi Pustaka</div><p class="contrib-text">Tabel perbandingan model AI dengan data pelatihan CO₂ yang telah dipublikasikan, yang mencakup LLMs, model penglihatan, dan model khusus, beserta referensi bibliografi untuk setiap angka.</p></div>
-    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Integrasi Dampak Air</div><p class="contrib-text">Integrasi pertama dampak air bersama karbon dalam satu kerangka metodologis dengan data terverifikasi dari 2023–2025.</p></div>
-    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Kerangka 5 Dimensi</div><p class="contrib-text">Paper pertama yang mengintegrasikan CO₂, air, e-waste, mineral, dan keanekaragaman hayati dalam satu kerangka ilmiah yang koheren dengan bukti empiris untuk setiap dimensi.</p></div>
+    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Integrasi Dampak Air</div><p class="contrib-text">Integrasi dampak air bersama dengan dampak karbon dalam kerangka metodologis yang sama dengan data terverifikasi dari tahun 2023–2025.</p></div>
+    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Kerangka 5 Dimensi</div><p class="contrib-text">Kerangka kerja yang mengintegrasikan CO₂, air, limbah elektronik, mineral, dan keanekaragaman hayati ke dalam satu skema ilmiah yang koheren, dengan sumber-sumber yang telah dipublikasikan untuk setiap dimensinya.</p></div>
     <div class="contrib c5"><span class="contrib-icon">⚡</span><div class="contrib-title">Kalkulator Interaktif Publik — 3 Modul</div><p class="contrib-text">Alat yang dapat diakses di https://lizzy0981.github.io/calculadora-huella-carbono-ia/ dengan modul Pelatihan, Inferensi (Jegham et al. 2025), dan Carbon ROI Calculator, dalam 11 bahasa, yang memungkinkan siapa saja memperkirakan dampak lingkungan dan finansial dari model AI apa pun.</p></div>
   </div>
 
@@ -323,10 +323,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   new Chart(document.getElementById('chartFinalSynthesis'), {
     type:'bar',
     data:{
-      labels:['Perbedaan GPT-4 vs Claude Sonnet (karbon)','Variasi geografis (Islandia vs Polandia)'],
+      labels:['Llama 2: 70B vs 7B','Variasi geografis (Islandia vs Polandia)'],
       datasets:[{
         label:'Faktor perbedaan (×)',
-        data:[100, 90],
+        data:[9.3, 90],
         backgroundColor:['#f87171','#c4b5fd'],
         borderRadius:10,
       }]

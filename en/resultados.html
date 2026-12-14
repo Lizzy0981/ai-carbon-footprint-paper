@@ -129,8 +129,8 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
 
   <div class="key-findings">
     <div class="kf a"><span class="kf-val">R²=0.56</span><div class="kf-label">Parameters → CO₂ Correlation</div><div class="kf-note">p&lt;0.001 — statistically significant</div></div>
-    <div class="kf b"><span class="kf-val">100×</span><div class="kf-label">GPT-4 vs Claude Difference</div><div class="kf-note">Same task, radically different impact</div></div>
-    <div class="kf c"><span class="kf-val">1,820,000</span><div class="kf-label">kg CO₂ — GPT-4 training</div><div class="kf-note">≈ 400 cars over their full lifetime</div></div>
+    <div class="kf b"><span class="kf-val">×9.3</span><div class="kf-label">Llama 2: 70B vs. 7B</div><div class="kf-note">10× more parameters, 9.3× more CO₂ (Touvron et al., 2023b)</div></div>
+    <div class="kf c"><span class="kf-val">1,900,000</span><div class="kf-label">kg CO₂ — Llama 3 70B, training</div><div class="kf-note">≈ 33 cars over their entire lifespan (Strubell et al., 2019)</div></div>
     <div class="kf d"><span class="kf-val">90%</span><div class="kf-label">Max. variation by geography</div><div class="kf-note">Iceland vs Poland — same model, very different impact</div></div>
   </div>
 
@@ -175,13 +175,13 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p class="body-text">Training GPT-3 (175B) with the same infrastructure but in different geographic locations, the carbon footprint varies drastically — up to 90× between the most and least efficient scenarios.</p>
 
   <div class="geo-grid">
-    <div class="geo-card clean"><div class="geo-title">🇮🇸 Iceland</div><span class="geo-val">28,800 kg</span><p class="geo-note">100% geothermal · C_factor: 0.012 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇳🇴 Norway</div><span class="geo-val">38,400 kg</span><p class="geo-note">98% hydroelectric · C_factor: 0.016 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇫🇷 France</div><span class="geo-val">79,200 kg</span><p class="geo-note">70% nuclear · C_factor: 0.033 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 California</div><span class="geo-val">558,000 kg</span><p class="geo-note">Renewable mix · C_factor: 0.233 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 U.S. Avg.</div><span class="geo-val">926,400 kg</span><p class="geo-note">National average · C_factor: 0.386 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇮🇳 India</div><span class="geo-val">1,519,200 kg</span><p class="geo-note">High coal dependence · C_factor: 0.633 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇵🇱 Poland</div><span class="geo-val">2,604,000 kg</span><p class="geo-note">~70% coal · C_factor: 1.085 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇮🇸 Iceland</div><span class="geo-val">15,444 kg</span><p class="geo-note">100% geothermal · C_factor: 0.012 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇳🇴 Norway</div><span class="geo-val">20,592 kg</span><p class="geo-note">98% hydroelectric · C_factor: 0.016 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇫🇷 France</div><span class="geo-val">42,471 kg</span><p class="geo-note">70% nuclear · C_factor: 0.033 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 California</div><span class="geo-val">299,871 kg</span><p class="geo-note">Renewable mix · C_factor: 0.233 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 U.S. Avg.</div><span class="geo-val">496,782 kg</span><p class="geo-note">National average · C_factor: 0.386 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇮🇳 India</div><span class="geo-val">814,671 kg</span><p class="geo-note">High coal dependence · C_factor: 0.633 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇵🇱 Poland</div><span class="geo-val">1,396,395 kg</span><p class="geo-note">~70% coal · C_factor: 1.085 kg/kWh</p></div>
   </div>
 
   <div class="chart-box reveal-on-scroll">
@@ -261,7 +261,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
       labels:['🇮🇸 Iceland','🇳🇴 Norway','🇫🇷 France','🇺🇸 California','🇺🇸 U.S. Avg.','🇮🇳 India','🇵🇱 Poland'],
       datasets:[{
         label:'kg CO₂',
-        data:[28800,38400,79200,558000,926400,1519200,2604000],
+        data:[15444,20592,42471,299871,496782,814671,1396395],
         backgroundColor:['#27ae60','#27ae60','#27ae60','#f39c12','#f39c12','#e74c3c','#e74c3c'],
         borderRadius:8,
       }]

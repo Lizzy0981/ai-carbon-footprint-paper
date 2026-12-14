@@ -195,9 +195,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <li class="conc-item">
       <div class="conc-num">C3</div>
       <div class="conc-body">
-        <div class="conc-title">Modelos eficientes alcançam desempenho comparável com uma fração do impacto</div>
-        <p class="conc-text">A diferença de 100× em pegada de carbono entre GPT-4 (1.820.000 kg CO₂) e Claude Sonnet (18.200 kg CO₂) para tarefas equivalentes demonstra que a eficiência ambiental é uma escolha de design, não um compromisso técnico. O DeepSeek-R1 (janeiro 2025) reafirmou essa conclusão ao alcançar desempenho comparável ao GPT-4o com aproximadamente 96% menos recursos.</p>
-        <span class="conc-data">100× diferença · mesmas capacidades funcionais</span>
+        <div class="conc-title">Llama 2: 70B x 7B</div>
+        <p class="conc-text">Passar de 7B para 70B nos parâmetros multiplica o CO₂ do treinamento por 9,3. Variação geográfica de até 90%, dependendo da composição da rede elétrica do datacenter.</p>
+        <span class="conc-data">×9,3 de diferença · 10× mais parâmetros</span>
       </div>
     </li>
     <li class="conc-item">
@@ -240,7 +240,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <div class="id-grid">
       <div class="id-cell"><span class="id-val" style="color:#a8b8f8">27</span><span class="id-label">Modelos Analisados</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0.56</span><span class="id-label">Correlação Científica</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#fca5a5">100×</span><span class="id-label">Dif. GPT-4 vs Claude</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#fca5a5">×9.3</span><span class="id-label">Llama 2: 70B x 7B</span></div>
       <div class="id-cell"><span class="id-val" style="color:#67e8f9">700K L</span><span class="id-label">Água treinamento GPT-3</span></div>
       <div class="id-cell"><span class="id-val" style="color:#fdba74">1,2–5 Mt</span><span class="id-label">E-waste IA até 2030</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">945 TWh</span><span class="id-label">Energia data centers 2030</span></div>
@@ -260,8 +260,8 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="contrib-grid">
     <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">Fórmula Pública e Reprodutível</div><p class="contrib-text">Com os dados publicados por cada fonte, a fórmula reproduz 12 números oficiais (erro médio de 0,09%) e está disponível publicamente sob a licença CC BY-NC 4.0.</p></div>
     <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">Tabela com 27 modelos e referências bibliográficas</div><p class="contrib-text">Tabela comparativa de modelos de IA com emissões de CO₂ de treinamento divulgadas, incluindo LLMs, modelos de visão e modelos especializados, com a referência bibliográfica de cada dado.</p></div>
-    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Integração do Impacto Hídrico</div><p class="contrib-text">Primeira integração do impacto hídrico junto ao carbono em um mesmo marco metodológico com dados verificados de 2023–2025.</p></div>
-    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Marco de 5 Dimensões</div><p class="contrib-text">Primeiro paper que integra CO₂, água, e-waste, minerais e biodiversidade em um único marco científico coeso com evidência empírica para cada dimensão.</p></div>
+    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Integração do Impacto Hídrico</div><p class="contrib-text">Integração do impacto hídrico e do carbono em um único quadro metodológico, com dados verificados de 2023 a 2025.</p></div>
+    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Marco de 5 Dimensões</div><p class="contrib-text">Estrutura que integra CO₂, água, lixo eletrônico, minerais e biodiversidade em um único esquema científico coeso, com fontes publicadas para cada dimensão.</p></div>
     <div class="contrib c5"><span class="contrib-icon">⚡</span><div class="contrib-title">Calculadora Interativa Pública — 3 Módulos</div><p class="contrib-text">Ferramenta acessível em https://lizzy0981.github.io/calculadora-huella-carbono-ia/ com módulos de Treinamento, Inferência (Jegham et al. 2025) e Carbon ROI Calculator, em 11 idiomas, que permite a qualquer pessoa estimar o impacto ambiental e financeiro de qualquer modelo de IA.</p></div>
   </div>
 
@@ -323,10 +323,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   new Chart(document.getElementById('chartFinalSynthesis'), {
     type:'bar',
     data:{
-      labels:['Diferença GPT-4 vs Claude Sonnet (carbono)','Variação geográfica (Islândia vs Polônia)'],
+      labels:['Llama 2: 70B x 7B','Variação geográfica (Islândia vs Polônia)'],
       datasets:[{
         label:'Fator de diferença (×)',
-        data:[100, 90],
+        data:[9.3, 90],
         backgroundColor:['#f87171','#c4b5fd'],
         borderRadius:10,
       }]

@@ -168,7 +168,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
 <div class="body">
 
   <p class="body-text">
-    This work set out two simultaneous goals: to build the first validated methodological framework to measure the carbon footprint of AI models, and to expand that framework toward a comprehensive vision of environmental impact that goes beyond CO₂. Both goals have been achieved. The conclusions that follow synthesize the most significant findings and their implications for the future of sustainable AI.
+    This study set out to achieve two simultaneous goals: to develop a methodological framework for measuring the carbon footprint of AI models, validated using published data, and to expand that framework into a comprehensive view of environmental impact that goes beyond CO₂. The conclusions that follow summarize the most significant findings and their implications for the future of sustainable AI.
   </p>
 
   <div class="sh"><span class="sh-num">8.1</span>Main Conclusions</div>
@@ -193,9 +193,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <li class="conc-item">
       <div class="conc-num">C3</div>
       <div class="conc-body">
-        <div class="conc-title">Efficient models achieve comparable performance with a fraction of the impact</div>
-        <p class="conc-text">The 100× difference in carbon footprint between GPT-4 (1,820,000 kg CO₂) and Claude Sonnet (18,200 kg CO₂) for equivalent tasks demonstrates that environmental efficiency is a design choice, not a technical compromise. DeepSeek-R1 (January 2025) reaffirmed this conclusion by achieving performance comparable to GPT-4o with approximately 96% fewer resources.</p>
-        <span class="conc-data">100× difference · same functional capabilities</span>
+        <div class="conc-title">Llama 2: 70B vs. 7B</div>
+        <p class="conc-text">Changing the parameters from 7B to 70B multiplies the training CO₂ by 9.3. Geographic variation of up to 90% depending on the data center's electricity mix.</p>
+        <span class="conc-data">×9.3 difference · 10× more parameters</span>
       </div>
     </li>
     <li class="conc-item">
@@ -238,7 +238,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <div class="id-grid">
       <div class="id-cell"><span class="id-val" style="color:#a8b8f8">27</span><span class="id-label">Models Analyzed</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0.56</span><span class="id-label">Scientific Correlation</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#fca5a5">100×</span><span class="id-label">Diff. GPT-4 vs Claude</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#fca5a5">×9.3</span><span class="id-label">Llama 2: 70B vs. 7B</span></div>
       <div class="id-cell"><span class="id-val" style="color:#67e8f9">700K L</span><span class="id-label">Water GPT-3 training</span></div>
       <div class="id-cell"><span class="id-val" style="color:#fdba74">1.2–5 Mt</span><span class="id-label">AI e-waste by 2030</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">945 TWh</span><span class="id-label">Datacenter energy 2030</span></div>
@@ -258,8 +258,8 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="contrib-grid">
     <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">Public and Reproducible Formula</div><p class="contrib-text">Using the data published by each source, the formula reproduces 12 official figures (average error of 0.09%) and is publicly available under a CC BY-NC 4.0 license.</p></div>
     <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">Table of 27 Models with Bibliographic References</div><p class="contrib-text">A comparative table of AI models with published training CO₂ data, including LLMs, vision models, and specialized models, with the bibliographic reference for each figure.</p></div>
-    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Integration of Water Impact</div><p class="contrib-text">First integration of water impact alongside carbon in the same methodological framework with verified 2023–2025 data.</p></div>
-    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">5-Dimension Framework</div><p class="contrib-text">First paper to integrate CO₂, water, e-waste, minerals, and biodiversity into a single cohesive scientific framework with empirical evidence for each dimension.</p></div>
+    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Integration of Water Impact</div><p class="contrib-text">Integration of water impact and carbon impact into a single methodological framework using verified data from 2023–2025.</p></div>
+    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">5-Dimension Framework</div><p class="contrib-text">A framework that integrates CO₂, water, e-waste, minerals, and biodiversity into a single, cohesive scientific model, with published sources for each dimension.</p></div>
     <div class="contrib c5"><span class="contrib-icon">⚡</span><div class="contrib-title">Public Interactive Calculator — 3 Modules</div><p class="contrib-text">Tool accessible at https://lizzy0981.github.io/calculadora-huella-carbono-ia/ with Training, Inference (Jegham et al. 2025), and Carbon ROI Calculator modules, in 11 languages, allowing anyone to estimate the environmental and financial impact of any AI model.</p></div>
   </div>
 
@@ -321,10 +321,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   new Chart(document.getElementById('chartFinalSynthesis'), {
     type:'bar',
     data:{
-      labels:['GPT-4 vs Claude Sonnet difference (carbon)','Geographic variation (Iceland vs Poland)'],
+      labels:['Llama 2: 70B vs. 7B','Geographic variation (Iceland vs Poland)'],
       datasets:[{
         label:'Difference factor (×)',
-        data:[100, 90],
+        data:[9.3, 90],
         backgroundColor:['#f87171','#c4b5fd'],
         borderRadius:10,
       }]

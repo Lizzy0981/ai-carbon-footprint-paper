@@ -186,7 +186,7 @@ body{
       <div class="kn"><span class="kn-val" style="color:#a8b8f8">27</span><span class="kn-lbl">분석된 모델</span></div>
       <div class="kn"><span class="kn-val" style="color:#64d8cb">R²=0.56</span><span class="kn-lbl">매개변수-CO₂ 상관관계</span></div>
       <div class="kn"><span class="kn-val" style="color:#fcd34d">&lt;0.5%</span><span class="kn-lbl">공식 데이터 대비 오차</span></div>
-      <div class="kn"><span class="kn-val" style="color:#f87171">100×</span><span class="kn-lbl">GPT-4 대 Claude 차이</span></div>
+      <div class="kn"><span class="kn-val" style="color:#f87171">×9.3</span><span class="kn-lbl">Llama 2: 70B 대 7B</span></div>
       <div class="kn"><span class="kn-val" style="color:#86efac">47</span><span class="kn-lbl">검증된 참고문헌</span></div>
     </div>
   </div>
@@ -202,20 +202,20 @@ body{
     <div class="abstract-card es">
       <div class="abstract-lang">🇪🇸 Resumen</div>
       <p class="abstract-text">
-        Este estudio presenta una metodología científica validada para la medición cuantitativa de la huella de carbono en modelos de inteligencia artificial, con extensión a un marco integral de impacto ambiental que abarca cinco dimensiones: emisiones de CO₂, consumo hídrico, residuos electrónicos, minerales críticos y biodiversidad. Mediante la fórmula <em>CO₂(kg) = N_GPUs × P_GPU(kW) × T_h × PUE × C_factor</em>, se analizan 27 modelos incluyendo GPT-4, Claude, Gemini, LLaMA y Stable Diffusion, obteniendo una correlación estadística de R²=0.56 entre número de parámetros y emisiones (p&lt;0.001). Los resultados revelan diferencias de hasta 100× entre modelos de rendimiento comparable, con GPT-4 generando 1,820,000 kg CO₂ durante su entrenamiento frente a Claude Sonnet con 18,200 kg CO₂. La expansión de datos 2024–2025 documenta que la IA consume entre 312–764 billones de litros de agua anuales (equivalente al consumo global de agua embotellada), generará 1.2–5 millones de toneladas métricas de e-waste para 2030, y que los centros de datos consumirán 945 TWh de electricidad anuales para ese año — equivalente a la demanda eléctrica total de Japón.
+        Este estudio presenta una metodología científica validada para la medición cuantitativa de la huella de carbono en modelos de inteligencia artificial, con extensión a un marco integral de impacto ambiental que abarca cinco dimensiones: emisiones de CO₂, consumo hídrico, residuos electrónicos, minerales críticos y biodiversidad. Mediante la fórmula <em>CO₂(kg) = N_GPUs × P_GPU(kW) × T_h × PUE × C_factor</em>, se analizan 27 modelos incluyendo GPT-4, Claude, Gemini, LLaMA y Stable Diffusion, obteniendo una correlación estadística de R²=0.56 entre número de parámetros y emisiones (p&lt;0.001). Entre modelos de la misma familia, pasar de 7B a 70B de parámetros multiplica el CO₂ de entrenamiento por 9.3 (Llama 2: de 31,220 kg a 291,420 kg). La expansión de datos 2024–2025 documenta que la IA consume entre 312–764 billones de litros de agua anuales (equivalente al consumo global de agua embotellada), generará 1.2–5 millones de toneladas métricas de e-waste para 2030, y que los centros de datos consumirán 945 TWh de electricidad anuales para ese año — equivalente a la demanda eléctrica total de Japón.
       </p>
     </div>
     <div class="abstract-card en">
       <div class="abstract-lang">🇺🇸 Abstract</div>
       <p class="abstract-text">
-        This study presents a validated scientific methodology for the quantitative measurement of carbon footprint in artificial intelligence models, extended to a comprehensive environmental impact framework covering five dimensions: CO₂ emissions, water consumption, electronic waste, critical minerals, and biodiversity. Using the formula <em>CO₂(kg) = N_GPUs × P_GPU(kW) × T_h × PUE × C_factor</em>, 27 models are analyzed including GPT-4, Claude, Gemini, LLaMA, and Stable Diffusion, yielding a statistical correlation of R²=0.56 between parameter count and emissions (p&lt;0.001). Results reveal differences of up to 100× between comparable-performance models. 2024–2025 data extensions document that AI consumes 312–764 billion liters of water annually, will generate 1.2–5 Mt of e-waste by 2030, and that data centers will consume 945 TWh of electricity annually by 2030 — equivalent to Japan's total power demand. A public interactive carbon calculator and a recommendations framework for industry, governments, and researchers are provided.
+        This study presents a validated scientific methodology for the quantitative measurement of carbon footprint in artificial intelligence models, extended to a comprehensive environmental impact framework covering five dimensions: CO₂ emissions, water consumption, electronic waste, critical minerals, and biodiversity. Using the formula <em>CO₂(kg) = N_GPUs × P_GPU(kW) × T_h × PUE × C_factor</em>, 27 models are analyzed including GPT-4, Claude, Gemini, LLaMA, and Stable Diffusion, yielding a statistical correlation of R²=0.56 between parameter count and emissions (p&lt;0.001). Within the same model family, going from 7B to 70B parameters multiplies training CO₂ by 9.3 (Llama 2: from 31,220 kg to 291,420 kg). 2024–2025 data extensions document that AI consumes 312–764 billion liters of water annually, will generate 1.2–5 Mt of e-waste by 2030, and that data centers will consume 945 TWh of electricity annually by 2030 — equivalent to Japan's total power demand. A public interactive carbon calculator and a recommendations framework for industry, governments, and researchers are provided.
       </p>
     </div>
   </div>
 
   <!-- CHART: GPT-4 vs Claude Sonnet -->
   <div class="chart-box reveal-on-scroll">
-    <div class="chart-box-title">📊 100배의 차이 — 같은 목적, 극명하게 다른 영향</div>
+    <div class="chart-box-title">📊 모델 규모 — Llama 2, 7B에서 70B까지의 매개변수 (훈련용 CO₂)</div>
     <div class="chart-canvas-wrap"><canvas id="chartHeadline"></canvas></div>
   </div>
 
@@ -225,8 +225,8 @@ body{
     <div class="finding carbon">
       <span class="finding-icon">🌫️</span>
       <div class="finding-title">탄소</div>
-      <p class="finding-text">동등한 성능을 가진 모델 간 100배 차이. 데이터센터 전력 구성에 따라 지리적으로 최대 90% 변동.</p>
-      <span class="finding-data">GPT-4: 1,820,000 kg CO₂</span>
+      <p class="finding-text">매개변수가 7B에서 70B로 변경되면 훈련용 CO₂ 배출량이 9.3배 증가합니다. 데이터센터의 전력 구성에 따라 지역별 차이는 최대 90%에 달할 수 있습니다.</p>
+      <span class="finding-data">Llama 2 70B: 291,420 kg CO₂</span>
     </div>
     <div class="finding energy">
       <span class="finding-icon">⚡</span>
@@ -316,11 +316,11 @@ body{
   new Chart(document.getElementById('chartHeadline'), {
     type:'bar',
     data:{
-      labels:['GPT-4','Claude Sonnet'],
+      labels:['Llama 2 7B','Llama 2 13B','Llama 2 34B','Llama 2 70B'],
       datasets:[{
         label:'kg CO₂(학습)',
-        data:[1820000,18200],
-        backgroundColor:['#667eea','#27ae60'],
+        data:[31220,62440,153900,291420],
+        backgroundColor:['#27ae60','#1abc9c','#f39c12','#667eea'],
         borderRadius:10,
       }]
     },
@@ -329,7 +329,7 @@ body{
       responsive:true, maintainAspectRatio:false,
       animation:{duration:1800, easing:'easeOutQuart'},
       plugins:{ legend:{display:false}, tooltip:{callbacks:{label:c=>` ${c.raw.toLocaleString()} kg CO₂`}} },
-      scales:{ x:{type:'logarithmic', title:{display:true,text:'kg CO₂(로그 스케일) — 100배 차이'}} }
+      scales:{ x:{type:'logarithmic', title:{display:true,text:'kg CO₂ (로그 척도) — 7B와 70B 사이에서 ×9.3'}} }
     }
   });
 })();

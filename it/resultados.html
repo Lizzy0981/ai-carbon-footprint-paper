@@ -131,8 +131,8 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
 
   <div class="key-findings">
     <div class="kf a"><span class="kf-val">R²=0.56</span><div class="kf-label">Correlazione parametri → CO₂</div><div class="kf-note">p&lt;0.001 — statisticamente significativa</div></div>
-    <div class="kf b"><span class="kf-val">100×</span><div class="kf-label">Differenza GPT-4 vs Claude</div><div class="kf-note">Stessa attività, impatto radicalmente diverso</div></div>
-    <div class="kf c"><span class="kf-val">1,820,000</span><div class="kf-label">kg CO₂ — Addestramento GPT-4</div><div class="kf-note">≈ 400 auto nell'intera vita utile</div></div>
+    <div class="kf b"><span class="kf-val">×9.3</span><div class="kf-label">Llama 2: 70 miliardi contro 7 miliardi</div><div class="kf-note">10 volte più parametri, 9,3 volte più CO₂ (Touvron et al., 2023b)</div></div>
+    <div class="kf c"><span class="kf-val">1,900,000</span><div class="kf-label">kg di CO₂ — Llama 3 70B, addestramento</div><div class="kf-note">≈ 33 auto nel corso dell'intero ciclo di vita (Strubell et al., 2019)</div></div>
     <div class="kf d"><span class="kf-val">90%</span><div class="kf-label">Variazione max. per geografia</div><div class="kf-note">Islanda vs Polonia — stesso modello, impatto molto diverso</div></div>
   </div>
 
@@ -177,13 +177,13 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p class="body-text">Addestrando GPT-3 (175B) con la stessa infrastruttura ma in ubicazioni geografiche diverse, l'impronta di carbonio varia drasticamente — fino a 90× tra lo scenario più efficiente e quello meno efficiente.</p>
 
   <div class="geo-grid">
-    <div class="geo-card clean"><div class="geo-title">🇮🇸 Islanda</div><span class="geo-val">28,800 kg</span><p class="geo-note">100% geotermia · C_factor: 0.012 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇳🇴 Norvegia</div><span class="geo-val">38,400 kg</span><p class="geo-note">98% idroelettrica · C_factor: 0.016 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇫🇷 Francia</div><span class="geo-val">79,200 kg</span><p class="geo-note">70% nucleare · C_factor: 0.033 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 California</div><span class="geo-val">558,000 kg</span><p class="geo-note">Mix rinnovabile · C_factor: 0.233 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 Media USA</div><span class="geo-val">926,400 kg</span><p class="geo-note">Media nazionale · C_factor: 0.386 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇮🇳 India</div><span class="geo-val">1,519,200 kg</span><p class="geo-note">Alta dipendenza dal carbone · C_factor: 0.633 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇵🇱 Polonia</div><span class="geo-val">2,604,000 kg</span><p class="geo-note">~70% carbone · C_factor: 1.085 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇮🇸 Islanda</div><span class="geo-val">15,444 kg</span><p class="geo-note">100% geotermia · C_factor: 0.012 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇳🇴 Norvegia</div><span class="geo-val">20,592 kg</span><p class="geo-note">98% idroelettrica · C_factor: 0.016 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇫🇷 Francia</div><span class="geo-val">42,471 kg</span><p class="geo-note">70% nucleare · C_factor: 0.033 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 California</div><span class="geo-val">299,871 kg</span><p class="geo-note">Mix rinnovabile · C_factor: 0.233 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 Media USA</div><span class="geo-val">496,782 kg</span><p class="geo-note">Media nazionale · C_factor: 0.386 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇮🇳 India</div><span class="geo-val">814,671 kg</span><p class="geo-note">Alta dipendenza dal carbone · C_factor: 0.633 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇵🇱 Polonia</div><span class="geo-val">1,396,395 kg</span><p class="geo-note">~70% carbone · C_factor: 1.085 kg/kWh</p></div>
   </div>
 
   <div class="chart-box reveal-on-scroll">
@@ -263,7 +263,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
       labels:['🇮🇸 Islanda','🇳🇴 Norvegia','🇫🇷 Francia','🇺🇸 California','🇺🇸 Media USA','🇮🇳 India','🇵🇱 Polonia'],
       datasets:[{
         label:'kg CO₂',
-        data:[28800,38400,79200,558000,926400,1519200,2604000],
+        data:[15444,20592,42471,299871,496782,814671,1396395],
         backgroundColor:['#27ae60','#27ae60','#27ae60','#f39c12','#f39c12','#e74c3c','#e74c3c'],
         borderRadius:8,
       }]

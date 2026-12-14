@@ -195,9 +195,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <li class="conc-item">
       <div class="conc-num">C3</div>
       <div class="conc-body">
-        <div class="conc-title">Effiziente Modelle erreichen vergleichbare Leistung mit einem Bruchteil der Auswirkung</div>
-        <p class="conc-text">Der 100-fache Unterschied im CO2-Fußabdruck zwischen GPT-4 (1.820.000 kg CO₂) und Claude Sonnet (18.200 kg CO₂) für gleichwertige Aufgaben zeigt, dass ökologische Effizienz eine Designentscheidung ist, kein technischer Kompromiss. DeepSeek-R1 (Januar 2025) bekräftigte diese Schlussfolgerung, indem es vergleichbare Leistung zu GPT-4o mit etwa 96% weniger Ressourcen erreichte.</p>
-        <span class="conc-data">100× Unterschied · gleiche funktionale Fähigkeiten</span>
+        <div class="conc-title">Llama 2: 70B gegen 7B</div>
+        <p class="conc-text">Ein Wechsel von Parameter 7B auf 70B führt zu einer 9,3-fachen Erhöhung des CO₂-Ausstoßes im Betrieb. Geografische Schwankungen von bis zu 90 % je nach Strommix des Rechenzentrums.</p>
+        <span class="conc-data">×9,3 Unterschied · 10× mehr Parameter</span>
       </div>
     </li>
     <li class="conc-item">
@@ -240,7 +240,7 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <div class="id-grid">
       <div class="id-cell"><span class="id-val" style="color:#a8b8f8">27</span><span class="id-label">Analysierte Modelle</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0,56</span><span class="id-label">Wissenschaftliche Korrelation</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#fca5a5">100×</span><span class="id-label">Unterschied GPT-4 vs. Claude</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#fca5a5">×9.3</span><span class="id-label">Llama 2: 70B gegen 7B</span></div>
       <div class="id-cell"><span class="id-val" style="color:#67e8f9">700K L</span><span class="id-label">GPT-3-Trainingswasser</span></div>
       <div class="id-cell"><span class="id-val" style="color:#fdba74">1,2–5 Mt</span><span class="id-label">KI-Elektroschrott bis 2030</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">945 TWh</span><span class="id-label">Rechenzentrumsenergie 2030</span></div>
@@ -260,8 +260,8 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="contrib-grid">
     <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">Öffentliche und reproduzierbare Formel</div><p class="contrib-text">Anhand der von den einzelnen Quellen veröffentlichten Daten gibt die Formel 12 offizielle Zahlen wieder (mittlerer Fehler 0,09 %) und ist unter der Lizenz CC BY-NC 4.0 öffentlich zugänglich.</p></div>
     <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">Tabelle mit 27 Modellen und Literaturangaben</div><p class="contrib-text">Vergleichstabelle von KI-Modellen mit veröffentlichten Trainings-CO₂-Werten, einschließlich LLMs, Bildverarbeitungsmodellen und spezialisierten Modellen, mit Literaturangaben zu den jeweiligen Zahlen.</p></div>
-    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Integration der Wasserauswirkung</div><p class="contrib-text">Erste Integration der Wasserauswirkung neben Kohlenstoff in einem einzigen methodischen Rahmen mit verifizierten Daten von 2023–2025.</p></div>
-    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Rahmen mit 5 Dimensionen</div><p class="contrib-text">Erstes Paper, das CO₂, Wasser, Elektroschrott, Mineralien und Biodiversität in einem einzigen kohärenten wissenschaftlichen Rahmen mit empirischer Evidenz für jede Dimension integriert.</p></div>
+    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Integration der Wasserauswirkung</div><p class="contrib-text">Einbeziehung der Auswirkungen auf den Wasserhaushalt zusammen mit denen auf den Kohlenstoffhaushalt in einen einheitlichen methodischen Rahmen mit verifizierten Daten aus den Jahren 2023–2025.</p></div>
+    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Rahmen mit 5 Dimensionen</div><p class="contrib-text">Ein Rahmen, der CO₂, Wasser, Elektroschrott, Mineralien und Biodiversität in einem einzigen, schlüssigen wissenschaftlichen Modell vereint, mit veröffentlichten Quellen für jede Dimension.</p></div>
     <div class="contrib c5"><span class="contrib-icon">⚡</span><div class="contrib-title">Öffentlicher interaktiver Rechner — 3 Module</div><p class="contrib-text">Zugängliches Werkzeug unter https://lizzy0981.github.io/calculadora-huella-carbono-ia/ mit Modulen für Training, Inferenz (Jegham et al. 2025) und Carbon-ROI-Rechner, in 11 Sprachen, das es jeder Person ermöglicht, die Umwelt- und Finanzauswirkung jedes KI-Modells zu schätzen.</p></div>
   </div>
 
@@ -323,10 +323,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   new Chart(document.getElementById('chartFinalSynthesis'), {
     type:'bar',
     data:{
-      labels:['Unterschied GPT-4 vs. Claude Sonnet (Kohlenstoff)','Geografische Variation (Island vs. Polen)'],
+      labels:['Llama 2: 70B gegen 7B','Geografische Variation (Island vs. Polen)'],
       datasets:[{
         label:'Unterschiedsfaktor (×)',
-        data:[100, 90],
+        data:[9.3, 90],
         backgroundColor:['#f87171','#c4b5fd'],
         borderRadius:10,
       }]
