@@ -27,10 +27,11 @@ La reproducción verifica la implementación de la fórmula con los insumos que 
 - Luccioni, A. S., Viguier, S., & Ligozat, A.-L. (2022). Estimating the carbon footprint of BLOOM. arXiv:2211.02001.
 - Meta AI. (2024). *Llama 3 model card*. https://github.com/meta-llama/llama3
 - Patterson, D., et al. (2021). Carbon emissions and large neural network training. arXiv:2104.10350.
-- Rae, J. W., et al. (2021). Scaling language models: Methods, analysis & insights from training Gopher. arXiv:2112.11446.
+- Rae, J. W., Borgeaud, S., Cai, T., et al. (2021). Scaling language models: Methods, analysis & insights from training Gopher. arXiv:2112.11446. (Apéndice F: 380 tCO₂e netas; 4096 TPUv3, 920 h, 283 W por chip, PUE 1.08, 0.33 tCO₂e/MWh. Verificado en el original: 283 W × 4096 × 920 h × 1.08 × 0.33 ≈ 380 t.)
 - Strubell, E., Ganesh, A., & McCallum, A. (2019). Energy and policy considerations for deep learning in NLP. *ACL 2019*.
 - Touvron, H., et al. (2023a). LLaMA: Open and efficient foundation language models. arXiv:2302.13971.
 - Touvron, H., et al. (2023b). Llama 2: Open foundation and fine-tuned chat models. arXiv:2307.09288.
 - Zhang, S., et al. (2022). OPT: Open pre-trained transformer language models. arXiv:2205.01068.
 
 Las filas de la tabla del paper marcadas con asterisco (*) son estimaciones propias: no existe cifra oficial publicada.
+- Guo, D., Yang, D., Zhang, H., et al. (2025). DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning. *Nature*, 645, 633–638. https://doi.org/10.1038/s41586-025-09422-z
