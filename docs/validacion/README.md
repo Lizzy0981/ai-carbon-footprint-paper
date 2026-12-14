@@ -13,8 +13,8 @@
 |---|---|
 | R² parámetros → CO₂ (log-log, 27 modelos) | 0.56 (pendiente 0.76, IC 95 % 0.48–1.04) |
 | R² parámetros → CO₂ (solo modelos densos, n=24) | 0.74 |
-| R² parámetros → energía (12 modelos con insumos publicados) | 0.89 |
-| Reproducción de la fórmula con insumos publicados (12 casos) | error medio 0.09 %, máximo 0.45 % |
+| R² parámetros → energía (13 modelos con insumos publicados) | 0.89 |
+| Reproducción de la fórmula con insumos publicados (13 casos) | error medio 0.08 %, máximo 0.45 % |
 
 La reproducción verifica la implementación de la fórmula con los insumos que publica cada fuente. No mide la capacidad de predecir modelos sin datos publicados.
 
