@@ -6,7 +6,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--0274--5624-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-0274-5624)
 [![R² Score](https://img.shields.io/badge/Correlación-R²%3D0.56-blue?style=for-the-badge&logo=chartdotjs)](es/resultados.html)
 [![Models](https://img.shields.io/badge/Modelos_Analizados-30%2B-orange?style=for-the-badge&logo=openai)](es/resultados.html)
-[![References](https://img.shields.io/badge/Referencias-47_verificadas-success?style=for-the-badge&logo=googlescholar)](es/referencias.html)
+[![References](https://img.shields.io/badge/Referencias-63_verificadas-success?style=for-the-badge&logo=googlescholar)](es/referencias.html)
 [![Languages](https://img.shields.io/badge/Paper-14_idiomas-purple?style=for-the-badge&logo=googletranslate)](#-idiomas--languages)
 [![License](https://img.shields.io/badge/Licencia-CC_BY--NC_4.0-yellow?style=for-the-badge&logo=creativecommons)](LICENSE)
 
@@ -23,7 +23,7 @@ Marco científico integral que cuantifica el impacto ambiental de los modelos de
 📄 │   METODOLOGÍA CIENTÍFICA — HUELLA DE CARBONO EN MODELOS DE IA       │ 📄
 🔬 │                    Díaz Familia (2026) · v1.0.0                     │ 🔬
 📊 │                                                                      │ 📊
-🌍 │  🇪🇸🇺🇸🇫🇷🇵🇹🇩🇪🇮🇹🇷🇺🇹🇷🇸🇦🇮🇱🇯🇵🇰🇷🇨🇳🇮🇩  14 idiomas · 13 secciones · 47 referencias  │ 🌍
+🌍 │  🇪🇸🇺🇸🇫🇷🇵🇹🇩🇪🇮🇹🇷🇺🇹🇷🇸🇦🇮🇱🇯🇵🇰🇷🇨🇳🇮🇩  14 idiomas · 13 secciones · 63 referencias  │ 🌍
 💧 │  🌫️ Carbono · 💧 Agua · 🗑️ E-Waste · ⛏️ Minerales · 🌱 Biodiversidad│ 💧
 🧮 │  R²=0.56 · error 0.09 %  ·  Calculadora pública en 14 idiomas          │ 🧮
 📈 │  15 gráficos animados · Chart.js · scroll-reveal en las 182 páginas │ 📈
@@ -85,7 +85,7 @@ Este paper está disponible en **14 idiomas completos**, con estructura idéntic
 - 🔬 **§6 Discusión** — cambio de paradigma, comparación con literatura, limitaciones
 - ✅ **§7 Recomendaciones** — 21 recomendaciones para 5 tipos de actores
 - 🏁 **§8 Conclusiones** — 7 hallazgos principales, contribuciones originales, llamado a la acción
-- 📚 **Referencias** — 47 fuentes verificadas (peer-reviewed, institucionales, corporativas)
+- 📚 **Referencias** — 63 fuentes verificadas (peer-reviewed, institucionales, corporativas)
 
 ### 📊 **15 Gráficos Científicos Animados**
 Visualizaciones interactivas con Chart.js y animaciones scroll-reveal en las 182 páginas (13 secciones × 14 idiomas): factor de carbono por región, correlación parámetros-emisiones, escenarios de e-waste, concentración de mercado de minerales, y más.
@@ -133,7 +133,7 @@ Agua (L)  = Energía (kWh) × 1.8 L/kWh    [Li et al., UC Riverside, 2023]
 🌍 Springer Nature     — Carbon Neutral Systems (2025)
 ```
 
-> 📖 Ver las **47 referencias completas** en [`es/referencias.html`](es/referencias.html) / [`en/referencias.html`](en/referencias.html)
+> 📖 Ver las **63 referencias completas** en [`es/referencias.html`](es/referencias.html) / [`en/referencias.html`](en/referencias.html)
 
 ---
 
@@ -237,7 +237,7 @@ Este repositorio incluye un archivo [`CITATION.cff`](CITATION.cff) — GitHub ge
 - [x] ⛏️ Integración de minerales críticos y biodiversidad
 - [x] 🔬 Sección de discusión con comparación de literatura y limitaciones
 - [x] ✅ 21 recomendaciones para 5 tipos de actores
-- [x] 📚 47 referencias verificadas (peer-reviewed, institucionales, corporativas)
+- [x] 📚 63 referencias verificadas (peer-reviewed, institucionales, corporativas)
 - [x] 🌍 Traducción completa al inglés — 13 páginas, navegación cruzada
 - [x] 🌐 Traducción a 9 idiomas adicionales — FR, PT, RU, TR, AR, HE, JA, KO, ZH (13 páginas cada uno, 143 páginas totales)
 - [x] 🔤 Selector de idioma con detección automática y hreflang tags para SEO en `index.html`
@@ -325,7 +325,7 @@ Este trabajo se construye sobre la investigación fundacional de:
 🌿 ┌──────────────────────────────────────────────────────────────────┐ 🌿
 📄 │           🔬 SCIENTIFICALLY VALIDATED — R²=0.56 · 0.09% ERROR 🔬   │ 📄
 🌍 │           14 LANGUAGES · ES/EN ORIGINALS — 13 SECTIONS EACH      │ 🌍
-📊 │            27 MODELS ANALYZED · 47 VERIFIED REFERENCES         │ 📊
+📊 │            27 MODELS ANALYZED · 63 VERIFIED REFERENCES         │ 📊
 💧 │        5 DIMENSIONS — CARBON · WATER · E-WASTE · MINERALS       │ 💧
 🆔 │             ORCID 0009-0009-0274-5624 · CC BY-NC 4.0            │ 🆔
 ✨ └──────────────────────────────────────────────────────────────────┘ ✨

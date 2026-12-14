@@ -20,7 +20,8 @@
     'discusion',
     'recomendaciones',
     'conclusiones',
-    'referencias'
+    'referencias',
+    'anexo'
   ];
 
   // Detecta si la página actual usa un sufijo de idioma en el nombre de archivo
