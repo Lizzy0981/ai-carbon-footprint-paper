@@ -40,7 +40,7 @@
 | Tierras raras | レアアース（希土類元素） |
 
 ## Notas de estilo
-- Números, fórmulas, unidades (kg CO₂, R²=0.89, <6%, litros, TWh) → **NUNCA se traducen ni reformatean**.
+- Números, fórmulas, unidades (kg CO₂, R²=0.56, <0.5%, litros, TWh) → **NUNCA se traducen ni reformatean**.
 - Nombres propios de autores/estudios citados (Strubell et al., Patterson, Luccioni, IEA, Nature Comp. Sci.) → **se mantienen exactamente igual**.
 - Rutas de archivo (`../assets/...`), clases CSS, IDs → **se mantienen intactas**.
 - Idioma CJK: verificar el uso correcto de puntuación de ancho completo（、。「」）en el texto corrido, y mantener números y unidades en formato occidental estándar.

@@ -35,7 +35,18 @@
   var SUFFIX = detectSuffix();
   var SECTIONS = BASE_SECTIONS.map(function (name) { return name + SUFFIX + '.html'; });
 
+  // PDF completo ya generado: se abre en el visor del navegador (con botón de descarga).
+  var LANGS = ['es','en','fr','pt','de','it','ru','tr','ar','he','ja','ko','zh','id'];
   window.downloadFullPaper = function () {
+    var m = window.location.pathname.match(/\/([a-z]{2})\/[^\/]*$/);
+    if (m && LANGS.indexOf(m[1]) !== -1) {
+      window.open('../assets/pdf/paper-completo-' + m[1] + '.pdf', '_blank', 'noopener');
+      return;
+    }
+    window.printFullPaper();
+  };
+
+  window.printFullPaper = function () {
     var win = window.open('', '_blank');
     if (!win) {
       alert('El navegador bloqueó la ventana emergente. Por favor permite pop-ups para este sitio e inténtalo de nuevo.');
@@ -64,7 +75,7 @@
     var loadedCount = 0;
     var total = SECTIONS.length;
 
-    SECTIONS.forEach(function (src) {
+    SECTIONS.forEach(function (src, idx) {
       var iframe = win.document.createElement('iframe');
       iframe.src = src;
       iframe.style.height = '400px'; // altura provisional hasta que cargue
@@ -76,6 +87,8 @@
             doc.body ? doc.body.scrollHeight : 0
           );
           iframe.style.height = h + 'px';
+          // La portada ocupa exactamente una hoja A4 (área imprimible con márgenes estándar)
+          if (idx === 0) iframe.style.height = '1040px';
         } catch (e) {
           // Si por algún motivo no se puede leer la altura, se deja un valor generoso
           iframe.style.height = '1600px';

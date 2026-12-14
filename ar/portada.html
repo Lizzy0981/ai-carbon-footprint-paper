@@ -332,6 +332,10 @@ body::after{
     print-color-adjust: exact !important;
     color-adjust: exact !important;
   }
+  html, body { min-height: 0 !important; height: auto !important; }
+  body { display: block !important; padding: 0 !important; }
+  body::before, body::after { display: none !important; }
+  .cover { margin: 0 auto !important; padding-top: 22px !important; zoom: 0.8; }
   .cover-nav { display: none !important; }
   .contact-row { display: none !important; }
   .qr-section { display: none !important; }
@@ -370,8 +374,8 @@ body::after{
 
   <div class="stats-row">
     <div class="stat"><span class="stat-n">+30</span><span class="stat-l">نموذجاً محللاً</span></div>
-    <div class="stat"><span class="stat-n">R²=0.89</span><span class="stat-l">الارتباط</span></div>
-    <div class="stat"><span class="stat-n">&lt;6%</span><span class="stat-l">الخطأ مقارنة بالبيانات الرسمية</span></div>
+    <div class="stat"><span class="stat-n">R²=0.56</span><span class="stat-l">الارتباط</span></div>
+    <div class="stat"><span class="stat-n">&lt;0.5%</span><span class="stat-l">الخطأ مقارنة بالبيانات الرسمية</span></div>
     <div class="stat"><span class="stat-n">47</span><span class="stat-l">مرجعاً</span></div>
   </div>
 

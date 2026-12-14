@@ -40,7 +40,7 @@
 | Tierras raras | 희토류 |
 
 ## Notas de estilo
-- Números, fórmulas, unidades (kg CO₂, R²=0.89, <6%, litros, TWh) → **NUNCA se traducen ni reformatean**.
+- Números, fórmulas, unidades (kg CO₂, R²=0.56, <0.5%, litros, TWh) → **NUNCA se traducen ni reformatean**.
 - Nombres propios de autores/estudios citados (Strubell et al., Patterson, Luccioni, IEA, Nature Comp. Sci.) → **se mantienen exactamente igual**.
 - Rutas de archivo (`../assets/...`), clases CSS, IDs → **se mantienen intactas**.
 - Idioma CJK/Hangul: mantener números y unidades en formato occidental estándar; verificar el uso correcto de partículas gramaticales coreanas (은/는, 이/가) tras términos técnicos en inglés.

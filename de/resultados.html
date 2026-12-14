@@ -121,7 +121,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <div class="hdr-inner">
     <div class="badge">Abschnitt 2 — Ergebnisse</div>
     <h1>Ergebnisse: CO2-Fußabdruck pro Modell</h1>
-    <p>Analyse von 30+ KI-Modellen — Sprachmodelle, Vision, spezialisiert — mit statistischen Korrelationen und geografischen Vergleichen</p>
+    <p>Analyse von 27 KI-Modellen — Sprachmodelle, Vision, spezialisiert — mit statistischen Korrelationen und geografischen Vergleichen</p>
   </div>
 </div>
 
@@ -130,7 +130,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p style="font-family:'Inter',sans-serif;font-size:12px;color:#1a8449;font-style:italic;text-align:center;margin-bottom:24px;">Übersetzung des geprüften spanischen/englischen Originals. Im Falle von Abweichungen ist das Original maßgeblich.</p>
 
   <div class="key-findings">
-    <div class="kf a"><span class="kf-val">R²=0.89</span><div class="kf-label">Korrelation Parameter → CO₂</div><div class="kf-note">p&lt;0.001 — statistisch signifikant</div></div>
+    <div class="kf a"><span class="kf-val">R²=0.56</span><div class="kf-label">Korrelation Parameter → CO₂</div><div class="kf-note">p&lt;0.001 — statistisch signifikant</div></div>
     <div class="kf b"><span class="kf-val">100×</span><div class="kf-label">Unterschied GPT-4 vs. Claude</div><div class="kf-note">Gleiche Aufgabe, radikal unterschiedliche Wirkung</div></div>
     <div class="kf c"><span class="kf-val">1,820,000</span><div class="kf-label">kg CO₂ — GPT-4-Training</div><div class="kf-note">≈ 400 Autos über ihre gesamte Lebensdauer</div></div>
     <div class="kf d"><span class="kf-val">90%</span><div class="kf-label">Max. Abweichung nach Geografie</div><div class="kf-note">Island vs. Polen — gleiches Modell, sehr unterschiedliche Wirkung</div></div>
@@ -143,27 +143,27 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
     <table class="results">
       <thead><tr><th>Modell</th><th>Unternehmen</th><th>Parameter</th><th>Hardware</th><th>Geschätztes CO₂ (kg)</th><th>Typ</th></tr></thead>
       <tbody>
-        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76T (MoE)</td><td>~25,000× H100</td><td class="em-vhi">1,820,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-3.5</strong></td><td>OpenAI/Microsoft</td><td>175B</td><td>~10,000× A100</td><td class="em-vhi">552,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>PaLM 2 (Bison)</strong></td><td>Google</td><td>340B</td><td>~6,144× TPU v4</td><td class="em-hi">245,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56T</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70B</td><td>~16,000× H100</td><td class="em-hi">183,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8B</td><td>~2,048× H100</td><td class="em-mid">22,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>N/A (geschätzt ~52B)</td><td>~4,096× H100</td><td class="em-mid">54,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>N/A (geschätzt ~10B)</td><td>~1,024× H100</td><td class="em-lo">18,200</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3B</td><td>~512× A100</td><td class="em-vlo">4,800</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110M</td><td>64× TPU v3</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5B</td><td>32× V100</td><td class="em-vlo">78</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5B</td><td>~4,096× A100</td><td class="em-hi">89,000</td><td><span class="cat-tag ct-vis">Bild</span></td></tr>
-        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5B</td><td>~256× A100</td><td class="em-mid">8,600</td><td><span class="cat-tag ct-vis">Bild</span></td></tr>
-        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>N/A</td><td>N/A (geschätzt)</td><td class="em-hi">~120,000</td><td><span class="cat-tag ct-vis">Bild</span></td></tr>
-        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671B (MoE)</td><td>~2,048× H800</td><td class="em-mid">58,000</td><td><span class="cat-tag ct-spec">Reasoning</span></td></tr>
-        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>3.8B</td><td>~512× A100</td><td class="em-vlo">3,200</td><td><span class="cat-tag ct-small">SLM</span></td></tr>
+        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76T (MoE)</td><td>~25,000× H100</td><td class="em-vhi">1,820,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-3</strong></td><td>OpenAI/Microsoft</td><td>175B</td><td>~10,000× V100</td><td class="em-vhi">552,100</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>PaLM (540B)</strong></td><td>Google</td><td>540B</td><td>6,144× TPU v4</td><td class="em-hi">271,430</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56T</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70B</td><td>~16,000× H100</td><td class="em-vhi">1,900,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8B</td><td>~2,048× H100</td><td class="em-hi">390,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>N/A (geschätzt ~52B)</td><td>~4,096× H100</td><td class="em-mid">54,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>N/A (geschätzt ~10B)</td><td>~1,024× H100</td><td class="em-lo">18,200*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3B</td><td>~512× A100</td><td class="em-vlo">4,800*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110M</td><td>64× V100</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5B</td><td>32× V100</td><td class="em-vlo">78*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5B</td><td>~4,096× A100</td><td class="em-hi">89,000*</td><td><span class="cat-tag ct-vis">Bild</span></td></tr>
+        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5B</td><td>~256× A100</td><td class="em-mid">8,600*</td><td><span class="cat-tag ct-vis">Bild</span></td></tr>
+        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>N/A</td><td>N/A (geschätzt)</td><td class="em-hi">~120,000*</td><td><span class="cat-tag ct-vis">Bild</span></td></tr>
+        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671B (MoE)</td><td>~2,048× H800</td><td class="em-mid">58,000*</td><td><span class="cat-tag ct-spec">Reasoning</span></td></tr>
+        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>3.8B</td><td>~512× A100</td><td class="em-vlo">3,200*</td><td><span class="cat-tag ct-small">SLM</span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="source-note"><strong>Methodischer Hinweis:</strong> Mit N/A markierte Werte spiegeln die mangelnde Transparenz der Branche wider. Die Schätzungen stammen aus technischen Veröffentlichungen, Unternehmensankündigungen und externen Forschungsarbeiten. Durchschnittlicher Fehler vs. verfügbare offizielle Daten: &lt;6%.</div>
+  <div class="source-note"><strong>Methodischer Hinweis:</strong> Eigene Schätzung: Für die mit einem Sternchen gekennzeichneten Zeilen liegen keine offiziellen Zahlen vor. Die übrigen Zahlen stammen von Strubell et al. (2019), Patterson et al. (2021), Chowdhery et al. (2022) und Meta AI (2024). Die Werte „k. A.“ spiegeln die Intransparenz der Branche wider.</div>
 
   <div class="sh"><span class="sh-num">2.2</span>Vergleichsvisualisierung: Modelle nach Emissionen</div>
 
@@ -197,7 +197,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   </div>
 
   <div class="sh"><span class="sh-num">2.4</span>Korrelation Parameter–Emissionen: Potenzgesetz</div>
-  <p class="body-text">Die statistische Analyse der 30+ Modelle zeigt eine Korrelation nach Potenzgesetz zwischen der Anzahl der Parameter und den CO₂-Emissionen (R²=0,89, p&lt;0,001). Jede Verdopplung der Parameteranzahl führt zu einem Anstieg der Emissionen um etwa das 1,6-fache. Diese Beziehung ist nicht linear: der Übergang von 7B zu 70B Parametern (~10×) führt zu etwa 16× mehr Emissionen. Die Korrelation bestätigt, dass die Modellgröße der zuverlässigste Prädiktor für die Umweltauswirkung ist, obwohl Geografie und verwendete Hardware erhebliche Abweichungen verursachen.</p>
+  <p class="body-text">Die statistische Analyse der 27 Modelle mit veröffentlichten Trainings-CO₂-Werten (Tabelle A1) zeigt eine Potenzgesetz-Beziehung zwischen der Anzahl der Parameter und den CO₂-Emissionen (R² = 0,56 auf einer logarithmisch-logarithmischen Skala, p &lt; 0,001; Steigung 0,76, 95 %-KI 0,48–1,04). Bei den dichten Modellen steigt die Anpassungsgüte auf R² = 0,74 (Steigung 0,99). Eine Verdopplung der Parameter führt im Durchschnitt zu einer 1,7-fachen Erhöhung des CO₂-Ausstoßes (×2,0 bei dichten Modellen), während eine Verzehnfachung der Parameter diesen um das 5,8-Fache erhöht (×9,7 bei dichten Modellen). Zwischen den Parametern und der Trainingsenergie beträgt R² = 0,89 in 12 Modellen mit veröffentlichten Eingabedaten (n = 12). Die verbleibende Streuung des CO₂-Verbrauchs ist auf die Trainingstoken und die Kohlenstoffintensität der einzelnen Rechenzentren zurückzuführen, die zwischen BLOOM und GPT-3 um den Faktor 7,5 variiert.</p>
 
 </div>
 
@@ -232,10 +232,10 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   new Chart(document.getElementById('chartModelsCO2'), {
     type:'bar',
     data:{
-      labels:['GPT-4','Gemini Ultra','Midjourney v6','GPT-3.5','DALL-E 3','PaLM 2','LLaMA 3 70B','DeepSeek-R1','Claude 3 Opus','Stable Diff. XL','LLaMA 3 8B','Claude Sonnet','Mistral 7B','Phi-3 Mini','GPT-2 XL','BERT Base'],
+      labels:['GPT-4*','Gemini Ultra*','Midjourney v6*','GPT-3','DALL-E 3*','PaLM 540B','LLaMA 3 70B','DeepSeek-R1*','Claude 3 Opus*','Stable Diff. XL*','LLaMA 3 8B','Claude Sonnet*','Mistral 7B*','Phi-3 Mini*','GPT-2 XL*','BERT Base'],
       datasets:[{
         label:'kg CO₂',
-        data:[1820000,1100000,120000,552000,89000,245000,183000,58000,54000,8600,22000,18200,4800,3200,78,652],
+        data:[1820000,1100000,120000,552100,89000,271430,1900000,58000,54000,8600,390000,18200,4800,3200,78,652],
         backgroundColor:(ctx)=>{
           const v=ctx.raw||0;
           if(v>500000) return '#c0392b';
