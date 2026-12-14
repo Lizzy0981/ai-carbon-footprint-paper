@@ -143,18 +143,18 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
     <table class="results">
       <thead><tr><th>モデル</th><th>企業</th><th>パラメータ数</th><th>ハードウェア</th><th>推定CO₂ (kg)</th><th>種類</th></tr></thead>
       <tbody>
-        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76T (MoE)</td><td>~25,000× H100</td><td class="em-vhi">1,820,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.8T (MoE)</td><td>~25,000× A100</td><td class="em-vhi">1,820,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
         <tr><td><strong>GPT-3</strong></td><td>OpenAI/Microsoft</td><td>175B</td><td>~10,000× V100</td><td class="em-vhi">552,100</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
         <tr><td><strong>PaLM (540B)</strong></td><td>Google</td><td>540B</td><td>6,144× TPU v4</td><td class="em-hi">271,430</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56T</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56T</td><td>N/D</td><td class="em-vhi">1,100,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
         <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70B</td><td>~16,000× H100</td><td class="em-vhi">1,900,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
         <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8B</td><td>~2,048× H100</td><td class="em-hi">390,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>非公表（推定~52B）</td><td>~4,096× H100</td><td class="em-mid">54,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>非公表（推定~10B）</td><td>~1,024× H100</td><td class="em-lo">18,200*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3B</td><td>~512× A100</td><td class="em-vlo">4,800*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>非公表</td><td>N/D</td><td class="em-mid">54,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>非公表</td><td>N/D</td><td class="em-lo">18,200*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3B</td><td>N/D</td><td class="em-vlo">4,800*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
         <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110M</td><td>64× V100</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5B</td><td>32× V100</td><td class="em-vlo">78*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5B</td><td>~4,096× A100</td><td class="em-hi">89,000*</td><td><span class="cat-tag ct-vis">画像</span></td></tr>
+        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5B</td><td>32× TPU v3</td><td class="em-vlo">78*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5B</td><td>N/D</td><td class="em-hi">89,000*</td><td><span class="cat-tag ct-vis">画像</span></td></tr>
         <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5B</td><td>~256× A100</td><td class="em-mid">8,600*</td><td><span class="cat-tag ct-vis">画像</span></td></tr>
         <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>非公表</td><td>非公表（推定）</td><td class="em-hi">~120,000*</td><td><span class="cat-tag ct-vis">画像</span></td></tr>
         <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671B (MoE)</td><td>~2,048× H800</td><td class="em-mid">58,000*</td><td><span class="cat-tag ct-spec">推論</span></td></tr>
@@ -163,7 +163,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
     </table>
   </div>
 
-  <div class="source-note"><strong>方法論的注記：</strong> 独自推計：アスタリスクが付された行については、公表された公式数値は存在しない。その他の数値は、Strubell et al. (2019)、Patterson et al. (2021)、Chowdhery et al. (2022)、およびMeta AI (2024) に基づく。N/D の値は、当該業界の情報開示が不十分なことを示している。</div>
+  <div class="source-note"><strong>方法論的注記：</strong> 独自推計：アスタリスクが付された行については、公表された公式数値は存在しない。その他の数値は、Strubell et al. (2019)、Patterson et al. (2021)、Chowdhery et al. (2022)、およびMeta AI (2024) に基づく。N/D の値は、当該業界の情報開示が不十分なことを示している。 GPT-4: SemiAnalysis (2023); DeepSeek: DeepSeek-AI (2024).</div>
 
   <div class="sh"><span class="sh-num">2.2</span>比較可視化：排出量別モデル</div>
 
