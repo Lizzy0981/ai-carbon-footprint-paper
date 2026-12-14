@@ -130,9 +130,9 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p style="font-family:'Inter',sans-serif;font-size:12px;color:#1a8449;font-style:italic;text-align:center;margin-bottom:24px;">תרגום למקור המאומת בספרדית/אנגלית. במקרה של סתירה, הטקסט המקורי גובר.</p>
 
   <div class="key-findings">
-    <div class="kf a"><span class="kf-val">R²=0.89</span><div class="kf-label">מתאם פרמטרים ל-CO₂</div><div class="kf-note">p&lt;0.001 — מובהק סטטיסטית</div></div>
-    <div class="kf b"><span class="kf-val">×100</span><div class="kf-label">הפרש GPT-4 לעומת Claude</div><div class="kf-note">אותה משימה, השפעה שונה בתכלית</div></div>
-    <div class="kf c"><span class="kf-val">1,820,000</span><div class="kf-label">ק"ג CO₂ — אימון GPT-4</div><div class="kf-note">≈ 400 מכוניות לאורך כל חייהן</div></div>
+    <div class="kf a"><span class="kf-val">R²=0.56</span><div class="kf-label">מתאם פרמטרים ל-CO₂</div><div class="kf-note">p&lt;0.001 — מובהק סטטיסטית</div></div>
+    <div class="kf b"><span class="kf-val">×9.3</span><div class="kf-label">Llama 2: 70B לעומת 7B</div><div class="kf-note">פי 10 יותר פרמטרים, פי 9.3 יותר CO₂ (Touvron et al., 2023b)</div></div>
+    <div class="kf c"><span class="kf-val">1,900,000</span><div class="kf-label">ק"ג CO₂ — Llama 3 70B, אימון</div><div class="kf-note">≈ 33 מכוניות לאורך כל חיי השירות שלהן (Strubell et al., 2019)</div></div>
     <div class="kf d"><span class="kf-val">90%</span><div class="kf-label">שונות מקסימלית לפי גיאוגרפיה</div><div class="kf-note">איסלנד לעומת פולין — אותו מודל, השפעה שונה מאוד</div></div>
   </div>
 
@@ -143,27 +143,27 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
     <table class="results">
       <thead><tr><th>מודל</th><th>חברה</th><th>פרמטרים</th><th>חומרה</th><th>CO₂ מוערך (ק"ג)</th><th>סוג</th></tr></thead>
       <tbody>
-        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76 טריליון (MoE)</td><td>~25,000× H100</td><td class="em-vhi">1,820,000</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>GPT-3.5</strong></td><td>OpenAI/Microsoft</td><td>175 מיליארד</td><td>~10,000× A100</td><td class="em-vhi">552,000</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>PaLM 2 (Bison)</strong></td><td>Google</td><td>340 מיליארד</td><td>~6,144× TPU v4</td><td class="em-hi">245,000</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56 טריליון</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70 מיליארד</td><td>~16,000× H100</td><td class="em-hi">183,000</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8 מיליארד</td><td>~2,048× H100</td><td class="em-mid">22,000</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>לא ידוע (הערכה ~52 מיליארד)</td><td>~4,096× H100</td><td class="em-mid">54,000</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>לא ידוע (הערכה ~10 מיליארד)</td><td>~1,024× H100</td><td class="em-lo">18,200</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3 מיליארד</td><td>~512× A100</td><td class="em-vlo">4,800</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110 מיליון</td><td>64× TPU v3</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5 מיליארד</td><td>32× V100</td><td class="em-vlo">78</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
-        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5 מיליארד</td><td>~4,096× A100</td><td class="em-hi">89,000</td><td><span class="cat-tag ct-vis">תמונה</span></td></tr>
-        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5 מיליארד</td><td>~256× A100</td><td class="em-mid">8,600</td><td><span class="cat-tag ct-vis">תמונה</span></td></tr>
-        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>לא ידוע</td><td>לא ידוע (הערכה)</td><td class="em-hi">~120,000</td><td><span class="cat-tag ct-vis">תמונה</span></td></tr>
-        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671 מיליארד (MoE)</td><td>~2,048× H800</td><td class="em-mid">58,000</td><td><span class="cat-tag ct-spec">הסקה</span></td></tr>
-        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>3.8 מיליארד</td><td>~512× A100</td><td class="em-vlo">3,200</td><td><span class="cat-tag ct-small">מודל שפה קטן</span></td></tr>
+        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76 טריליון (MoE)</td><td>~25,000× H100</td><td class="em-vhi">1,820,000*</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>GPT-3</strong></td><td>OpenAI/Microsoft</td><td>175 מיליארד</td><td>~10,000× V100</td><td class="em-vhi">552,100</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>PaLM (540B)</strong></td><td>Google</td><td>340 מיליארד</td><td>6,144× TPU v4</td><td class="em-hi">271,430</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56 טריליון</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000*</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70 מיליארד</td><td>~16,000× H100</td><td class="em-vhi">1,900,000</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8 מיליארד</td><td>~2,048× H100</td><td class="em-hi">390,000</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>לא ידוע (הערכה ~52 מיליארד)</td><td>~4,096× H100</td><td class="em-mid">54,000*</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>לא ידוע (הערכה ~10 מיליארד)</td><td>~1,024× H100</td><td class="em-lo">18,200*</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3 מיליארד</td><td>~512× A100</td><td class="em-vlo">4,800*</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110 מיליון</td><td>64× V100</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5 מיליארד</td><td>32× V100</td><td class="em-vlo">78*</td><td><span class="cat-tag ct-llm">מודל שפה</span></td></tr>
+        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5 מיליארד</td><td>~4,096× A100</td><td class="em-hi">89,000*</td><td><span class="cat-tag ct-vis">תמונה</span></td></tr>
+        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5 מיליארד</td><td>~256× A100</td><td class="em-mid">8,600*</td><td><span class="cat-tag ct-vis">תמונה</span></td></tr>
+        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>לא ידוע</td><td>לא ידוע (הערכה)</td><td class="em-hi">~120,000*</td><td><span class="cat-tag ct-vis">תמונה</span></td></tr>
+        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671 מיליארד (MoE)</td><td>~2,048× H800</td><td class="em-mid">58,000*</td><td><span class="cat-tag ct-spec">הסקה</span></td></tr>
+        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>3.8 מיליארד</td><td>~512× A100</td><td class="em-vlo">3,200*</td><td><span class="cat-tag ct-small">מודל שפה קטן</span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="source-note"><strong>הערה מתודולוגית:</strong> הערכים המסומנים "לא ידוע" משקפים את חוסר השקיפות של התעשייה. האומדנים מבוססים על פרסומים טכניים, הודעות חברות ומאמרי מחקר חיצוניים. שגיאה ממוצעת לעומת נתונים רשמיים זמינים: &lt;6%.</div>
+  <div class="source-note"><strong>הערה מתודולוגית:</strong> הערכה עצמית: אין נתון רשמי שפורסם עבור השורות המסומנות בכוכבית. יתר הנתונים לקוחים מ-Strubell et al. (2019), Patterson et al. (2021), Chowdhery et al. (2022) ו-Meta AI (2024). הערכים N/D משקפים את חוסר השקיפות של הענף.</div>
 
   <div class="sh"><span class="sh-num">2.2</span>הדמיה השוואתית: מודלים לפי פליטות</div>
 
@@ -177,13 +177,13 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p class="body-text">כאשר מאמנים את אותו מודל GPT-3 (175 מיליארד) עם אותה תשתית אך במיקומים גיאוגרפיים שונים, טביעת הרגל הפחמנית משתנה באופן דרמטי — עד פי 90 בין התרחיש היעיל ביותר לפחות היעיל.</p>
 
   <div class="geo-grid">
-    <div class="geo-card clean"><div class="geo-title">🇮🇸 איסלנד</div><span class="geo-val">28,800 ק"ג</span><p class="geo-note">100% גיאותרמי · C_factor: 0.012 ק"ג/קוט"ש</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇳🇴 נורווגיה</div><span class="geo-val">38,400 ק"ג</span><p class="geo-note">98% הידרואלקטרי · C_factor: 0.016 ק"ג/קוט"ש</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇫🇷 צרפת</div><span class="geo-val">79,200 ק"ג</span><p class="geo-note">70% גרעיני · C_factor: 0.033 ק"ג/קוט"ש</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 קליפורניה</div><span class="geo-val">558,000 ק"ג</span><p class="geo-note">תמהיל מתחדש · C_factor: 0.233 ק"ג/קוט"ש</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 ממוצע ארה"ב</div><span class="geo-val">926,400 ק"ג</span><p class="geo-note">ממוצע ארצי · C_factor: 0.386 ק"ג/קוט"ש</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇮🇳 הודו</div><span class="geo-val">1,519,200 ק"ג</span><p class="geo-note">תלות גבוהה בפחם · C_factor: 0.633 ק"ג/קוט"ש</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇵🇱 פולין</div><span class="geo-val">2,604,000 ק"ג</span><p class="geo-note">~70% פחם · C_factor: 1.085 ק"ג/קוט"ש</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇮🇸 איסלנד</div><span class="geo-val">15,444 ק"ג</span><p class="geo-note">100% גיאותרמי · C_factor: 0.012 ק"ג/קוט"ש</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇳🇴 נורווגיה</div><span class="geo-val">20,592 ק"ג</span><p class="geo-note">98% הידרואלקטרי · C_factor: 0.016 ק"ג/קוט"ש</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇫🇷 צרפת</div><span class="geo-val">42,471 ק"ג</span><p class="geo-note">70% גרעיני · C_factor: 0.033 ק"ג/קוט"ש</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 קליפורניה</div><span class="geo-val">299,871 ק"ג</span><p class="geo-note">תמהיל מתחדש · C_factor: 0.233 ק"ג/קוט"ש</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 ממוצע ארה"ב</div><span class="geo-val">496,782 ק"ג</span><p class="geo-note">ממוצע ארצי · C_factor: 0.386 ק"ג/קוט"ש</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇮🇳 הודו</div><span class="geo-val">814,671 ק"ג</span><p class="geo-note">תלות גבוהה בפחם · C_factor: 0.633 ק"ג/קוט"ש</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇵🇱 פולין</div><span class="geo-val">1,396,395 ק"ג</span><p class="geo-note">~70% פחם · C_factor: 1.085 ק"ג/קוט"ש</p></div>
   </div>
 
   <div class="chart-box reveal-on-scroll">
@@ -197,7 +197,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   </div>
 
   <div class="sh"><span class="sh-num">2.4</span>מתאם פרמטרים-פליטות: חוק החזקה</div>
-  <p class="body-text">הניתוח הסטטיסטי של למעלה מ-30 המודלים חושף מתאם מסוג חוק חזקה בין מספר הפרמטרים לפליטות CO₂ (R²=0.89, p&lt;0.001). כל הכפלה במספר הפרמטרים משמעה עלייה של כ-×1.6 בפליטות. יחס זה אינו ליניארי: מעבר מ-7 מיליארד ל-70 מיליארד פרמטרים (~×10) משמעו כ-×16 יותר פליטות. המתאם מאשר שגודל המודל הוא המנבא האמין ביותר להשפעה הסביבתית, אף על פי שהגיאוגרפיה והחומרה בה נעשה שימוש מכניסות שונות משמעותית.</p>
+  <p class="body-text">הניתוח הסטטיסטי של 27 המודלים שפורסמו עם נתוני CO₂ מהאימון (טבלה A1) מראה קשר של חוק העוצמה בין מספר הפרמטרים לפליטות ה-CO₂ (R²=0.56 בסולם לוג-לוג, p&lt;0.001; שיפוע 0.76, רווח סמך 95% 0.48–1.04). במודלים הצפופים ההתאמה עולה ל-R²=0.74 (שיפוע 0.99). הכפלת הפרמטרים מכפילה את ה-CO₂ פי 1.7 בממוצע (×2.0 במודלים הצפופים) והגדלת הפרמטרים פי 10 מכפילה אותו פי 5.8 (×9.7 במודלים הצפופים). בין הפרמטרים לאנרגיה של האימון, R²=0.89 ב-12 מודלים עם נתונים שפורסמו (n=12). הפיזור הנותר של ה-CO₂ נובע מאסימוני האימון ומעוצמת הפחמן של כל מרכז נתונים, המשתנה פי 7.5 בין BLOOM ל-GPT-3.</p>
 
 </div>
 
@@ -232,10 +232,10 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   new Chart(document.getElementById('chartModelsCO2'), {
     type:'bar',
     data:{
-      labels:['GPT-4','Gemini Ultra','Midjourney v6','GPT-3.5','DALL-E 3','PaLM 2','LLaMA 3 70B','DeepSeek-R1','Claude 3 Opus','Stable Diff. XL','LLaMA 3 8B','Claude Sonnet','Mistral 7B','Phi-3 Mini','GPT-2 XL','BERT Base'],
+      labels:['GPT-4*','Gemini Ultra*','Midjourney v6*','GPT-3','DALL-E 3*','PaLM 540B','LLaMA 3 70B','DeepSeek-R1*','Claude 3 Opus*','Stable Diff. XL*','LLaMA 3 8B','Claude Sonnet*','Mistral 7B*','Phi-3 Mini*','GPT-2 XL*','BERT Base'],
       datasets:[{
         label:'kg CO₂',
-        data:[1820000,1100000,120000,552000,89000,245000,183000,58000,54000,8600,22000,18200,4800,3200,78,652],
+        data:[1820000,1100000,120000,552100,89000,271430,1900000,58000,54000,8600,390000,18200,4800,3200,78,652],
         backgroundColor:(ctx)=>{
           const v=ctx.raw||0;
           if(v>500000) return '#c0392b';
@@ -263,7 +263,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
       labels:['🇮🇸 איסלנד','🇳🇴 נורווגיה','🇫🇷 צרפת','🇺🇸 קליפורניה','🇺🇸 ממוצע ארה"ב','🇮🇳 הודו','🇵🇱 פולין'],
       datasets:[{
         label:'kg CO₂',
-        data:[28800,38400,79200,558000,926400,1519200,2604000],
+        data:[15444,20592,42471,299871,496782,814671,1396395],
         backgroundColor:['#27ae60','#27ae60','#27ae60','#f39c12','#f39c12','#e74c3c','#e74c3c'],
         borderRadius:8,
       }]

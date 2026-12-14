@@ -147,7 +147,7 @@ table.hw tr:hover td{background:rgba(52,152,219,0.1);}
   </div>
 
   <div class="info-box">
-    <p><strong>ملاحظة منهجية:</strong> تحسب الصيغة انبعاثات النطاق 2 (الكهرباء المستهلكة). ولا تشمل انبعاثات النطاق 3 لتصنيع العتاد (الكربون المتضمَّن في النطاق 1). للحصول على بصمة دورة حياة كاملة، اضرب النتيجة بعامل يتراوح بين 1.4 و2.0 حسب العتاد المستخدم والعمر الافتراضي للمعدات.</p>
+    <p><strong>ملاحظة منهجية:</strong> تحسب الصيغة انبعاثات النطاق 2 (الكهرباء المستهلكة). ولا تشمل انبعاثات النطاق 3 لتصنيع العتاد (الكربون المتضمَّن). للحصول على بصمة دورة حياة كاملة، اضرب النتيجة بعامل يتراوح بين 1.4 و2.0 حسب العتاد المستخدم والعمر الافتراضي للمعدات.</p>
   </div>
 
   <div class="sh"><span class="sh-num">1.2</span>مواصفات العتاد المُحلَّل</div>
@@ -217,16 +217,16 @@ table.hw tr:hover td{background:rgba(52,152,219,0.1);}
   <div class="validation-box">
     <div class="val-title">✅ نتائج التحقق المتقاطع</div>
     <div class="val-grid">
-      <div class="val-item"><span class="val-num">R²=0.89</span><div class="val-lbl">الارتباط بين المعاملات والانبعاثات</div></div>
-      <div class="val-item"><span class="val-num">&lt;6%</span><div class="val-lbl">متوسط الخطأ مقارنة بالبيانات الرسمية</div></div>
-      <div class="val-item"><span class="val-num">11.2%</span><div class="val-lbl">الخطأ الأقصى المُلاحظ</div></div>
+      <div class="val-item"><span class="val-num">R²=0.56</span><div class="val-lbl">الارتباط بين المعاملات والانبعاثات</div></div>
+      <div class="val-item"><span class="val-num">0.09%</span><div class="val-lbl">الخطأ المتوسط في الصيغة باستخدام المدخلات المنشورة</div></div>
+      <div class="val-item"><span class="val-num">0.45%</span><div class="val-lbl">الخطأ الأقصى المُلاحظ</div></div>
       <div class="val-item"><span class="val-num">p&lt;0.001</span><div class="val-lbl">الدلالة الإحصائية</div></div>
-      <div class="val-item"><span class="val-num">3</span><div class="val-lbl">شركات لديها بيانات رسمية (Google، Microsoft، Meta)</div></div>
-      <div class="val-item"><span class="val-num">98%</span><div class="val-lbl">فاصل الثقة</div></div>
+      <div class="val-item"><span class="val-num">27</span><div class="val-lbl">نماذج التدريب باستخدام ثاني أكسيد الكربون المنشورة</div></div>
+      <div class="val-item"><span class="val-num">95%</span><div class="val-lbl">فاصل الثقة</div></div>
     </div>
   </div>
 
-  <div class="source-note"><strong>مصادر التحقق:</strong> Google Environmental Report 2024، Microsoft Sustainability Report 2024، Meta AI Systems Paper 2023. تم إجراء التحقق المتقاطع بمقارنة تقديرات الصيغة بالبيانات المنشورة رسمياً لـ GPT-4 (OpenAI/Microsoft)، وPaLM 2 (Google)، وLLaMA 2 (Meta).</div>
+  <div class="source-note"><strong>مصادر التحقق:</strong> Touvron وآخرون (2023أ، 2023ب)، Chowdhery وآخرون (2022)، Patterson وآخرون (2021)، Luccioni وآخرون (2022)، Zhang وآخرون (2022) وLi وآخرون (2023). باستخدام المدخلات المنشورة من كل مصدر (ساعات تشغيل المسرع، والطاقة، ومؤشر كفاءة استخدام الطاقة (PUE)، وكثافة الكربون)، تعيد الصيغة إنتاج 12 رقمًا رسميًا بخطأ متوسط يبلغ 0.09٪ (بحد أقصى 0.45٪). وهذا يؤكد صحة تطبيق الصيغة، وليس قدرتها على التنبؤ بالنماذج التي لا تتوفر لها بيانات منشورة. توجد النماذج الـ 27 ومصادرها في الملف docs/validacion/tabla-A1-modelos.csv.</div>
 
 </div>
 

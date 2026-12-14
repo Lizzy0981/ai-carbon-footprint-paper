@@ -121,7 +121,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <div class="hdr-inner">
     <div class="badge">第2节 — 结果</div>
     <h1>结果：各模型的碳足迹</h1>
-    <p>分析30余个AI模型——语言模型、视觉模型、专用模型——并给出统计相关性和地理对比</p>
+    <p>分析27个AI模型——语言模型、视觉模型、专用模型——并给出统计相关性和地理对比</p>
   </div>
 </div>
 
@@ -130,9 +130,9 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p style="font-family:'Inter',sans-serif;font-size:12px;color:#1a8449;font-style:italic;text-align:center;margin-bottom:24px;">本文为已验证的西班牙语/英语原文译本。如有差异，以原文为准。</p>
 
   <div class="key-findings">
-    <div class="kf a"><span class="kf-val">R²=0.89</span><div class="kf-label">参数量→CO₂相关性</div><div class="kf-note">p&lt;0.001 — 统计显著</div></div>
-    <div class="kf b"><span class="kf-val">100×</span><div class="kf-label">GPT-4对比Claude的差异</div><div class="kf-note">相同任务，截然不同的影响</div></div>
-    <div class="kf c"><span class="kf-val">1,820,000</span><div class="kf-label">kg CO₂ — GPT-4训练</div><div class="kf-note">≈ 400辆汽车整个生命周期</div></div>
+    <div class="kf a"><span class="kf-val">R²=0.56</span><div class="kf-label">参数量→CO₂相关性</div><div class="kf-note">p&lt;0.001 — 统计显著</div></div>
+    <div class="kf b"><span class="kf-val">×9.3</span><div class="kf-label">Llama 2：70B 对 7B</div><div class="kf-note">参数增加了10倍，二氧化碳增加了9.3倍（Touvron等人，2023b）</div></div>
+    <div class="kf c"><span class="kf-val">1,900,000</span><div class="kf-label">kg CO₂ — Llama 3 70B，训练</div><div class="kf-note">≈ 33 辆汽车在其整个使用寿命期间（Strubell 等，2019）</div></div>
     <div class="kf d"><span class="kf-val">90%</span><div class="kf-label">因地理位置产生的最大差异</div><div class="kf-note">冰岛对比波兰——相同模型，影响却大相径庭</div></div>
   </div>
 
@@ -143,27 +143,27 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
     <table class="results">
       <thead><tr><th>模型</th><th>公司</th><th>参数量</th><th>硬件</th><th>估算CO₂ (kg)</th><th>类型</th></tr></thead>
       <tbody>
-        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76万亿（MoE）</td><td>~25,000× H100</td><td class="em-vhi">1,820,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-3.5</strong></td><td>OpenAI/Microsoft</td><td>1750亿</td><td>~10,000× A100</td><td class="em-vhi">552,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>PaLM 2 (Bison)</strong></td><td>Google</td><td>3400亿</td><td>~6,144× TPU v4</td><td class="em-hi">245,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56万亿</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>700亿</td><td>~16,000× H100</td><td class="em-hi">183,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>80亿</td><td>~2,048× H100</td><td class="em-mid">22,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>未公开（估计~520亿）</td><td>~4,096× H100</td><td class="em-mid">54,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>未公开（估计~100亿）</td><td>~1,024× H100</td><td class="em-lo">18,200</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>73亿</td><td>~512× A100</td><td class="em-vlo">4,800</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>1.1亿</td><td>64× TPU v3</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>15亿</td><td>32× V100</td><td class="em-vlo">78</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~50亿</td><td>~4,096× A100</td><td class="em-hi">89,000</td><td><span class="cat-tag ct-vis">图像</span></td></tr>
-        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>35亿</td><td>~256× A100</td><td class="em-mid">8,600</td><td><span class="cat-tag ct-vis">图像</span></td></tr>
-        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>未公开</td><td>未公开（估算）</td><td class="em-hi">~120,000</td><td><span class="cat-tag ct-vis">图像</span></td></tr>
-        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>6710亿（MoE）</td><td>~2,048× H800</td><td class="em-mid">58,000</td><td><span class="cat-tag ct-spec">推理</span></td></tr>
-        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>38亿</td><td>~512× A100</td><td class="em-vlo">3,200</td><td><span class="cat-tag ct-small">SLM</span></td></tr>
+        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76万亿（MoE）</td><td>~25,000× H100</td><td class="em-vhi">1,820,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-3</strong></td><td>OpenAI/Microsoft</td><td>1750亿</td><td>~10,000× V100</td><td class="em-vhi">552,100</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>PaLM (540B)</strong></td><td>Google</td><td>3400亿</td><td>6,144× TPU v4</td><td class="em-hi">271,430</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56万亿</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>700亿</td><td>~16,000× H100</td><td class="em-vhi">1,900,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>80亿</td><td>~2,048× H100</td><td class="em-hi">390,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>未公开（估计~520亿）</td><td>~4,096× H100</td><td class="em-mid">54,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>未公开（估计~100亿）</td><td>~1,024× H100</td><td class="em-lo">18,200*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>73亿</td><td>~512× A100</td><td class="em-vlo">4,800*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>1.1亿</td><td>64× V100</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>15亿</td><td>32× V100</td><td class="em-vlo">78*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~50亿</td><td>~4,096× A100</td><td class="em-hi">89,000*</td><td><span class="cat-tag ct-vis">图像</span></td></tr>
+        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>35亿</td><td>~256× A100</td><td class="em-mid">8,600*</td><td><span class="cat-tag ct-vis">图像</span></td></tr>
+        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>未公开</td><td>未公开（估算）</td><td class="em-hi">~120,000*</td><td><span class="cat-tag ct-vis">图像</span></td></tr>
+        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>6710亿（MoE）</td><td>~2,048× H800</td><td class="em-mid">58,000*</td><td><span class="cat-tag ct-spec">推理</span></td></tr>
+        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>38亿</td><td>~512× A100</td><td class="em-vlo">3,200*</td><td><span class="cat-tag ct-small">SLM</span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="source-note"><strong>方法论说明：</strong> 标注为"未公开"的数值反映了行业的不透明性。相关估算源自技术出版物、公司公告及外部研究论文。与现有官方数据相比的平均误差：&lt;6%。</div>
+  <div class="source-note"><strong>方法论说明：</strong> 自行估算：标有星号的行没有公布官方数据。其余数据来自Strubell等人（2019）、Patterson等人（2021）、Chowdhery等人（2022）以及Meta AI（2024）。N/D值反映了该行业的信息不透明性。</div>
 
   <div class="sh"><span class="sh-num">2.2</span>比较可视化：按排放量划分的模型</div>
 
@@ -177,13 +177,13 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p class="body-text">使用相同基础设施训练GPT-3（1750亿参数）但选择不同地理位置，其碳足迹差异显著——在最高效与最低效情景之间，差距可达90倍。</p>
 
   <div class="geo-grid">
-    <div class="geo-card clean"><div class="geo-title">🇮🇸 冰岛</div><span class="geo-val">28,800 kg</span><p class="geo-note">100%地热能 · C_factor：0.012 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇳🇴 挪威</div><span class="geo-val">38,400 kg</span><p class="geo-note">98%水电 · C_factor：0.016 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇫🇷 法国</div><span class="geo-val">79,200 kg</span><p class="geo-note">70%核电 · C_factor：0.033 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 加利福尼亚</div><span class="geo-val">558,000 kg</span><p class="geo-note">混合可再生能源 · C_factor：0.233 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 美国平均</div><span class="geo-val">926,400 kg</span><p class="geo-note">全国平均 · C_factor：0.386 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇮🇳 印度</div><span class="geo-val">1,519,200 kg</span><p class="geo-note">高度依赖煤炭 · C_factor：0.633 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇵🇱 波兰</div><span class="geo-val">2,604,000 kg</span><p class="geo-note">~70%煤电 · C_factor：1.085 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇮🇸 冰岛</div><span class="geo-val">15,444 kg</span><p class="geo-note">100%地热能 · C_factor：0.012 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇳🇴 挪威</div><span class="geo-val">20,592 kg</span><p class="geo-note">98%水电 · C_factor：0.016 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇫🇷 法国</div><span class="geo-val">42,471 kg</span><p class="geo-note">70%核电 · C_factor：0.033 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 加利福尼亚</div><span class="geo-val">299,871 kg</span><p class="geo-note">混合可再生能源 · C_factor：0.233 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 美国平均</div><span class="geo-val">496,782 kg</span><p class="geo-note">全国平均 · C_factor：0.386 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇮🇳 印度</div><span class="geo-val">814,671 kg</span><p class="geo-note">高度依赖煤炭 · C_factor：0.633 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇵🇱 波兰</div><span class="geo-val">1,396,395 kg</span><p class="geo-note">~70%煤电 · C_factor：1.085 kg/kWh</p></div>
   </div>
 
   <div class="chart-box reveal-on-scroll">
@@ -197,7 +197,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   </div>
 
   <div class="sh"><span class="sh-num">2.4</span>参数量与排放量的相关性：幂律关系</div>
-  <p class="body-text">对30余个模型的统计分析揭示了参数量与CO₂排放量之间存在幂律型相关性（R²=0.89，p&lt;0.001）。参数量每翻一番，排放量大约增加1.6倍。这种关系并非线性：从70亿参数增加到700亿参数（约10倍），排放量大约增加16倍。这一相关性证实了模型规模是环境影响最可靠的预测因子，尽管地理位置和所用硬件也带来了显著的变化。</p>
+  <p class="body-text">对已发表的27个包含训练期CO₂数据的模型（表A1）进行的统计分析表明，参数数量与CO₂排放量之间存在幂律关系（对数-对数坐标系下R²=0.56，p&lt;0.001；斜率0.76，95%置信区间0.48–1.04）。在高密度模型中，拟合度升至R²=0.74（斜率0.99）。参数数量翻倍时，二氧化碳排放量平均增加1.7倍（高密度模型中为2.0倍）；参数数量增加10倍时，排放量增加5.8倍（高密度模型中为9.7倍）。在参数与训练能量之间，基于12个已公布输入数据的模型（n=12），R²=0.89。CO₂的剩余变异性源于训练令牌以及各数据中心的碳强度，后者在BLOOM和GPT-3之间存在7.5倍的差异。</p>
 
 </div>
 
@@ -232,10 +232,10 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   new Chart(document.getElementById('chartModelsCO2'), {
     type:'bar',
     data:{
-      labels:['GPT-4','Gemini Ultra','Midjourney v6','GPT-3.5','DALL-E 3','PaLM 2','LLaMA 3 70B','DeepSeek-R1','Claude 3 Opus','Stable Diff. XL','LLaMA 3 8B','Claude Sonnet','Mistral 7B','Phi-3 Mini','GPT-2 XL','BERT Base'],
+      labels:['GPT-4*','Gemini Ultra*','Midjourney v6*','GPT-3','DALL-E 3*','PaLM 540B','LLaMA 3 70B','DeepSeek-R1*','Claude 3 Opus*','Stable Diff. XL*','LLaMA 3 8B','Claude Sonnet*','Mistral 7B*','Phi-3 Mini*','GPT-2 XL*','BERT Base'],
       datasets:[{
         label:'kg CO₂',
-        data:[1820000,1100000,120000,552000,89000,245000,183000,58000,54000,8600,22000,18200,4800,3200,78,652],
+        data:[1820000,1100000,120000,552100,89000,271430,1900000,58000,54000,8600,390000,18200,4800,3200,78,652],
         backgroundColor:(ctx)=>{
           const v=ctx.raw||0;
           if(v>500000) return '#c0392b';
@@ -263,7 +263,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
       labels:['🇮🇸 冰岛','🇳🇴 挪威','🇫🇷 法国','🇺🇸 加利福尼亚','🇺🇸 美国平均','🇮🇳 印度','🇵🇱 波兰'],
       datasets:[{
         label:'kg CO₂',
-        data:[28800,38400,79200,558000,926400,1519200,2604000],
+        data:[15444,20592,42471,299871,496782,814671,1396395],
         backgroundColor:['#27ae60','#27ae60','#27ae60','#f39c12','#f39c12','#e74c3c','#e74c3c'],
         borderRadius:8,
       }]

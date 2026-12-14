@@ -121,7 +121,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <div class="hdr-inner">
     <div class="badge">섹션 2 — 결과</div>
     <h1>결과: 모델별 탄소발자국</h1>
-    <p>30개 이상 AI 모델 분석 — 언어 모델, 비전 모델, 전문 모델 — 통계적 상관관계와 지리적 비교 포함</p>
+    <p>27개 AI 모델 분석 — 언어 모델, 비전 모델, 전문 모델 — 통계적 상관관계와 지리적 비교 포함</p>
   </div>
 </div>
 
@@ -130,9 +130,9 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p style="font-family:'Inter',sans-serif;font-size:12px;color:#1a8449;font-style:italic;text-align:center;margin-bottom:24px;">검증된 스페인어/영어 원문의 번역본입니다. 상이한 내용이 있을 경우 원문이 우선합니다.</p>
 
   <div class="key-findings">
-    <div class="kf a"><span class="kf-val">R²=0.89</span><div class="kf-label">매개변수→CO₂ 상관관계</div><div class="kf-note">p&lt;0.001 — 통계적으로 유의미</div></div>
-    <div class="kf b"><span class="kf-val">100×</span><div class="kf-label">GPT-4 대 Claude 차이</div><div class="kf-note">동일한 작업, 근본적으로 다른 영향</div></div>
-    <div class="kf c"><span class="kf-val">1,820,000</span><div class="kf-label">kg CO₂ — GPT-4 학습</div><div class="kf-note">≈ 자동차 400대의 전체 수명주기</div></div>
+    <div class="kf a"><span class="kf-val">R²=0.56</span><div class="kf-label">매개변수→CO₂ 상관관계</div><div class="kf-note">p&lt;0.001 — 통계적으로 유의미</div></div>
+    <div class="kf b"><span class="kf-val">×9.3</span><div class="kf-label">Llama 2: 70B 대 7B</div><div class="kf-note">10배 더 많은 매개변수, 9.3배 더 많은 CO₂ (Touvron 외, 2023b)</div></div>
+    <div class="kf c"><span class="kf-val">1,900,000</span><div class="kf-label">kg CO₂ — Llama 3 70B, 훈련</div><div class="kf-note">전체 수명 기간 동안 약 33대의 자동차 (Strubell 외, 2019)</div></div>
     <div class="kf d"><span class="kf-val">90%</span><div class="kf-label">지리적 조건에 따른 최대 변동</div><div class="kf-note">아이슬란드 대 폴란드 — 같은 모델, 크게 다른 영향</div></div>
   </div>
 
@@ -143,27 +143,27 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
     <table class="results">
       <thead><tr><th>모델</th><th>기업</th><th>매개변수 수</th><th>하드웨어</th><th>추정 CO₂ (kg)</th><th>유형</th></tr></thead>
       <tbody>
-        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76T (MoE)</td><td>~25,000× H100</td><td class="em-vhi">1,820,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-3.5</strong></td><td>OpenAI/Microsoft</td><td>175B</td><td>~10,000× A100</td><td class="em-vhi">552,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>PaLM 2 (Bison)</strong></td><td>Google</td><td>340B</td><td>~6,144× TPU v4</td><td class="em-hi">245,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56T</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70B</td><td>~16,000× H100</td><td class="em-hi">183,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8B</td><td>~2,048× H100</td><td class="em-mid">22,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>비공개(추정 ~52B)</td><td>~4,096× H100</td><td class="em-mid">54,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>비공개(추정 ~10B)</td><td>~1,024× H100</td><td class="em-lo">18,200</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3B</td><td>~512× A100</td><td class="em-vlo">4,800</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110M</td><td>64× TPU v3</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5B</td><td>32× V100</td><td class="em-vlo">78</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5B</td><td>~4,096× A100</td><td class="em-hi">89,000</td><td><span class="cat-tag ct-vis">이미지</span></td></tr>
-        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5B</td><td>~256× A100</td><td class="em-mid">8,600</td><td><span class="cat-tag ct-vis">이미지</span></td></tr>
-        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>비공개</td><td>비공개(추정)</td><td class="em-hi">~120,000</td><td><span class="cat-tag ct-vis">이미지</span></td></tr>
-        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671B (MoE)</td><td>~2,048× H800</td><td class="em-mid">58,000</td><td><span class="cat-tag ct-spec">추론</span></td></tr>
-        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>3.8B</td><td>~512× A100</td><td class="em-vlo">3,200</td><td><span class="cat-tag ct-small">SLM</span></td></tr>
+        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76T (MoE)</td><td>~25,000× H100</td><td class="em-vhi">1,820,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-3</strong></td><td>OpenAI/Microsoft</td><td>175B</td><td>~10,000× V100</td><td class="em-vhi">552,100</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>PaLM (540B)</strong></td><td>Google</td><td>540B</td><td>6,144× TPU v4</td><td class="em-hi">271,430</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56T</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70B</td><td>~16,000× H100</td><td class="em-vhi">1,900,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8B</td><td>~2,048× H100</td><td class="em-hi">390,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>비공개(추정 ~52B)</td><td>~4,096× H100</td><td class="em-mid">54,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>비공개(추정 ~10B)</td><td>~1,024× H100</td><td class="em-lo">18,200*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3B</td><td>~512× A100</td><td class="em-vlo">4,800*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110M</td><td>64× V100</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5B</td><td>32× V100</td><td class="em-vlo">78*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5B</td><td>~4,096× A100</td><td class="em-hi">89,000*</td><td><span class="cat-tag ct-vis">이미지</span></td></tr>
+        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5B</td><td>~256× A100</td><td class="em-mid">8,600*</td><td><span class="cat-tag ct-vis">이미지</span></td></tr>
+        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>비공개</td><td>비공개(추정)</td><td class="em-hi">~120,000*</td><td><span class="cat-tag ct-vis">이미지</span></td></tr>
+        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671B (MoE)</td><td>~2,048× H800</td><td class="em-mid">58,000*</td><td><span class="cat-tag ct-spec">추론</span></td></tr>
+        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>3.8B</td><td>~512× A100</td><td class="em-vlo">3,200*</td><td><span class="cat-tag ct-small">SLM</span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="source-note"><strong>방법론적 참고사항:</strong> "비공개"로 표시된 값은 업계의 불투명성을 반영합니다. 추정치는 기술 문서, 기업 발표, 외부 연구 논문에서 도출되었습니다. 이용 가능한 공식 데이터 대비 평균 오차: &lt;6%.</div>
+  <div class="source-note"><strong>방법론적 참고사항:</strong> 자체 추산: 별표로 표시된 행에 대해서는 공식적으로 발표된 수치가 없습니다. 그 외의 수치는 Strubell 외 (2019), Patterson 외 (2021), Chowdhery 외 (2022) 및 Meta AI (2024)에서 인용한 것입니다. ‘N/D’ 값은 해당 산업의 정보 불투명성을 반영합니다.</div>
 
   <div class="sh"><span class="sh-num">2.2</span>비교 시각화: 배출량별 모델</div>
 
@@ -177,13 +177,13 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p class="body-text">GPT-3(175B)를 동일한 인프라로 서로 다른 지리적 위치에서 학습시키면 탄소발자국이 극적으로 달라집니다 — 가장 효율적인 시나리오와 가장 비효율적인 시나리오 사이에 최대 90배 차이가 발생합니다.</p>
 
   <div class="geo-grid">
-    <div class="geo-card clean"><div class="geo-title">🇮🇸 아이슬란드</div><span class="geo-val">28,800 kg</span><p class="geo-note">지열 100% · C_factor: 0.012 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇳🇴 노르웨이</div><span class="geo-val">38,400 kg</span><p class="geo-note">수력 98% · C_factor: 0.016 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇫🇷 프랑스</div><span class="geo-val">79,200 kg</span><p class="geo-note">원자력 70% · C_factor: 0.033 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 캘리포니아</div><span class="geo-val">558,000 kg</span><p class="geo-note">재생에너지 혼합 · C_factor: 0.233 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 미국 평균</div><span class="geo-val">926,400 kg</span><p class="geo-note">국가 평균 · C_factor: 0.386 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇮🇳 인도</div><span class="geo-val">1,519,200 kg</span><p class="geo-note">석탄 의존도 높음 · C_factor: 0.633 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇵🇱 폴란드</div><span class="geo-val">2,604,000 kg</span><p class="geo-note">석탄 ~70% · C_factor: 1.085 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇮🇸 아이슬란드</div><span class="geo-val">15,444 kg</span><p class="geo-note">지열 100% · C_factor: 0.012 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇳🇴 노르웨이</div><span class="geo-val">20,592 kg</span><p class="geo-note">수력 98% · C_factor: 0.016 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇫🇷 프랑스</div><span class="geo-val">42,471 kg</span><p class="geo-note">원자력 70% · C_factor: 0.033 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 캘리포니아</div><span class="geo-val">299,871 kg</span><p class="geo-note">재생에너지 혼합 · C_factor: 0.233 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 미국 평균</div><span class="geo-val">496,782 kg</span><p class="geo-note">국가 평균 · C_factor: 0.386 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇮🇳 인도</div><span class="geo-val">814,671 kg</span><p class="geo-note">석탄 의존도 높음 · C_factor: 0.633 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇵🇱 폴란드</div><span class="geo-val">1,396,395 kg</span><p class="geo-note">석탄 ~70% · C_factor: 1.085 kg/kWh</p></div>
   </div>
 
   <div class="chart-box reveal-on-scroll">
@@ -197,7 +197,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   </div>
 
   <div class="sh"><span class="sh-num">2.4</span>매개변수-배출량 상관관계: 거듭제곱 법칙</div>
-  <p class="body-text">30개 이상 모델의 통계 분석 결과, 매개변수 수와 CO₂ 배출량 사이에 거듭제곱 법칙 형태의 상관관계가 나타났습니다(R²=0.89, p&lt;0.001). 매개변수 수가 두 배가 될 때마다 배출량은 약 1.6배 증가합니다. 이 관계는 선형이 아닙니다: 매개변수를 70억에서 700억으로 늘리면(약 10배) 배출량은 약 16배 증가합니다. 이 상관관계는 모델 규모가 환경적 영향의 가장 신뢰할 수 있는 예측 지표임을 확인해 주지만, 지리적 조건과 사용된 하드웨어 역시 상당한 변동 요인으로 작용합니다.</p>
+  <p class="body-text">발표된 27개의 CO₂ 훈련 모델에 대한 통계 분석(표 A1)에 따르면, 매개변수 수와 CO₂ 배출량 사이에는 지수 법칙의 관계가 나타난다(로그-로그 척도에서 R²=0.56, p&lt;0.001; 기울기 0.76, 95% 신뢰구간 0.48–1.04). 고밀도 모델에서는 적합도가 R²=0.74(기울기 0.99)로 상승한다. 매개변수를 두 배로 늘리면 CO₂ 배출량은 평균 1.7배 증가하며(고밀도 모델에서는 ×2.0), 매개변수를 10배로 늘리면 5.8배 증가한다(고밀도 모델에서는 ×9.7). 매개변수와 훈련 에너지 간의 상관관계는, 공개된 입력값을 사용한 12개 모델(n=12)에서 R²=0.89를 나타냈다. CO₂의 잔여 분산은 훈련 토큰과 각 데이터 센터의 탄소 집약도에 기인하며, 이는 BLOOM과 GPT-3 간에 7.5배의 차이를 보인다.</p>
 
 </div>
 
@@ -232,10 +232,10 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   new Chart(document.getElementById('chartModelsCO2'), {
     type:'bar',
     data:{
-      labels:['GPT-4','Gemini Ultra','Midjourney v6','GPT-3.5','DALL-E 3','PaLM 2','LLaMA 3 70B','DeepSeek-R1','Claude 3 Opus','Stable Diff. XL','LLaMA 3 8B','Claude Sonnet','Mistral 7B','Phi-3 Mini','GPT-2 XL','BERT Base'],
+      labels:['GPT-4*','Gemini Ultra*','Midjourney v6*','GPT-3','DALL-E 3*','PaLM 540B','LLaMA 3 70B','DeepSeek-R1*','Claude 3 Opus*','Stable Diff. XL*','LLaMA 3 8B','Claude Sonnet*','Mistral 7B*','Phi-3 Mini*','GPT-2 XL*','BERT Base'],
       datasets:[{
         label:'kg CO₂',
-        data:[1820000,1100000,120000,552000,89000,245000,183000,58000,54000,8600,22000,18200,4800,3200,78,652],
+        data:[1820000,1100000,120000,552100,89000,271430,1900000,58000,54000,8600,390000,18200,4800,3200,78,652],
         backgroundColor:(ctx)=>{
           const v=ctx.raw||0;
           if(v>500000) return '#c0392b';
@@ -263,7 +263,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
       labels:['🇮🇸 아이슬란드','🇳🇴 노르웨이','🇫🇷 프랑스','🇺🇸 캘리포니아','🇺🇸 미국 평균','🇮🇳 인도','🇵🇱 폴란드'],
       datasets:[{
         label:'kg CO₂',
-        data:[28800,38400,79200,558000,926400,1519200,2604000],
+        data:[15444,20592,42471,299871,496782,814671,1396395],
         backgroundColor:['#27ae60','#27ae60','#27ae60','#f39c12','#f39c12','#e74c3c','#e74c3c'],
         borderRadius:8,
       }]

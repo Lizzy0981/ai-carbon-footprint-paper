@@ -180,8 +180,8 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
       <div class="conc-num">C1</div>
       <div class="conc-body">
         <div class="conc-title">L'échelle du modèle est le prédicteur le plus fiable des émissions de carbone</div>
-        <p class="conc-text">L'analyse de 30+ modèles confirme une corrélation statistiquement significative entre le nombre de paramètres et les émissions de CO₂ (R²=0.89, p&lt;0.001), suivant une relation de loi de puissance. Ce résultat établit que la taille du modèle, plus que tout autre facteur technique, détermine son impact climatique initial.</p>
-        <span class="conc-data">R²=0.89 · p&lt;0.001 · 30+ modèles</span>
+        <p class="conc-text">L'analyse de 27 modèles dont les données d'entraînement en matière de CO₂ ont été publiées révèle une relation statistiquement significative entre le nombre de paramètres et les émissions de CO₂ (R² = 0,56, p &lt; 0,001 ; R² = 0,74 pour les modèles denses), suivant une loi de puissance. La taille du modèle est un facteur prédictif important de son impact climatique initial, au même titre que les tokens d'entraînement et l'intensité carbone du centre de données.</p>
+        <span class="conc-data">R²=0.56 · p&lt;0.001 · 27 modèles</span>
       </div>
     </li>
     <li class="conc-item">
@@ -195,9 +195,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <li class="conc-item">
       <div class="conc-num">C3</div>
       <div class="conc-body">
-        <div class="conc-title">Des modèles efficaces atteignent une performance comparable avec une fraction de l'impact</div>
-        <p class="conc-text">La différence de 100× en empreinte carbone entre GPT-4 (1 820 000 kg CO₂) et Claude Sonnet (18 200 kg CO₂) pour des tâches équivalentes démontre que l'efficacité environnementale est un choix de conception, pas un compromis technique. DeepSeek-R1 (janvier 2025) a réaffirmé cette conclusion en atteignant une performance comparable à GPT-4o avec environ 96% moins de ressources.</p>
-        <span class="conc-data">100× de différence · mêmes capacités fonctionnelles</span>
+        <div class="conc-title">Llama 2 : 70 milliards contre 7 milliards</div>
+        <p class="conc-text">Passer d'un paramètre de 7B à 70B multiplie le CO₂ lié à l'entraînement par 9,3. Variation géographique pouvant atteindre 90 % en fonction du mix électrique du centre de données.</p>
+        <span class="conc-data">×9,3 de différence · 10 fois plus de paramètres</span>
       </div>
     </li>
     <li class="conc-item">
@@ -238,9 +238,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="impact-dashboard">
     <div class="id-title">Résumé Quantitatif de l'Impact — Données Clés du Paper</div>
     <div class="id-grid">
-      <div class="id-cell"><span class="id-val" style="color:#a8b8f8">30+</span><span class="id-label">Modèles Analysés</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0.89</span><span class="id-label">Corrélation Scientifique</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#fca5a5">100×</span><span class="id-label">Diff. GPT-4 vs Claude</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#a8b8f8">27</span><span class="id-label">Modèles Analysés</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0.56</span><span class="id-label">Corrélation Scientifique</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#fca5a5">×9.3</span><span class="id-label">Llama 2 : 70 milliards contre 7 milliards</span></div>
       <div class="id-cell"><span class="id-val" style="color:#67e8f9">700K L</span><span class="id-label">Eau entraînement GPT-3</span></div>
       <div class="id-cell"><span class="id-val" style="color:#fdba74">1,2–5 Mt</span><span class="id-label">E-waste IA d'ici 2030</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">945 TWh</span><span class="id-label">Énergie centres de données 2030</span></div>
@@ -258,10 +258,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="sh"><span class="sh-num">8.2</span>Contributions Originales au Domaine Scientifique</div>
 
   <div class="contrib-grid">
-    <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">Méthodologie Validée et Publique</div><p class="contrib-text">Première formule validée (R²=0.89, erreur &lt;6%) pour estimer l'empreinte carbone de tout modèle d'IA, disponible publiquement sous CC BY-NC 4.0.</p></div>
-    <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">Jeu de Données de 30+ Modèles</div><p class="contrib-text">Première base de données comparative de l'empreinte carbone des modèles d'IA incluant LLM, modèles de vision et modèles spécialisés avec validation croisée.</p></div>
-    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Intégration de l'Impact Hydrique</div><p class="contrib-text">Première intégration de l'impact hydrique aux côtés du carbone dans un même cadre méthodologique avec des données vérifiées de 2023–2025.</p></div>
-    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Cadre à 5 Dimensions</div><p class="contrib-text">Premier paper intégrant CO₂, eau, e-waste, minéraux et biodiversité dans un unique cadre scientifique cohésif avec des preuves empiriques pour chaque dimension.</p></div>
+    <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">Formule publique et reproductible</div><p class="contrib-text">À partir des données publiées par chaque source, la formule reproduit 12 chiffres officiels (erreur moyenne de 0,09 %) et est accessible au public sous licence CC BY-NC 4.0.</p></div>
+    <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">Tableau présentant 27 modèles avec références bibliographiques</div><p class="contrib-text">Tableau comparatif des modèles d'IA dont les émissions de CO₂ liées à l'entraînement ont été publiées, comprenant les LLM, les modèles de vision et les modèles spécialisés, avec la référence bibliographique de chaque chiffre.</p></div>
+    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Intégration de l'Impact Hydrique</div><p class="contrib-text">Intégration de l'impact hydrique et de l'impact carbone dans un même cadre méthodologique, à partir de données vérifiées pour la période 2023-2025.</p></div>
+    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">Cadre à 5 Dimensions</div><p class="contrib-text">Cadre intégrant le CO₂, l'eau, les déchets électroniques, les minéraux et la biodiversité au sein d'un schéma scientifique unique et cohérent, avec des sources publiées pour chaque dimension.</p></div>
     <div class="contrib c5"><span class="contrib-icon">⚡</span><div class="contrib-title">Calculateur Interactif Public — 3 Modules</div><p class="contrib-text">Outil accessible sur https://lizzy0981.github.io/calculadora-huella-carbono-ia/ avec des modules d'Entraînement, d'Inférence (Jegham et al. 2025) et de Carbon ROI Calculator, en 11 langues, permettant à toute personne d'estimer l'impact environnemental et financier de tout modèle d'IA.</p></div>
   </div>
 
@@ -323,10 +323,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   new Chart(document.getElementById('chartFinalSynthesis'), {
     type:'bar',
     data:{
-      labels:['Différence GPT-4 vs Claude Sonnet (carbone)','Variation géographique (Islande vs Pologne)'],
+      labels:['Llama 2 : 70 milliards contre 7 milliards','Variation géographique (Islande vs Pologne)'],
       datasets:[{
         label:'Facteur de différence (×)',
-        data:[100, 90],
+        data:[9.3, 90],
         backgroundColor:['#f87171','#c4b5fd'],
         borderRadius:10,
       }]

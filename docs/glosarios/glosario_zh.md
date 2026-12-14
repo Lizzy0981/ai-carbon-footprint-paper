@@ -40,7 +40,7 @@
 | Tierras raras | 稀土元素 |
 
 ## Notas de estilo
-- Números, fórmulas, unidades (kg CO₂, R²=0.89, <6%, litros, TWh) → **NUNCA se traducen ni reformatean**.
+- Números, fórmulas, unidades (kg CO₂, R²=0.56, <0.5%, litros, TWh) → **NUNCA se traducen ni reformatean**.
 - Nombres propios de autores/estudios citados (Strubell et al., Patterson, Luccioni, IEA, Nature Comp. Sci.) → **se mantienen exactamente igual**.
 - Rutas de archivo (`../assets/...`), clases CSS, IDs → **se mantienen intactas**.
 - Idioma CJK: usar caracteres chinos simplificados (简体中文) de forma consistente; mantener números y unidades en formato occidental estándar.

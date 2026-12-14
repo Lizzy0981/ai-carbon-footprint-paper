@@ -147,7 +147,7 @@ table.hw tr:hover td{background:rgba(52,152,219,0.1);}
   </div>
 
   <div class="info-box">
-    <p><strong>Методологическое замечание:</strong> Формула рассчитывает выбросы Scope 2 (потреблённое электричество). Она не включает выбросы Scope 3 от производства оборудования (Scope 1, встроенный углерод). Для полного жизненного цикла умножьте результат на коэффициент 1.4–2.0x в зависимости от используемого оборудования и срока его эксплуатации.</p>
+    <p><strong>Методологическое замечание:</strong> Формула рассчитывает выбросы Scope 2 (потреблённое электричество). Она не включает выбросы Scope 3 от производства оборудования (встроенный углерод). Для полного жизненного цикла умножьте результат на коэффициент 1.4–2.0x в зависимости от используемого оборудования и срока его эксплуатации.</p>
   </div>
 
   <div class="sh"><span class="sh-num">1.2</span>Характеристики проанализированного оборудования</div>
@@ -217,16 +217,16 @@ table.hw tr:hover td{background:rgba(52,152,219,0.1);}
   <div class="validation-box">
     <div class="val-title">✅ Результаты перекрёстной валидации</div>
     <div class="val-grid">
-      <div class="val-item"><span class="val-num">R²=0.89</span><div class="val-lbl">Корреляция параметры→выбросы</div></div>
-      <div class="val-item"><span class="val-num">&lt;6%</span><div class="val-lbl">Средняя погрешность vs официальные данные</div></div>
-      <div class="val-item"><span class="val-num">11.2%</span><div class="val-lbl">Максимальная наблюдаемая погрешность</div></div>
+      <div class="val-item"><span class="val-num">R²=0.56</span><div class="val-lbl">Корреляция параметры→выбросы</div></div>
+      <div class="val-item"><span class="val-num">0.09%</span><div class="val-lbl">Средняя погрешность формулы с использованием опубликованных исходных данных</div></div>
+      <div class="val-item"><span class="val-num">0.45%</span><div class="val-lbl">Максимальная наблюдаемая погрешность</div></div>
       <div class="val-item"><span class="val-num">p&lt;0.001</span><div class="val-lbl">Статистическая значимость</div></div>
-      <div class="val-item"><span class="val-num">3</span><div class="val-lbl">Компании с официальными данными (Google, Microsoft, Meta)</div></div>
-      <div class="val-item"><span class="val-num">98%</span><div class="val-lbl">Доверительный интервал</div></div>
+      <div class="val-item"><span class="val-num">27</span><div class="val-lbl">Опубликованные модели с использованием CO₂ для обучения</div></div>
+      <div class="val-item"><span class="val-num">95%</span><div class="val-lbl">Доверительный интервал</div></div>
     </div>
   </div>
 
-  <div class="source-note"><strong>Источники валидации:</strong> Google Environmental Report 2024, Microsoft Sustainability Report 2024, Meta AI Systems Paper 2023. Перекрёстная валидация проводилась путём сравнения оценок формулы с официально опубликованными данными для GPT-4 (OpenAI/Microsoft), PaLM 2 (Google) и LLaMA 2 (Meta).</div>
+  <div class="source-note"><strong>Источники подтверждения:</strong> Touvron и др. (2023a, 2023b), Chowdhery и др. (2022), Patterson и др. (2021), Luccioni и др. (2022), Zhang и др. (2022) и Li и др. (2023). Используя данные, опубликованные каждым источником (часы работы ускорителя, мощность, PUE и углеродная интенсивность), формула воспроизводит 12 официальных показателей со средней погрешностью 0,09 % (максимум 0,45 %). Это подтверждает правильность применения формулы, но не её способность прогнозировать модели без опубликованных данных. Все 27 моделей и их источники приведены в файле docs/validacion/tabla-A1-modelos.csv.</div>
 
 </div>
 

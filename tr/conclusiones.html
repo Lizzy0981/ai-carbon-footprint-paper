@@ -180,8 +180,8 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
       <div class="conc-num">C1</div>
       <div class="conc-body">
         <div class="conc-title">Model ölçeği, karbon emisyonlarının en güvenilir öngörücüsüdür</div>
-        <p class="conc-text">30+ modelin analizi, parametre sayısı ile CO₂ emisyonları arasında istatistiksel olarak anlamlı bir korelasyonu doğruluyor (R²=0.89, p&lt;0.001), bir güç yasası ilişkisini takip ederek. Bu bulgu, model boyutunun, başka herhangi bir teknik faktörden daha fazla, ilk iklim etkisini belirlediğini tespit ediyor.</p>
-        <span class="conc-data">R²=0.89 · p&lt;0.001 · 30+ model</span>
+        <p class="conc-text">Yayınlanmış eğitim verileriyle CO₂ verileri içeren 27 modelin analizi, parametre sayısı ile CO₂ emisyonları arasında istatistiksel olarak anlamlı bir ilişki olduğunu göstermektedir (R²=0,56, p&lt;0,001; yoğun modellerde R²=0,74); bu ilişki bir üs yasasına uymaktadır. Model boyutu, eğitim tokenleri ve veri merkezinin karbon yoğunluğu ile birlikte, modelin başlangıçtaki iklim etkisinin önemli bir belirleyicisidir.</p>
+        <span class="conc-data">R²=0.56 · p&lt;0.001 · 27 model</span>
       </div>
     </li>
     <li class="conc-item">
@@ -195,9 +195,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
     <li class="conc-item">
       <div class="conc-num">C3</div>
       <div class="conc-body">
-        <div class="conc-title">Verimli modeller, etkinin bir kısmıyla karşılaştırılabilir performansa ulaşıyor</div>
-        <p class="conc-text">Eşdeğer görevler için GPT-4 (1.820.000 kg CO₂) ile Claude Sonnet (18.200 kg CO₂) arasındaki 100× karbon ayak izi farkı, çevresel verimliliğin bir teknik uzlaşma değil, bir tasarım tercihi olduğunu gösteriyor. DeepSeek-R1 (Ocak 2025), GPT-4o'ya karşılaştırılabilir performansa yaklaşık %96 daha az kaynakla ulaşarak bu sonucu doğruladı.</p>
-        <span class="conc-data">100× fark · aynı işlevsel yetenekler</span>
+        <div class="conc-title">Llama 2: 70B - 7B</div>
+        <p class="conc-text">Parametrelerin 7B'den 70B'ye çıkarılması, eğitim sırasında ortaya çıkan CO₂ miktarını 9,3 katına çıkarır. Veri merkezinin elektrik karışımına bağlı olarak coğrafi farklılıklar %90'a kadar çıkabilir.</p>
+        <span class="conc-data">×9,3 fark · 10 kat daha fazla parametre</span>
       </div>
     </li>
     <li class="conc-item">
@@ -238,9 +238,9 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="impact-dashboard">
     <div class="id-title">Etkinin Nicel Özeti — Makalenin Anahtar Verileri</div>
     <div class="id-grid">
-      <div class="id-cell"><span class="id-val" style="color:#a8b8f8">30+</span><span class="id-label">Analiz Edilen Model</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0.89</span><span class="id-label">Bilimsel Korelasyon</span></div>
-      <div class="id-cell"><span class="id-val" style="color:#fca5a5">100×</span><span class="id-label">GPT-4 vs Claude Farkı</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#a8b8f8">27</span><span class="id-label">Analiz Edilen Model</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#86efac">R²=0.56</span><span class="id-label">Bilimsel Korelasyon</span></div>
+      <div class="id-cell"><span class="id-val" style="color:#fca5a5">×9.3</span><span class="id-label">Llama 2: 70B - 7B</span></div>
       <div class="id-cell"><span class="id-val" style="color:#67e8f9">700K L</span><span class="id-label">GPT-3 Eğitim Suyu</span></div>
       <div class="id-cell"><span class="id-val" style="color:#fdba74">1,2–5 Mt</span><span class="id-label">2030'a Kadar Yapay Zeka E-Atığı</span></div>
       <div class="id-cell"><span class="id-val" style="color:#86efac">945 TWh</span><span class="id-label">2030 Veri Merkezi Enerjisi</span></div>
@@ -258,10 +258,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   <div class="sh"><span class="sh-num">8.2</span>Bilimsel Alana Özgün Katkılar</div>
 
   <div class="contrib-grid">
-    <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">Doğrulanmış ve Kamuya Açık Metodoloji</div><p class="contrib-text">Herhangi bir yapay zeka modelinin karbon ayak izini tahmin etmek için CC BY-NC 4.0 altında kamuya açık olarak sunulan, doğrulanmış ilk formül (R²=0.89, hata &lt;%6).</p></div>
-    <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">30+ Modelin Veri Seti</div><p class="contrib-text">LLM'leri, görüntü modellerini ve çapraz doğrulamalı özel modelleri içeren yapay zeka modellerinin karbon ayak izinin ilk karşılaştırmalı veri tabanı.</p></div>
-    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Su Etkisinin Entegrasyonu</div><p class="contrib-text">2023–2025'in doğrulanmış verileriyle tek bir metodolojik çerçevede karbonun yanı sıra su etkisinin ilk entegrasyonu.</p></div>
-    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">5 Boyutlu Çerçeve</div><p class="contrib-text">CO₂, su, e-atık, mineraller ve biyoçeşitliliği, her boyut için deneysel kanıtla tutarlı tek bir bilimsel çerçevede entegre eden ilk makale.</p></div>
+    <div class="contrib c1"><span class="contrib-icon">📐</span><div class="contrib-title">Kamuya Açık ve Tekrarlanabilir Formül</div><p class="contrib-text">Her bir kaynak tarafından yayınlanan verilerle, bu formül 12 resmi rakamı yeniden üretmektedir (ortalama hata %0,09) ve CC BY-NC 4.0 lisansı altında kamuya açıktır.</p></div>
+    <div class="contrib c2"><span class="contrib-icon">🗄️</span><div class="contrib-title">Kaynakça İçeren 27 Modelden Oluşan Tablo</div><p class="contrib-text">Yayınlanmış eğitim CO₂ değerlerine sahip yapay zeka modellerinin karşılaştırma tablosu; bu tablo, büyük dil modelleri (LLM’ler), görsel modeller ve özel amaçlı modelleri içermekte olup, her bir rakamın kaynak bilgisi de yer almaktadır.</p></div>
+    <div class="contrib c3"><span class="contrib-icon">💧</span><div class="contrib-title">Su Etkisinin Entegrasyonu</div><p class="contrib-text">Su etkisinin karbon etkisiyle birlikte, 2023–2025 yıllarına ait doğrulanmış veriler kullanılarak tek bir metodolojik çerçeveye entegre edilmesi.</p></div>
+    <div class="contrib c4"><span class="contrib-icon">🔄</span><div class="contrib-title">5 Boyutlu Çerçeve</div><p class="contrib-text">CO₂, su, elektronik atık, mineraller ve biyolojik çeşitliliği tek bir tutarlı bilimsel şemada birleştiren ve her bir boyut için yayınlanmış kaynaklara dayanan bir çerçeve.</p></div>
     <div class="contrib c5"><span class="contrib-icon">⚡</span><div class="contrib-title">Kamuya Açık Etkileşimli Hesaplayıcı — 3 Modül</div><p class="contrib-text">https://lizzy0981.github.io/calculadora-huella-carbono-ia/ adresinde erişilebilen, Eğitim, Çıkarım (Jegham ve ark. 2025) ve Yeşil ROI Hesaplayıcı modülleriyle, 11 dilde, herhangi bir kişinin herhangi bir yapay zeka modelinin çevresel ve mali etkisini tahmin etmesine olanak sağlayan araç.</p></div>
   </div>
 
@@ -323,10 +323,10 @@ body{font-family:'Crimson Text',serif;line-height:1.8;color:#2c3e50;background:l
   new Chart(document.getElementById('chartFinalSynthesis'), {
     type:'bar',
     data:{
-      labels:['GPT-4 vs Claude Sonnet farkı (karbon)','Coğrafi varyasyon (İzlanda vs Polonya)'],
+      labels:['Llama 2: 70B - 7B','Coğrafi varyasyon (İzlanda vs Polonya)'],
       datasets:[{
         label:'Fark faktörü (×)',
-        data:[100, 90],
+        data:[9.3, 90],
         backgroundColor:['#f87171','#c4b5fd'],
         borderRadius:10,
       }]

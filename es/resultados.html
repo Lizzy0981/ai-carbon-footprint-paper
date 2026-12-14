@@ -121,16 +121,16 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <div class="hdr-inner">
     <div class="badge">Sección 2 — Resultados</div>
     <h1>Resultados: Huella de Carbono por Modelo</h1>
-    <p>Análisis de 30+ modelos de IA — LLMs, visión, especializados — con correlaciones estadísticas y comparativas geográficas</p>
+    <p>Análisis de 27 modelos de IA — LLMs, visión, especializados — con correlaciones estadísticas y comparativas geográficas</p>
   </div>
 </div>
 
 <div class="body">
 
   <div class="key-findings">
-    <div class="kf a"><span class="kf-val">R²=0.89</span><div class="kf-label">Correlación parámetros → CO₂</div><div class="kf-note">p&lt;0.001 — estadísticamente significativa</div></div>
-    <div class="kf b"><span class="kf-val">100×</span><div class="kf-label">Diferencia GPT-4 vs Claude</div><div class="kf-note">Misma tarea, impacto radicalmente diferente</div></div>
-    <div class="kf c"><span class="kf-val">1,820,000</span><div class="kf-label">kg CO₂ — GPT-4 entrenamiento</div><div class="kf-note">≈ 400 autos en su vida útil completa</div></div>
+    <div class="kf a"><span class="kf-val">R²=0.56</span><div class="kf-label">Correlación parámetros → CO₂</div><div class="kf-note">p&lt;0.001 — estadísticamente significativa</div></div>
+    <div class="kf b"><span class="kf-val">×9.3</span><div class="kf-label">Llama 2: 70B vs 7B</div><div class="kf-note">10× más parámetros, ×9.3 más CO₂ (Touvron et al., 2023b)</div></div>
+    <div class="kf c"><span class="kf-val">1,900,000</span><div class="kf-label">kg CO₂ — Llama 3 70B, entrenamiento</div><div class="kf-note">≈ 33 autos durante su vida útil completa (Strubell et al., 2019)</div></div>
     <div class="kf d"><span class="kf-val">90%</span><div class="kf-label">Variación máx. por geografía</div><div class="kf-note">Islandia vs Polonia — mismo modelo, muy diferente impacto</div></div>
   </div>
 
@@ -141,27 +141,27 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
     <table class="results">
       <thead><tr><th>Modelo</th><th>Empresa</th><th>Parámetros</th><th>Hardware</th><th>CO₂ Estimado (kg)</th><th>Tipo</th></tr></thead>
       <tbody>
-        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76T (MoE)</td><td>~25,000× H100</td><td class="em-vhi">1,820,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-3.5</strong></td><td>OpenAI/Microsoft</td><td>175B</td><td>~10,000× A100</td><td class="em-vhi">552,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>PaLM 2 (Bison)</strong></td><td>Google</td><td>340B</td><td>~6,144× TPU v4</td><td class="em-hi">245,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56T</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70B</td><td>~16,000× H100</td><td class="em-hi">183,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8B</td><td>~2,048× H100</td><td class="em-mid">22,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>N/D (estimado ~52B)</td><td>~4,096× H100</td><td class="em-mid">54,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>N/D (estimado ~10B)</td><td>~1,024× H100</td><td class="em-lo">18,200</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3B</td><td>~512× A100</td><td class="em-vlo">4,800</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110M</td><td>64× TPU v3</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5B</td><td>32× V100</td><td class="em-vlo">78</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5B</td><td>~4,096× A100</td><td class="em-hi">89,000</td><td><span class="cat-tag ct-vis">Imagen</span></td></tr>
-        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5B</td><td>~256× A100</td><td class="em-mid">8,600</td><td><span class="cat-tag ct-vis">Imagen</span></td></tr>
-        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>N/D</td><td>N/D (estimado)</td><td class="em-hi">~120,000</td><td><span class="cat-tag ct-vis">Imagen</span></td></tr>
-        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671B (MoE)</td><td>~2,048× H800</td><td class="em-mid">58,000</td><td><span class="cat-tag ct-spec">Razonam.</span></td></tr>
-        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>3.8B</td><td>~512× A100</td><td class="em-vlo">3,200</td><td><span class="cat-tag ct-small">SLM</span></td></tr>
+        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76T (MoE)</td><td>~25,000× H100</td><td class="em-vhi">1,820,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-3</strong></td><td>OpenAI/Microsoft</td><td>175B</td><td>~10,000× V100</td><td class="em-vhi">552,100</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>PaLM (540B)</strong></td><td>Google</td><td>540B</td><td>6,144× TPU v4</td><td class="em-hi">271,430</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56T</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70B</td><td>~16,000× H100</td><td class="em-vhi">1,900,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8B</td><td>~2,048× H100</td><td class="em-hi">390,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>N/D (estimado ~52B)</td><td>~4,096× H100</td><td class="em-mid">54,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>N/D (estimado ~10B)</td><td>~1,024× H100</td><td class="em-lo">18,200*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3B</td><td>~512× A100</td><td class="em-vlo">4,800*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110M</td><td>64× V100</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5B</td><td>32× V100</td><td class="em-vlo">78*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5B</td><td>~4,096× A100</td><td class="em-hi">89,000*</td><td><span class="cat-tag ct-vis">Imagen</span></td></tr>
+        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5B</td><td>~256× A100</td><td class="em-mid">8,600*</td><td><span class="cat-tag ct-vis">Imagen</span></td></tr>
+        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>N/D</td><td>N/D (estimado)</td><td class="em-hi">~120,000*</td><td><span class="cat-tag ct-vis">Imagen</span></td></tr>
+        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671B (MoE)</td><td>~2,048× H800</td><td class="em-mid">58,000*</td><td><span class="cat-tag ct-spec">Razonam.</span></td></tr>
+        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>3.8B</td><td>~512× A100</td><td class="em-vlo">3,200*</td><td><span class="cat-tag ct-small">SLM</span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="source-note"><strong>Nota metodológica:</strong> Los valores marcados N/D reflejan la opacidad de la industria. Las estimaciones se derivan de publicaciones técnicas, anuncios de la empresa, y papers de investigación externa. Error promedio vs datos oficiales disponibles: &lt;6%.</div>
+  <div class="source-note"><strong>Nota metodológica:</strong> Estimación propia: no existe una cifra oficial publicada para las filas marcadas con asterisco. Las demás provienen de Strubell et al. (2019), Patterson et al. (2021), Chowdhery et al. (2022) y Meta AI (2024). Los valores N/D reflejan la opacidad de la industria.</div>
 
   <div class="sh"><span class="sh-num">2.2</span>Visualización Comparativa: Modelos por Emisiones</div>
 
@@ -175,13 +175,13 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p class="body-text">Entrenando GPT-3 (175B) con la misma infraestructura pero en diferentes ubicaciones geográficas, la huella de carbono varía drásticamente — hasta 90× entre el escenario más eficiente y el menos eficiente.</p>
 
   <div class="geo-grid">
-    <div class="geo-card clean"><div class="geo-title">🇮🇸 Islandia</div><span class="geo-val">28,800 kg</span><p class="geo-note">100% geotermia · C_factor: 0.012 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇳🇴 Noruega</div><span class="geo-val">38,400 kg</span><p class="geo-note">98% hidráulica · C_factor: 0.016 kg/kWh</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇫🇷 Francia</div><span class="geo-val">79,200 kg</span><p class="geo-note">70% nuclear · C_factor: 0.033 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 California</div><span class="geo-val">558,000 kg</span><p class="geo-note">Mix renovable · C_factor: 0.233 kg/kWh</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 EE.UU. Prom.</div><span class="geo-val">926,400 kg</span><p class="geo-note">Promedio nacional · C_factor: 0.386 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇮🇳 India</div><span class="geo-val">1,519,200 kg</span><p class="geo-note">Alta dependencia carbón · C_factor: 0.633 kg/kWh</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇵🇱 Polonia</div><span class="geo-val">2,604,000 kg</span><p class="geo-note">~70% carbón · C_factor: 1.085 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇮🇸 Islandia</div><span class="geo-val">15,444 kg</span><p class="geo-note">100% geotermia · C_factor: 0.012 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇳🇴 Noruega</div><span class="geo-val">20,592 kg</span><p class="geo-note">98% hidráulica · C_factor: 0.016 kg/kWh</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇫🇷 Francia</div><span class="geo-val">42,471 kg</span><p class="geo-note">70% nuclear · C_factor: 0.033 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 California</div><span class="geo-val">299,871 kg</span><p class="geo-note">Mix renovable · C_factor: 0.233 kg/kWh</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 EE.UU. Prom.</div><span class="geo-val">496,782 kg</span><p class="geo-note">Promedio nacional · C_factor: 0.386 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇮🇳 India</div><span class="geo-val">814,671 kg</span><p class="geo-note">Alta dependencia carbón · C_factor: 0.633 kg/kWh</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇵🇱 Polonia</div><span class="geo-val">1,396,395 kg</span><p class="geo-note">~70% carbón · C_factor: 1.085 kg/kWh</p></div>
   </div>
 
   <div class="chart-box reveal-on-scroll">
@@ -195,7 +195,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   </div>
 
   <div class="sh"><span class="sh-num">2.4</span>Correlación Parámetros–Emisiones: Ley de Potencia</div>
-  <p class="body-text">El análisis estadístico de los 30+ modelos revela una correlación tipo ley de potencia entre el número de parámetros y las emisiones de CO₂ (R²=0.89, p&lt;0.001). Cada duplicación del número de parámetros implica aproximadamente un incremento de 1.6× en las emisiones. Esta relación no es lineal: pasar de 7B a 70B parámetros (~10×) implica aproximadamente 16× más emisiones. La correlación confirma que la escala del modelo es el predictor más confiable de impacto ambiental, aunque la geografía y el hardware utilizado introducen variaciones significativas.</p>
+  <p class="body-text">El análisis estadístico de los 27 modelos con CO₂ de entrenamiento publicado (Tabla A1) muestra una relación de ley de potencia entre el número de parámetros y las emisiones de CO₂ (R²=0.56 en escala log-log, p&lt;0.001; pendiente 0.76, IC 95 % 0.48–1.04). En los modelos densos el ajuste sube a R²=0.74 (pendiente 0.99). Duplicar los parámetros multiplica el CO₂ por 1.7 en promedio (×2.0 en modelos densos) y aumentar los parámetros ×10 lo multiplica por 5.8 (×9.7 en modelos densos). Entre parámetros y energía de entrenamiento, R²=0.89 en 12 modelos con insumos publicados (n=12). La dispersión restante del CO₂ se debe a los tokens de entrenamiento y a la intensidad de carbono de cada centro de datos, que varía ×7.5 entre BLOOM y GPT-3.</p>
 
 </div>
 
@@ -230,10 +230,10 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   new Chart(document.getElementById('chartModelsCO2'), {
     type:'bar',
     data:{
-      labels:['GPT-4','Gemini Ultra','Midjourney v6','GPT-3.5','DALL-E 3','PaLM 2','LLaMA 3 70B','DeepSeek-R1','Claude 3 Opus','Stable Diff. XL','LLaMA 3 8B','Claude Sonnet','Mistral 7B','Phi-3 Mini','GPT-2 XL','BERT Base'],
+      labels:['GPT-4*','Gemini Ultra*','Midjourney v6*','GPT-3','DALL-E 3*','PaLM 540B','LLaMA 3 70B','DeepSeek-R1*','Claude 3 Opus*','Stable Diff. XL*','LLaMA 3 8B','Claude Sonnet*','Mistral 7B*','Phi-3 Mini*','GPT-2 XL*','BERT Base'],
       datasets:[{
         label:'kg CO₂',
-        data:[1820000,1100000,120000,552000,89000,245000,183000,58000,54000,8600,22000,18200,4800,3200,78,652],
+        data:[1820000,1100000,120000,552100,89000,271430,1900000,58000,54000,8600,390000,18200,4800,3200,78,652],
         backgroundColor:(ctx)=>{
           const v=ctx.raw||0;
           if(v>500000) return '#c0392b';
@@ -261,7 +261,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
       labels:['🇮🇸 Islandia','🇳🇴 Noruega','🇫🇷 Francia','🇺🇸 California','🇺🇸 EE.UU. Prom.','🇮🇳 India','🇵🇱 Polonia'],
       datasets:[{
         label:'kg CO₂',
-        data:[28800,38400,79200,558000,926400,1519200,2604000],
+        data:[15444,20592,42471,299871,496782,814671,1396395],
         backgroundColor:['#27ae60','#27ae60','#27ae60','#f39c12','#f39c12','#e74c3c','#e74c3c'],
         borderRadius:8,
       }]

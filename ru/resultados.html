@@ -121,7 +121,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <div class="hdr-inner">
     <div class="badge">Раздел 2 — Результаты</div>
     <h1>Результаты: углеродный след по моделям</h1>
-    <p>Анализ 30+ моделей ИИ — LLM, компьютерное зрение, специализированные — со статистическими корреляциями и географическими сравнениями</p>
+    <p>Анализ 27 моделей ИИ — LLM, компьютерное зрение, специализированные — со статистическими корреляциями и географическими сравнениями</p>
   </div>
 </div>
 
@@ -130,9 +130,9 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p style="font-family:'Inter',sans-serif;font-size:12px;color:#1a8449;font-style:italic;text-align:center;margin-bottom:24px;">Перевод проверенного оригинала ES/EN. В случае расхождений оригинал имеет приоритет.</p>
 
   <div class="key-findings">
-    <div class="kf a"><span class="kf-val">R²=0.89</span><div class="kf-label">Корреляция параметры → CO₂</div><div class="kf-note">p&lt;0.001 — статистически значимо</div></div>
-    <div class="kf b"><span class="kf-val">100×</span><div class="kf-label">Разница GPT-4 vs Claude</div><div class="kf-note">Одна задача, радикально разное воздействие</div></div>
-    <div class="kf c"><span class="kf-val">1 820 000</span><div class="kf-label">кг CO₂ — обучение GPT-4</div><div class="kf-note">≈ 400 автомобилей за весь срок эксплуатации</div></div>
+    <div class="kf a"><span class="kf-val">R²=0.56</span><div class="kf-label">Корреляция параметры → CO₂</div><div class="kf-note">p&lt;0.001 — статистически значимо</div></div>
+    <div class="kf b"><span class="kf-val">×9.3</span><div class="kf-label">Llama 2: 70B против 7B</div><div class="kf-note">в 10 раз больше параметров, в 9,3 раза больше CO₂ (Touvron et al., 2023b)</div></div>
+    <div class="kf c"><span class="kf-val">1,900,000</span><div class="kf-label">кг CO₂ — Llama 3 70B, обучение</div><div class="kf-note">≈ 33 автомобиля за весь срок их эксплуатации (Strubell et al., 2019)</div></div>
     <div class="kf d"><span class="kf-val">90%</span><div class="kf-label">Макс. вариация по географии</div><div class="kf-note">Исландия vs Польша — одна модель, совершенно разное воздействие</div></div>
   </div>
 
@@ -143,27 +143,27 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
     <table class="results">
       <thead><tr><th>Модель</th><th>Компания</th><th>Параметры</th><th>Оборудование</th><th>Оценка CO₂ (кг)</th><th>Тип</th></tr></thead>
       <tbody>
-        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76T (MoE)</td><td>~25 000× H100</td><td class="em-vhi">1 820 000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-3.5</strong></td><td>OpenAI/Microsoft</td><td>175B</td><td>~10 000× A100</td><td class="em-vhi">552 000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>PaLM 2 (Bison)</strong></td><td>Google</td><td>340B</td><td>~6 144× TPU v4</td><td class="em-hi">245 000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56T</td><td>~16 000× TPU v5e</td><td class="em-vhi">1 100 000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70B</td><td>~16 000× H100</td><td class="em-hi">183 000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8B</td><td>~2 048× H100</td><td class="em-mid">22 000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>Н/Д (оценка ~52B)</td><td>~4 096× H100</td><td class="em-mid">54 000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>Н/Д (оценка ~10B)</td><td>~1 024× H100</td><td class="em-lo">18 200</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3B</td><td>~512× A100</td><td class="em-vlo">4 800</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110M</td><td>64× TPU v3</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5B</td><td>32× V100</td><td class="em-vlo">78</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5B</td><td>~4 096× A100</td><td class="em-hi">89 000</td><td><span class="cat-tag ct-vis">Изображение</span></td></tr>
-        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5B</td><td>~256× A100</td><td class="em-mid">8 600</td><td><span class="cat-tag ct-vis">Изображение</span></td></tr>
-        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>Н/Д</td><td>Н/Д (оценка)</td><td class="em-hi">~120 000</td><td><span class="cat-tag ct-vis">Изображение</span></td></tr>
-        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671B (MoE)</td><td>~2 048× H800</td><td class="em-mid">58 000</td><td><span class="cat-tag ct-spec">Рассужд.</span></td></tr>
-        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>3.8B</td><td>~512× A100</td><td class="em-vlo">3 200</td><td><span class="cat-tag ct-small">SLM</span></td></tr>
+        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76T (MoE)</td><td>~25 000× H100</td><td class="em-vhi">1 820 000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-3</strong></td><td>OpenAI/Microsoft</td><td>175B</td><td>~10 000× A100</td><td class="em-vhi">552 100</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>PaLM (540B)</strong></td><td>Google</td><td>540B</td><td>~6 144× TPU v4</td><td class="em-hi">271 430</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56T</td><td>~16 000× TPU v5e</td><td class="em-vhi">1 100 000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>70B</td><td>~16 000× H100</td><td class="em-vhi">1 900 000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>8B</td><td>~2 048× H100</td><td class="em-hi">390 000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>Н/Д (оценка ~52B)</td><td>~4 096× H100</td><td class="em-mid">54 000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>Н/Д (оценка ~10B)</td><td>~1 024× H100</td><td class="em-lo">18 200*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>7.3B</td><td>~512× A100</td><td class="em-vlo">4 800*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>110M</td><td>64× V100</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>1.5B</td><td>32× V100</td><td class="em-vlo">78*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~5B</td><td>~4 096× A100</td><td class="em-hi">89 000*</td><td><span class="cat-tag ct-vis">Изображение</span></td></tr>
+        <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>3.5B</td><td>~256× A100</td><td class="em-mid">8 600*</td><td><span class="cat-tag ct-vis">Изображение</span></td></tr>
+        <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>Н/Д</td><td>Н/Д (оценка)</td><td class="em-hi">~120 000*</td><td><span class="cat-tag ct-vis">Изображение</span></td></tr>
+        <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>671B (MoE)</td><td>~2 048× H800</td><td class="em-mid">58 000*</td><td><span class="cat-tag ct-spec">Рассужд.</span></td></tr>
+        <tr><td><strong>Phi-3 Mini</strong></td><td>Microsoft</td><td>3.8B</td><td>~512× A100</td><td class="em-vlo">3 200*</td><td><span class="cat-tag ct-small">SLM</span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="source-note"><strong>Методологическое замечание:</strong> Значения, отмеченные Н/Д, отражают непрозрачность отрасли. Оценки основаны на технических публикациях, заявлениях компаний и внешних исследовательских работах. Средняя погрешность по сравнению с доступными официальными данными: &lt;6%.</div>
+  <div class="source-note"><strong>Методологическое замечание:</strong> Собственные оценки: для строк, отмеченных звездочкой, официальные данные не публиковались. Остальные данные взяты из работ Strubell и др. (2019), Patterson и др. (2021), Chowdhery и др. (2022) и Meta AI (2024). Значения «Н/Д» отражают непрозрачность отрасли.</div>
 
   <div class="sh"><span class="sh-num">2.2</span>Сравнительная визуализация: модели по выбросам</div>
 
@@ -177,13 +177,13 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   <p class="body-text">При обучении GPT-3 (175B) с одинаковой инфраструктурой, но в разных географических локациях, углеродный след меняется драматически — до 90× между самым эффективным и наименее эффективным сценарием.</p>
 
   <div class="geo-grid">
-    <div class="geo-card clean"><div class="geo-title">🇮🇸 Исландия</div><span class="geo-val">28 800 кг</span><p class="geo-note">100% геотермия · C_factor: 0.012 кг/кВт·ч</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇳🇴 Норвегия</div><span class="geo-val">38 400 кг</span><p class="geo-note">98% гидроэнергетика · C_factor: 0.016 кг/кВт·ч</p></div>
-    <div class="geo-card clean"><div class="geo-title">🇫🇷 Франция</div><span class="geo-val">79 200 кг</span><p class="geo-note">70% атомная энергия · C_factor: 0.033 кг/кВт·ч</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 Калифорния</div><span class="geo-val">558 000 кг</span><p class="geo-note">Возобновляемый микс · C_factor: 0.233 кг/кВт·ч</p></div>
-    <div class="geo-card mid"><div class="geo-title">🇺🇸 Среднее США</div><span class="geo-val">926 400 кг</span><p class="geo-note">Национальное среднее · C_factor: 0.386 кг/кВт·ч</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇮🇳 Индия</div><span class="geo-val">1 519 200 кг</span><p class="geo-note">Высокая зависимость от угля · C_factor: 0.633 кг/кВт·ч</p></div>
-    <div class="geo-card dirty"><div class="geo-title">🇵🇱 Польша</div><span class="geo-val">2 604 000 кг</span><p class="geo-note">~70% уголь · C_factor: 1.085 кг/кВт·ч</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇮🇸 Исландия</div><span class="geo-val">15 444 кг</span><p class="geo-note">100% геотермия · C_factor: 0.012 кг/кВт·ч</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇳🇴 Норвегия</div><span class="geo-val">20 592 кг</span><p class="geo-note">98% гидроэнергетика · C_factor: 0.016 кг/кВт·ч</p></div>
+    <div class="geo-card clean"><div class="geo-title">🇫🇷 Франция</div><span class="geo-val">42 471 кг</span><p class="geo-note">70% атомная энергия · C_factor: 0.033 кг/кВт·ч</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 Калифорния</div><span class="geo-val">299 871 кг</span><p class="geo-note">Возобновляемый микс · C_factor: 0.233 кг/кВт·ч</p></div>
+    <div class="geo-card mid"><div class="geo-title">🇺🇸 Среднее США</div><span class="geo-val">496 782 кг</span><p class="geo-note">Национальное среднее · C_factor: 0.386 кг/кВт·ч</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇮🇳 Индия</div><span class="geo-val">814 671 кг</span><p class="geo-note">Высокая зависимость от угля · C_factor: 0.633 кг/кВт·ч</p></div>
+    <div class="geo-card dirty"><div class="geo-title">🇵🇱 Польша</div><span class="geo-val">1 396 395 кг</span><p class="geo-note">~70% уголь · C_factor: 1.085 кг/кВт·ч</p></div>
   </div>
 
   <div class="chart-box reveal-on-scroll">
@@ -197,7 +197,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   </div>
 
   <div class="sh"><span class="sh-num">2.4</span>Корреляция параметры–выбросы: степенной закон</div>
-  <p class="body-text">Статистический анализ 30+ моделей выявляет корреляцию по типу степенного закона между числом параметров и выбросами CO₂ (R²=0.89, p&lt;0.001). Каждое удвоение числа параметров подразумевает увеличение выбросов примерно на 1.6×. Эта зависимость нелинейна: переход от 7B к 70B параметров (~10×) подразумевает примерно 16× больше выбросов. Корреляция подтверждает, что масштаб модели является наиболее надёжным предиктором экологического воздействия, хотя география и используемое оборудование вносят значительные вариации.</p>
+  <p class="body-text">Статистический анализ 27 опубликованных моделей с данными о выбросах CO₂ для обучения (табл. A1) показывает степенную зависимость между количеством параметров и выбросами CO₂ (R² = 0,56 на логарифмической шкале, p &lt; 0,001; коэффициент наклона 0,76, 95 % ДИ 0,48–1,04). В моделях с высокой плотностью показателей коэффициент детерминации повышается до R² = 0,74 (наклон 0,99). Удвоение количества параметров приводит к увеличению выбросов CO₂ в среднем в 1,7 раза (×2,0 в моделях с высокой плотностью), а увеличение количества параметров в 10 раз — к увеличению выбросов в 5,8 раза (×9,7 в моделях с высокой плотностью). С учётом параметров и энергии обучения R² = 0,89 в 12 моделях с опубликованными входными данными (n = 12). Остаточная дисперсия выбросов CO₂ обусловлена токенами обучения и углеродной интенсивностью каждого центра обработки данных, которая варьируется в 7,5 раз между BLOOM и GPT-3.</p>
 
 </div>
 
@@ -232,10 +232,10 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
   new Chart(document.getElementById('chartModelsCO2'), {
     type:'bar',
     data:{
-      labels:['GPT-4','Gemini Ultra','Midjourney v6','GPT-3.5','DALL-E 3','PaLM 2','LLaMA 3 70B','DeepSeek-R1','Claude 3 Opus','Stable Diff. XL','LLaMA 3 8B','Claude Sonnet','Mistral 7B','Phi-3 Mini','GPT-2 XL','BERT Base'],
+      labels:['GPT-4*','Gemini Ultra*','Midjourney v6*','GPT-3','DALL-E 3*','PaLM 540B','LLaMA 3 70B','DeepSeek-R1*','Claude 3 Opus*','Stable Diff. XL*','LLaMA 3 8B','Claude Sonnet*','Mistral 7B*','Phi-3 Mini*','GPT-2 XL*','BERT Base'],
       datasets:[{
         label:'kg CO₂',
-        data:[1820000,1100000,120000,552000,89000,245000,183000,58000,54000,8600,22000,18200,4800,3200,78,652],
+        data:[1820000,1100000,120000,552100,89000,271430,1900000,58000,54000,8600,390000,18200,4800,3200,78,652],
         backgroundColor:(ctx)=>{
           const v=ctx.raw||0;
           if(v>500000) return '#c0392b';
@@ -263,7 +263,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
       labels:['🇮🇸 Исландия','🇳🇴 Норвегия','🇫🇷 Франция','🇺🇸 Калифорния','🇺🇸 Среднее США','🇮🇳 Индия','🇵🇱 Польша'],
       datasets:[{
         label:'kg CO₂',
-        data:[28800,38400,79200,558000,926400,1519200,2604000],
+        data:[15444,20592,42471,299871,496782,814671,1396395],
         backgroundColor:['#27ae60','#27ae60','#27ae60','#f39c12','#f39c12','#e74c3c','#e74c3c'],
         borderRadius:8,
       }]

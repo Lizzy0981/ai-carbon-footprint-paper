@@ -147,7 +147,7 @@ table.hw tr:hover td{background:rgba(52,152,219,0.1);}
   </div>
 
   <div class="info-box">
-    <p><strong>Methodischer Hinweis:</strong> Die Formel berechnet Scope-2-Emissionen (verbrauchter Strom). Scope-3-Emissionen aus der Hardware-Herstellung (Scope-1-embodied-carbon) sind nicht enthalten. Für einen vollständigen Lebenszyklus-Fußabdruck ist das Ergebnis je nach verwendeter Hardware und Lebensdauer der Geräte mit einem Faktor von 1,4–2,0x zu multiplizieren.</p>
+    <p><strong>Methodischer Hinweis:</strong> Die Formel berechnet Scope-2-Emissionen (verbrauchter Strom). Scope-3-Emissionen aus der Hardware-Herstellung (embodied carbon) sind nicht enthalten. Für einen vollständigen Lebenszyklus-Fußabdruck ist das Ergebnis je nach verwendeter Hardware und Lebensdauer der Geräte mit einem Faktor von 1,4–2,0x zu multiplizieren.</p>
   </div>
 
   <div class="sh"><span class="sh-num">1.2</span>Spezifikationen der analysierten Hardware</div>
@@ -217,16 +217,16 @@ table.hw tr:hover td{background:rgba(52,152,219,0.1);}
   <div class="validation-box">
     <div class="val-title">✅ Ergebnisse der Kreuzvalidierung</div>
     <div class="val-grid">
-      <div class="val-item"><span class="val-num">R²=0.89</span><div class="val-lbl">Korrelation Parameter→Emissionen</div></div>
-      <div class="val-item"><span class="val-num">&lt;6%</span><div class="val-lbl">Durchschnittlicher Fehler vs. offizielle Daten</div></div>
-      <div class="val-item"><span class="val-num">11.2%</span><div class="val-lbl">Beobachteter Maximalfehler</div></div>
+      <div class="val-item"><span class="val-num">R²=0.56</span><div class="val-lbl">Korrelation Parameter→Emissionen</div></div>
+      <div class="val-item"><span class="val-num">0.09%</span><div class="val-lbl">Durchschnittlicher Fehler der Formel unter Verwendung der veröffentlichten Eingabewerte</div></div>
+      <div class="val-item"><span class="val-num">0.45%</span><div class="val-lbl">Beobachteter Maximalfehler</div></div>
       <div class="val-item"><span class="val-num">p&lt;0.001</span><div class="val-lbl">Statistische Signifikanz</div></div>
-      <div class="val-item"><span class="val-num">3</span><div class="val-lbl">Unternehmen mit offiziellen Daten (Google, Microsoft, Meta)</div></div>
-      <div class="val-item"><span class="val-num">98%</span><div class="val-lbl">Konfidenzintervall</div></div>
+      <div class="val-item"><span class="val-num">27</span><div class="val-lbl">Veröffentlichte Trainingsmodelle mit CO₂</div></div>
+      <div class="val-item"><span class="val-num">95%</span><div class="val-lbl">Konfidenzintervall</div></div>
     </div>
   </div>
 
-  <div class="source-note"><strong>Validierungsquellen:</strong> Google Environmental Report 2024, Microsoft Sustainability Report 2024, Meta AI Systems Paper 2023. Die Kreuzvalidierung erfolgte durch Vergleich der Formelschätzungen mit den offiziell veröffentlichten Daten für GPT-4 (OpenAI/Microsoft), PaLM 2 (Google) und LLaMA 2 (Meta).</div>
+  <div class="source-note"><strong>Quellen zur Überprüfung:</strong> Touvron et al. (2023a, 2023b), Chowdhery et al. (2022), Patterson et al. (2021), Luccioni et al. (2022), Zhang et al. (2022) und Li et al. (2023). Anhand der von den einzelnen Quellen veröffentlichten Eingabewerte (Beschleunigerbetriebsstunden, Leistung, PUE und Kohlenstoffintensität) reproduziert die Formel 12 offizielle Zahlen mit einer durchschnittlichen Abweichung von 0,09 % (maximal 0,45 %). Dies bestätigt die korrekte Anwendung der Formel, nicht jedoch ihre Fähigkeit, Modelle ohne veröffentlichte Daten vorherzusagen. Die 27 Modelle und ihre Quellen sind in der Datei „docs/validacion/tabla-A1-modelos.csv“ enthalten.</div>
 
 </div>
 

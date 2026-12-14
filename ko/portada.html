@@ -332,6 +332,10 @@ body::after{
     print-color-adjust: exact !important;
     color-adjust: exact !important;
   }
+  html, body { min-height: 0 !important; height: auto !important; }
+  body { display: block !important; padding: 0 !important; }
+  body::before, body::after { display: none !important; }
+  .cover { margin: 0 auto !important; padding-top: 22px !important; zoom: 0.8; }
   .cover-nav { display: none !important; }
   .contact-row { display: none !important; }
   .qr-section { display: none !important; }
@@ -369,9 +373,9 @@ body::after{
   <p class="paper-subtitle">탄소, 물, 전자폐기물, 핵심 광물, 생물다양성을 포괄하는 통합 과학 프레임워크 — 실증적 검증과 공개 계산 도구 포함</p>
 
   <div class="stats-row">
-    <div class="stat"><span class="stat-n">30+</span><span class="stat-l">분석된 모델</span></div>
-    <div class="stat"><span class="stat-n">R²=0.89</span><span class="stat-l">상관관계</span></div>
-    <div class="stat"><span class="stat-n">&lt;6%</span><span class="stat-l">공식 데이터 대비 오차</span></div>
+    <div class="stat"><span class="stat-n">27</span><span class="stat-l">분석된 모델</span></div>
+    <div class="stat"><span class="stat-n">R²=0.56</span><span class="stat-l">상관관계</span></div>
+    <div class="stat"><span class="stat-n">&lt;0.5%</span><span class="stat-l">공식 데이터 대비 오차</span></div>
     <div class="stat"><span class="stat-n">47</span><span class="stat-l">참고문헌</span></div>
   </div>
 

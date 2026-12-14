@@ -147,7 +147,7 @@ table.hw tr:hover td{background:rgba(52,152,219,0.1);}
   </div>
 
   <div class="info-box">
-    <p><strong>Nota metodológica:</strong> A fórmula calcula as emissões de Scope 2 (eletricidade consumida). Não inclui emissões de Scope 3 de fabricação de hardware (Scope 1 embodied carbon). Para uma pegada completa de ciclo de vida, multiplicar o resultado por um fator de 1.4–2.0x segundo o hardware utilizado e a vida útil do equipamento.</p>
+    <p><strong>Nota metodológica:</strong> A fórmula calcula as emissões de Scope 2 (eletricidade consumida). Não inclui emissões de Scope 3 de fabricação de hardware (embodied carbon). Para uma pegada completa de ciclo de vida, multiplicar o resultado por um fator de 1.4–2.0x segundo o hardware utilizado e a vida útil do equipamento.</p>
   </div>
 
   <div class="sh"><span class="sh-num">1.2</span>Especificações de Hardware Analisado</div>
@@ -217,16 +217,16 @@ table.hw tr:hover td{background:rgba(52,152,219,0.1);}
   <div class="validation-box">
     <div class="val-title">✅ Resultados de Validação Cruzada</div>
     <div class="val-grid">
-      <div class="val-item"><span class="val-num">R²=0.89</span><div class="val-lbl">Correlação Params→Emissões</div></div>
-      <div class="val-item"><span class="val-num">&lt;6%</span><div class="val-lbl">Erro Médio vs Dados Oficiais</div></div>
-      <div class="val-item"><span class="val-num">11.2%</span><div class="val-lbl">Erro Máximo Observado</div></div>
+      <div class="val-item"><span class="val-num">R²=0.56</span><div class="val-lbl">Correlação Params→Emissões</div></div>
+      <div class="val-item"><span class="val-num">0.09%</span><div class="val-lbl">Erro médio da fórmula com dados publicados</div></div>
+      <div class="val-item"><span class="val-num">0.45%</span><div class="val-lbl">Erro Máximo Observado</div></div>
       <div class="val-item"><span class="val-num">p&lt;0.001</span><div class="val-lbl">Significância Estatística</div></div>
-      <div class="val-item"><span class="val-num">3</span><div class="val-lbl">Empresas com Dados Oficiais (Google, Microsoft, Meta)</div></div>
-      <div class="val-item"><span class="val-num">98%</span><div class="val-lbl">Confiança do Intervalo</div></div>
+      <div class="val-item"><span class="val-num">27</span><div class="val-lbl">Modelos com CO₂ de treinamento publicados</div></div>
+      <div class="val-item"><span class="val-num">95%</span><div class="val-lbl">Confiança do Intervalo</div></div>
     </div>
   </div>
 
-  <div class="source-note"><strong>Fontes de validação:</strong> Google Environmental Report 2024, Microsoft Sustainability Report 2024, Meta AI Systems Paper 2023. A validação cruzada foi realizada comparando as estimativas da fórmula com os dados publicados oficialmente para GPT-4 (OpenAI/Microsoft), PaLM 2 (Google) e LLaMA 2 (Meta).</div>
+  <div class="source-note"><strong>Fontes de validação:</strong> Touvron et al. (2023a, 2023b), Chowdhery et al. (2022), Patterson et al. (2021), Luccioni et al. (2022), Zhang et al. (2022) e Li et al. (2023). Com os dados publicados por cada fonte (horas de operação do acelerador, potência, PUE e intensidade de carbono), a fórmula reproduz 12 números oficiais com um erro médio de 0,09% (máximo de 0,45%). Isso confirma a implementação da fórmula, não sua capacidade de prever modelos sem dados publicados. Os 27 modelos e suas fontes estão no arquivo docs/validacion/tabla-A1-modelos.csv.</div>
 
 </div>
 

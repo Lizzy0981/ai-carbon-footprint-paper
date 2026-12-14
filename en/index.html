@@ -190,9 +190,9 @@ body::after {
     <h1 class="paper-title" data-i18n="paper.title">Metodología Científica para Medición de<br>Huella de Carbono en Modelos de IA</h1>
     <p class="paper-sub" data-i18n="paper.sub">Marco integral · Carbono · Agua · E-Waste · Minerales · Biodiversidad — con validación empírica y calculadora pública</p>
     <div class="stats-row">
-      <div class="stat-chip"><span class="sc-val">30+</span><span class="sc-lbl" data-i18n="stat.models">Modelos</span></div>
-      <div class="stat-chip"><span class="sc-val">R²=0.89</span><span class="sc-lbl" data-i18n="stat.corr">Correlación</span></div>
-      <div class="stat-chip"><span class="sc-val">&lt;6%</span><span class="sc-lbl" data-i18n="stat.error">Error</span></div>
+      <div class="stat-chip"><span class="sc-val">27</span><span class="sc-lbl" data-i18n="stat.models">Modelos</span></div>
+      <div class="stat-chip"><span class="sc-val">R²=0.56</span><span class="sc-lbl" data-i18n="stat.corr">Correlación</span></div>
+      <div class="stat-chip"><span class="sc-val">&lt;0.5%</span><span class="sc-lbl" data-i18n="stat.error">Error</span></div>
       <div class="stat-chip"><span class="sc-val">47</span><span class="sc-lbl" data-i18n="stat.refs">Referencias</span></div>
       <div class="stat-chip"><span class="sc-val">5</span><span class="sc-lbl" data-i18n="stat.dims">Dimensiones</span></div>
       <div class="stat-chip"><span class="sc-val">11</span><span class="sc-lbl" data-i18n="stat.langs">Idiomas</span></div>
@@ -213,7 +213,7 @@ body::after {
     <a href="resumen.html" class="sc b"><span class="sc-num">02</span><span class="sc-ico">📝</span><span class="sc-ttl" data-i18n="s02.ttl">Resumen / Abstract</span><span class="sc-dsc" data-i18n="s02.dsc">Bilingüe ES–EN, hallazgos clave, palabras clave</span><span class="sc-tag tc" data-i18n="tag.summary">Resumen</span></a>
     <a href="introduccion.html" class="sc a"><span class="sc-num">03</span><span class="sc-ico">🌐</span><span class="sc-ttl" data-i18n="s03.ttl">Introducción</span><span class="sc-dsc" data-i18n="s03.dsc">Cronología 2019–2025, objetivos del estudio</span><span class="sc-tag tc" data-i18n="tag.intro">Intro</span></a>
     <a href="metodologia.html" class="sc b"><span class="sc-num">§1</span><span class="sc-ico">📐</span><span class="sc-ttl" data-i18n="s04.ttl">Metodología</span><span class="sc-dsc" data-i18n="s04.dsc">Fórmula CO₂, GPU specs, PUE, validación R²</span><span class="sc-tag tc" data-i18n="tag.method">Metodología</span></a>
-    <a href="resultados.html" class="sc c"><span class="sc-num">§2</span><span class="sc-ico">📊</span><span class="sc-ttl" data-i18n="s05.ttl">Resultados</span><span class="sc-dsc" data-i18n="s05.dsc">30+ modelos · diferencia 100× · geografía 90×</span><span class="sc-tag tc" data-i18n="tag.results">Resultados</span></a>
+    <a href="resultados.html" class="sc c"><span class="sc-num">§2</span><span class="sc-ico">📊</span><span class="sc-ttl" data-i18n="s05.ttl">Resultados</span><span class="sc-dsc" data-i18n="s05.dsc">27 models · scale ×9.3 · geography 90×</span><span class="sc-tag tc" data-i18n="tag.results">Resultados</span></a>
     <a href="impacto_hidrico.html" class="sc d"><span class="sc-num">§3</span><span class="sc-ico">💧</span><span class="sc-ttl" data-i18n="s06.ttl">Impacto Hídrico</span><span class="sc-dsc" data-i18n="s06.dsc">700K L GPT-3 · crisis Chile / España / Texas</span><span class="sc-tag tn" data-i18n="tag.new">Nueva</span></a>
     <a href="residuos_electronicos.html" class="sc e"><span class="sc-num">§4</span><span class="sc-ico">🗑️</span><span class="sc-ttl" data-i18n="s07.ttl">E-Waste</span><span class="sc-dsc" data-i18n="s07.dsc">1.2–5 Mt para 2030 · toxinas · GPU 2–3 años</span><span class="sc-tag tn" data-i18n="tag.new">Nueva</span></a>
     <a href="minerales_biodiversidad.html" class="sc c"><span class="sc-num">§5</span><span class="sc-ico">⛏️</span><span class="sc-ttl" data-i18n="s08.ttl">Minerales y Biodiversidad</span><span class="sc-dsc" data-i18n="s08.dsc">Cobalto, litio, tierras raras, Baotou, océanos</span><span class="sc-tag tn" data-i18n="tag.new">Nueva</span></a>
@@ -284,7 +284,7 @@ const IDX_T = {
     's02.ttl':'Resumen / Abstract','s02.dsc':'Bilingüe ES–EN, hallazgos clave, palabras clave',
     's03.ttl':'Introducción',     's03.dsc':'Cronología 2019–2025, objetivos del estudio',
     's04.ttl':'Metodología',      's04.dsc':'Fórmula CO₂, GPU specs, PUE, validación R²',
-    's05.ttl':'Resultados',       's05.dsc':'30+ modelos · diferencia 100× · geografía 90×',
+    's05.ttl':'Resultados',       's05.dsc':'27 modelos · escala ×9.3 · geografía 90×',
     's06.ttl':'Impacto Hídrico',  's06.dsc':'700K L GPT-3 · crisis Chile / España / Texas',
     's07.ttl':'E-Waste',          's07.dsc':'1.2–5 Mt para 2030 · toxinas · GPU 2–3 años',
     's08.ttl':'Minerales y Biodiversidad','s08.dsc':'Cobalto, litio, tierras raras, Baotou, océanos',
@@ -317,7 +317,7 @@ const IDX_T = {
     's02.ttl':'Abstract',         's02.dsc':'Bilingual ES–EN, key findings, keywords',
     's03.ttl':'Introduction',     's03.dsc':'Timeline 2019–2025, study objectives',
     's04.ttl':'Methodology',      's04.dsc':'CO₂ formula, GPU specs, PUE, R² validation',
-    's05.ttl':'Results',          's05.dsc':'30+ models · 100× difference · 90× geography',
+    's05.ttl':'Results',          's05.dsc':'27 models · scale ×9.3 · geography 90×',
     's06.ttl':'Water Impact',     's06.dsc':'700K L GPT-3 · crisis Chile / Spain / Texas',
     's07.ttl':'E-Waste',          's07.dsc':'1.2–5 Mt by 2030 · toxins · GPU 2–3 years',
     's08.ttl':'Minerals & Biodiversity','s08.dsc':'Cobalt, lithium, rare earths, Baotou, oceans',
@@ -350,7 +350,7 @@ const IDX_T = {
     's02.ttl':'Résumé / Abstract',  's02.dsc':'Bilingue ES–EN, résultats clés, mots-clés',
     's03.ttl':'Introduction',       's03.dsc':'Chronologie 2019–2025, objectifs de l\'étude',
     's04.ttl':'Méthodologie',       's04.dsc':'Formule CO₂, specs GPU, PUE, validation R²',
-    's05.ttl':'Résultats',          's05.dsc':'30+ modèles · différence 100× · géographie 90×',
+    's05.ttl':'Résultats',          's05.dsc':'27 modèles · échelle ×9,3 · géographie 90×',
     's06.ttl':'Impact Hydrique',    's06.dsc':'700K L GPT-3 · crise Chili / Espagne / Texas',
     's07.ttl':'Déchets Électroniques','s07.dsc':'1.2–5 Mt d\'ici 2030 · toxines · GPU 2–3 ans',
     's08.ttl':'Minéraux & Biodiversité','s08.dsc':'Cobalt, lithium, terres rares, Baotou, océans',
@@ -383,7 +383,7 @@ const IDX_T = {
     's02.ttl':'Resumo / Abstract',    's02.dsc':'Bilíngue ES–EN, descobertas principais, palavras-chave',
     's03.ttl':'Introdução',           's03.dsc':'Cronologia 2019–2025, objetivos do estudo',
     's04.ttl':'Metodologia',          's04.dsc':'Fórmula CO₂, specs GPU, PUE, validação R²',
-    's05.ttl':'Resultados',           's05.dsc':'30+ modelos · diferença 100× · geografia 90×',
+    's05.ttl':'Resultados',           's05.dsc':'27 modelos · escala ×9,3 · geografia 90×',
     's06.ttl':'Impacto Hídrico',      's06.dsc':'700K L GPT-3 · crise Chile / Espanha / Texas',
     's07.ttl':'Resíduos Eletrônicos', 's07.dsc':'1.2–5 Mt até 2030 · toxinas · GPU 2–3 anos',
     's08.ttl':'Minerais & Biodiversidade','s08.dsc':'Cobalto, lítio, terras raras, Baotou, oceanos',
@@ -416,7 +416,7 @@ const IDX_T = {
     's02.ttl':'Аннотация',          's02.dsc':'Двуязычный ES–EN, ключевые выводы, ключевые слова',
     's03.ttl':'Введение',           's03.dsc':'Хронология 2019–2025, цели исследования',
     's04.ttl':'Методология',        's04.dsc':'Формула CO₂, GPU, PUE, валидация R²',
-    's05.ttl':'Результаты',         's05.dsc':'30+ моделей · разница 100× · география 90×',
+    's05.ttl':'Результаты',         's05.dsc':'27 моделей · масштаб ×9,3 · география 90×',
     's06.ttl':'Водное воздействие', 's06.dsc':'700K л GPT-3 · кризис Чили / Испания / Техас',
     's07.ttl':'Электронные отходы', 's07.dsc':'1.2–5 млн т к 2030 · токсины · GPU 2–3 года',
     's08.ttl':'Минералы и биоразнообразие','s08.dsc':'Кобальт, литий, редкие земли, Баотоу, океаны',
@@ -449,7 +449,7 @@ const IDX_T = {
     's02.ttl':'摘要',       's02.dsc':'双语ES–EN，主要发现，关键词',
     's03.ttl':'引言',       's03.dsc':'2019–2025年时间线，研究目标',
     's04.ttl':'方法论',     's04.dsc':'CO₂公式，GPU规格，PUE，R²验证',
-    's05.ttl':'结果',       's05.dsc':'30+模型·差异100×·地理90×',
+    's05.ttl':'结果',       's05.dsc':'27款模型 · 比例尺 ×9.3 · 地理范围 90×',
     's06.ttl':'水资源影响', 's06.dsc':'GPT-3 700K升·智利/西班牙/德克萨斯危机',
     's07.ttl':'电子废物',   's07.dsc':'到2030年1.2–5百万吨·毒素·GPU 2–3年',
     's08.ttl':'矿产与生物多样性','s08.dsc':'钴、锂、稀土、包头、海洋',
@@ -482,7 +482,7 @@ const IDX_T = {
     's02.ttl':'要旨 / Abstract','s02.dsc':'二言語ES–EN、主要な所見、キーワード',
     's03.ttl':'はじめに',    's03.dsc':'2019–2025年のタイムライン、研究目的',
     's04.ttl':'方法論',      's04.dsc':'CO₂式、GPU仕様、PUE、R²検証',
-    's05.ttl':'結果',        's05.dsc':'30+モデル·差異100×·地理90×',
+    's05.ttl':'結果',        's05.dsc':'27モデル・スケール×9.3・地理90×',
     's06.ttl':'水への影響',  's06.dsc':'GPT-3 700K L·チリ/スペイン/テキサス危機',
     's07.ttl':'電子廃棄物',  's07.dsc':'2030年までに120–500万トン·毒素·GPU 2–3年',
     's08.ttl':'鉱物と生物多様性','s08.dsc':'コバルト、リチウム、希土類、包頭、海洋',
@@ -515,7 +515,7 @@ const IDX_T = {
     's02.ttl':'초록 / Abstract','s02.dsc':'이중 언어 ES–EN, 주요 발견, 키워드',
     's03.ttl':'서론',         's03.dsc':'2019–2025년 타임라인, 연구 목표',
     's04.ttl':'방법론',       's04.dsc':'CO₂ 공식, GPU 사양, PUE, R² 검증',
-    's05.ttl':'결과',         's05.dsc':'30+모델 · 100× 차이 · 90× 지리',
+    's05.ttl':'결과',         's05.dsc':'27개 모델 · 축척 ×9.3 · 지리 90×',
     's06.ttl':'수자원 영향',  's06.dsc':'GPT-3 700K L · 칠레/스페인/텍사스 위기',
     's07.ttl':'전자 폐기물',  's07.dsc':'2030년까지 1.2–5Mt · 독소 · GPU 2–3년',
     's08.ttl':'광물과 생물다양성','s08.dsc':'코발트, 리튬, 희토류, 바오터우, 해양',
@@ -548,7 +548,7 @@ const IDX_T = {
     's02.ttl':'ملخص / Abstract',   's02.dsc':'ثنائي اللغة ES–EN، النتائج الرئيسية، الكلمات المفتاحية',
     's03.ttl':'مقدمة',              's03.dsc':'الجدول الزمني 2019–2025، أهداف الدراسة',
     's04.ttl':'المنهجية',           's04.dsc':'صيغة CO₂، مواصفات GPU، PUE، التحقق R²',
-    's05.ttl':'النتائج',            's05.dsc':'30+ نموذج · فارق 100× · جغرافيا 90×',
+    's05.ttl':'النتائج',            's05.dsc':'27 نموذجًا · مقياس ×9.3 · جغرافيا 90×',
     's06.ttl':'التأثير المائي',     's06.dsc':'700 ألف لتر GPT-3 · أزمة تشيلي / إسبانيا / تكساس',
     's07.ttl':'النفايات الإلكترونية','s07.dsc':'1.2–5 مليون طن بحلول 2030 · سموم · GPU 2–3 سنوات',
     's08.ttl':'المعادن والتنوع البيولوجي','s08.dsc':'كوبالت، ليثيوم، أتربة نادرة، باوتو، المحيطات',
@@ -581,7 +581,7 @@ const IDX_T = {
     's02.ttl':'תקציר / Abstract','s02.dsc':'דו-לשוני ES–EN, ממצאים עיקריים, מילות מפתח',
     's03.ttl':'מבוא',             's03.dsc':'ציר זמן 2019–2025, מטרות המחקר',
     's04.ttl':'מתודולוגיה',       's04.dsc':'נוסחת CO₂, מפרטי GPU, PUE, אימות R²',
-    's05.ttl':'תוצאות',           's05.dsc':'30+ מודלים · הפרש 100× · גאוגרפיה 90×',
+    's05.ttl':'תוצאות',           's05.dsc':'27 דגמים · קנה מידה ×9.3 · גיאוגרפיה 90×',
     's06.ttl':'השפעה על המים',    's06.dsc':'GPT-3 700K ל · משבר צ\'ילה / ספרד / טקסס',
     's07.ttl':'פסולת אלקטרונית', 's07.dsc':'1.2–5 מיליון טון עד 2030 · רעלים · GPU 2–3 שנים',
     's08.ttl':'מינרלים ומגוון ביולוגי','s08.dsc':'קובלט, ליתיום, אדמות נדירות, בָּאוֹטוּ, אוקיינוסים',
@@ -614,7 +614,7 @@ const IDX_T = {
     's02.ttl':'Özet / Abstract',  's02.dsc':'İki dilli ES–EN, temel bulgular, anahtar kelimeler',
     's03.ttl':'Giriş',            's03.dsc':'2019–2025 zaman çizelgesi, çalışma hedefleri',
     's04.ttl':'Metodoloji',       's04.dsc':'CO₂ formülü, GPU özellikleri, PUE, R² doğrulaması',
-    's05.ttl':'Sonuçlar',         's05.dsc':'30+ model · 100× fark · 90× coğrafya',
+    's05.ttl':'Sonuçlar',         's05.dsc':'27 model · ölçek ×9,3 · coğrafya 90×',
     's06.ttl':'Su Etkisi',        's06.dsc':'GPT-3 700K L · Şili / İspanya / Teksas krizi',
     's07.ttl':'Elektronik Atık',  's07.dsc':'2030\'a kadar 1.2–5 Mt · toksinler · GPU 2–3 yıl',
     's08.ttl':'Mineraller ve Biyoçeşitlilik','s08.dsc':'Kobalt, lityum, nadir topraklar, Baotou, okyanuslar',
@@ -647,7 +647,7 @@ const IDX_T = {
     's02.ttl':'Zusammenfassung / Abstract','s02.dsc':'Zweisprachig ES–EN, wichtigste Erkenntnisse, Schlüsselwörter',
     's03.ttl':'Einleitung',       's03.dsc':'Zeitleiste 2019–2025, Studienziele',
     's04.ttl':'Methodik',         's04.dsc':'CO2-Formel, GPU-Spezifikationen, PUE, R²-Validierung',
-    's05.ttl':'Ergebnisse',       's05.dsc':'30+ Modelle · 100× Unterschied · 90× Geografie',
+    's05.ttl':'Ergebnisse',       's05.dsc':'27 Modelle · Maßstab ×9,3 · Geografie 90×',
     's06.ttl':'Wasserauswirkung','s06.dsc':'700.000 L GPT-3 · Krise Chile / Spanien / Texas',
     's07.ttl':'Elektroschrott',   's07.dsc':'1,2–5 Mt bis 2030 · Toxine · GPU 2–3 Jahre',
     's08.ttl':'Mineralien und Biodiversität','s08.dsc':'Kobalt, Lithium, Seltene Erden, Baotou, Ozeane',
@@ -680,7 +680,7 @@ const IDX_T = {
     's02.ttl':'Riassunto / Abstract','s02.dsc':'Bilingue ES–EN, risultati chiave, parole chiave',
     's03.ttl':'Introduzione',     's03.dsc':'Cronologia 2019–2025, obiettivi dello studio',
     's04.ttl':'Metodologia',      's04.dsc':'Formula CO2, specifiche GPU, PUE, validazione R²',
-    's05.ttl':'Risultati',        's05.dsc':'30+ modelli · differenza 100× · geografia 90×',
+    's05.ttl':'Risultati',        's05.dsc':'27 modelli · scala ×9,3 · geografia 90×',
     's06.ttl':'Impatto Idrico',   's06.dsc':'700K L GPT-3 · crisi Cile / Spagna / Texas',
     's07.ttl':'Rifiuti Elettronici','s07.dsc':'1,2–5 Mt entro il 2030 · tossine · GPU 2–3 anni',
     's08.ttl':'Minerali e Biodiversità','s08.dsc':'Cobalto, litio, terre rare, Baotou, oceani',
@@ -713,7 +713,7 @@ const IDX_T = {
     's02.ttl':'Ringkasan / Abstract','s02.dsc':'Dwibahasa ES–EN, temuan utama, kata kunci',
     's03.ttl':'Pendahuluan',      's03.dsc':'Garis waktu 2019–2025, tujuan studi',
     's04.ttl':'Metodologi',       's04.dsc':'Formula CO2, spesifikasi GPU, PUE, validasi R²',
-    's05.ttl':'Hasil',            's05.dsc':'30+ model · perbedaan 100× · geografi 90×',
+    's05.ttl':'Hasil',            's05.dsc':'27 model · skala ×9,3 · geografi 90×',
     's06.ttl':'Dampak Air',       's06.dsc':'700 ribu L GPT-3 · krisis Cile / Spanyol / Texas',
     's07.ttl':'Limbah Elektronik','s07.dsc':'1,2–5 Mt hingga 2030 · racun · GPU 2–3 tahun',
     's08.ttl':'Mineral dan Keanekaragaman Hayati','s08.dsc':'Kobalt, litium, tanah jarang, Baotou, samudra',

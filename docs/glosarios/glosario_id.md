@@ -40,7 +40,7 @@
 | Tierras raras | Tanah jarang |
 
 ## Notas de estilo
-- Números, fórmulas, unidades (kg CO₂, R²=0.89, <6%, litros, TWh) → **NUNCA se traducen ni reformatean**.
+- Números, fórmulas, unidades (kg CO₂, R²=0.56, <0.5%, litros, TWh) → **NUNCA se traducen ni reformatean**.
 - Nombres propios de autores/estudios citados (Strubell et al., Patterson, Luccioni, IEA, Nature Comp. Sci.) → **se mantienen exactamente igual**.
 - Rutas de archivo (`../assets/...`), clases CSS, IDs → **se mantienen intactas**.
 - Nota de traducción a insertar en cada página (excepto ES/EN): *"Terjemahan dari naskah asli berbahasa Spanyol/Inggris yang telah diverifikasi. Jika terdapat perbedaan, naskah asli yang berlaku."*
