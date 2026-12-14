@@ -143,18 +143,18 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
     <table class="results">
       <thead><tr><th>模型</th><th>公司</th><th>参数量</th><th>硬件</th><th>估算CO₂ (kg)</th><th>类型</th></tr></thead>
       <tbody>
-        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.76万亿（MoE）</td><td>~25,000× H100</td><td class="em-vhi">1,820,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>GPT-4</strong></td><td>OpenAI/Microsoft</td><td>~1.8万亿（MoE）</td><td>~25,000× A100</td><td class="em-vhi">1,820,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
         <tr><td><strong>GPT-3</strong></td><td>OpenAI/Microsoft</td><td>1750亿</td><td>~10,000× V100</td><td class="em-vhi">552,100</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
         <tr><td><strong>PaLM (540B)</strong></td><td>Google</td><td>3400亿</td><td>6,144× TPU v4</td><td class="em-hi">271,430</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56万亿</td><td>~16,000× TPU v5e</td><td class="em-vhi">1,100,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Gemini Ultra</strong></td><td>Google</td><td>~1.56万亿</td><td>N/D</td><td class="em-vhi">1,100,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
         <tr><td><strong>LLaMA 3 (70B)</strong></td><td>Meta AI</td><td>700亿</td><td>~16,000× H100</td><td class="em-vhi">1,900,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
         <tr><td><strong>LLaMA 3 (8B)</strong></td><td>Meta AI</td><td>80亿</td><td>~2,048× H100</td><td class="em-hi">390,000</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>未公开（估计~520亿）</td><td>~4,096× H100</td><td class="em-mid">54,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>未公开（估计~100亿）</td><td>~1,024× H100</td><td class="em-lo">18,200*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>73亿</td><td>~512× A100</td><td class="em-vlo">4,800*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude 3 Opus</strong></td><td>Anthropic</td><td>未公开</td><td>N/D</td><td class="em-mid">54,000*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Claude Sonnet</strong></td><td>Anthropic</td><td>未公开</td><td>N/D</td><td class="em-lo">18,200*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>Mistral 7B</strong></td><td>Mistral AI</td><td>73亿</td><td>N/D</td><td class="em-vlo">4,800*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
         <tr><td><strong>BERT (base)</strong></td><td>Google</td><td>1.1亿</td><td>64× V100</td><td class="em-vlo">652</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>15亿</td><td>32× V100</td><td class="em-vlo">78*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
-        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~50亿</td><td>~4,096× A100</td><td class="em-hi">89,000*</td><td><span class="cat-tag ct-vis">图像</span></td></tr>
+        <tr><td><strong>GPT-2 (XL)</strong></td><td>OpenAI</td><td>15亿</td><td>32× TPU v3</td><td class="em-vlo">78*</td><td><span class="cat-tag ct-llm">LLM</span></td></tr>
+        <tr><td><strong>DALL-E 3</strong></td><td>OpenAI/Microsoft</td><td>~50亿</td><td>N/D</td><td class="em-hi">89,000*</td><td><span class="cat-tag ct-vis">图像</span></td></tr>
         <tr><td><strong>Stable Diffusion XL</strong></td><td>Stability AI</td><td>35亿</td><td>~256× A100</td><td class="em-mid">8,600*</td><td><span class="cat-tag ct-vis">图像</span></td></tr>
         <tr><td><strong>Midjourney v6</strong></td><td>Midjourney</td><td>未公开</td><td>未公开（估算）</td><td class="em-hi">~120,000*</td><td><span class="cat-tag ct-vis">图像</span></td></tr>
         <tr><td><strong>DeepSeek-R1 (671B)</strong></td><td>DeepSeek</td><td>6710亿（MoE）</td><td>~2,048× H800</td><td class="em-mid">58,000*</td><td><span class="cat-tag ct-spec">推理</span></td></tr>
@@ -163,7 +163,7 @@ table.results tr:hover td{background:rgba(39,174,96,0.1);}
     </table>
   </div>
 
-  <div class="source-note"><strong>方法论说明：</strong> 自行估算：标有星号的行没有公布官方数据。其余数据来自Strubell等人（2019）、Patterson等人（2021）、Chowdhery等人（2022）以及Meta AI（2024）。N/D值反映了该行业的信息不透明性。</div>
+  <div class="source-note"><strong>方法论说明：</strong> 自行估算：标有星号的行没有公布官方数据。其余数据来自Strubell等人（2019）、Patterson等人（2021）、Chowdhery等人（2022）以及Meta AI（2024）。N/D值反映了该行业的信息不透明性。 GPT-4: SemiAnalysis (2023); DeepSeek: DeepSeek-AI (2024).</div>
 
   <div class="sh"><span class="sh-num">2.2</span>比较可视化：按排放量划分的模型</div>
 
