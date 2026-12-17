@@ -6,7 +6,7 @@ abstract: >-
   A comprehensive scientific framework for quantifying the environmental impact
   of AI models across five dimensions: carbon emissions, water consumption,
   electronic waste, critical minerals, and biodiversity. The methodology
-  introduces a validated formula (R²=0.56, formula reproduces 12 published figures with 0.09% mean error) applied
+  introduces a validated formula (R²=0.56, formula reproduces 13 published figures with 0.08% mean error) applied
   to 27 AI models, alongside a public interactive calculator with three
   modules — Training, Inference, and Carbon ROI. Both the paper and the
   companion calculator are available in 14 languages (Spanish, English,

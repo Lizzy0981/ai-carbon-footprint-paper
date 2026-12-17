@@ -10,7 +10,7 @@
 [![Languages](https://img.shields.io/badge/Paper-14_idiomas-purple?style=for-the-badge&logo=googletranslate)](#-idiomas--languages)
 [![License](https://img.shields.io/badge/Licencia-CC_BY--NC_4.0-yellow?style=for-the-badge&logo=creativecommons)](LICENSE)
 
-Marco científico integral que cuantifica el impacto ambiental de los modelos de inteligencia artificial en **cinco dimensiones**: carbono, agua, residuos electrónicos, minerales críticos y biodiversidad — con **validación empírica** (R²=0.56, fórmula reproduce 12 cifras oficiales con error medio 0.09 %) y una **calculadora pública interactiva** con 3 módulos, disponible en 14 idiomas.
+Marco científico integral que cuantifica el impacto ambiental de los modelos de inteligencia artificial en **cinco dimensiones**: carbono, agua, residuos electrónicos, minerales críticos y biodiversidad — con **validación empírica** (R²=0.56, fórmula reproduce 13 cifras oficiales con error medio 0.08 %) y una **calculadora pública interactiva** con 3 módulos, disponible en 14 idiomas.
 
 📥 **Leer o descargar el paper completo (PDF, visor de Adobe Acrobat, 14 idiomas):** https://lizzy0981.github.io/ai-carbon-footprint-paper/viewer.html — se abre en el idioma del navegador; añade `?lang=es`, `?lang=en`, etc. para elegir uno.
 
@@ -27,7 +27,7 @@ Marco científico integral que cuantifica el impacto ambiental de los modelos de
 📊 │                                                                      │ 📊
 🌍 │  🇪🇸🇺🇸🇫🇷🇵🇹🇩🇪🇮🇹🇷🇺🇹🇷🇸🇦🇮🇱🇯🇵🇰🇷🇨🇳🇮🇩  14 idiomas · 13 secciones · 63 referencias  │ 🌍
 💧 │  🌫️ Carbono · 💧 Agua · 🗑️ E-Waste · ⛏️ Minerales · 🌱 Biodiversidad│ 💧
-🧮 │  R²=0.56 · error 0.09 %  ·  Calculadora pública en 14 idiomas          │ 🧮
+🧮 │  R²=0.56 · error 0.08 %  ·  Calculadora pública en 14 idiomas          │ 🧮
 📈 │  15 gráficos animados · Chart.js · scroll-reveal en las 182 páginas │ 📈
 🌈 └──────────────────────────────────────────────────────────────────────┘ 🌈
 ```
@@ -105,7 +105,7 @@ Agua (L)  = Energía (kWh) × 1.8 L/kWh    [Li et al., UC Riverside, 2023]
 ### 📊 **Validación Empírica**
 ```
 📈 Correlación (R²):        0.56  (p < 0.001, 27 modelos con CO₂ publicado; 0.74 en modelos densos)
-🎯 Error promedio:          0.09 % (máx. 0.45 %) al reproducir 12 cifras oficiales con sus insumos publicados
+🎯 Error promedio:          0.08 % (máx. 0.45 %) al reproducir 12 cifras oficiales con sus insumos publicados
 🤖 Modelos analizados:      27   (LLMs, visión, especializados)
 🌍 Validado con:           cifras publicadas por Meta, Google, Patterson et al., BigScience y BigCode
 ```
@@ -232,7 +232,7 @@ Este repositorio incluye un archivo [`CITATION.cff`](CITATION.cff) — GitHub ge
 ## 🔮 Roadmap
 
 ### ✅ **Completado — v1.0.0 · Desarrollado en marzo 2026**
-- [x] 📐 Validación con 27 modelos publicados (R²=0.56) y fórmula reproducida con error medio 0.09 %
+- [x] 📐 Validación con 27 modelos publicados (R²=0.56) y fórmula reproducida con error medio 0.08 %
 - [x] 📊 Análisis de 27 modelos de IA (LLMs, visión, especializados)
 - [x] 💧 Integración del impacto hídrico (nueva dimensión 2025)
 - [x] 🗑️ Integración de residuos electrónicos y economía circular
@@ -325,7 +325,7 @@ Este trabajo se construye sobre la investigación fundacional de:
 
 ```
 🌿 ┌──────────────────────────────────────────────────────────────────┐ 🌿
-📄 │           🔬 SCIENTIFICALLY VALIDATED — R²=0.56 · 0.09% ERROR 🔬   │ 📄
+📄 │           🔬 SCIENTIFICALLY VALIDATED — R²=0.56 · 0.08% ERROR 🔬   │ 📄
 🌍 │           14 LANGUAGES · ES/EN ORIGINALS — 13 SECTIONS EACH      │ 🌍
 📊 │            27 MODELS ANALYZED · 63 VERIFIED REFERENCES         │ 📊
 💧 │        5 DIMENSIONS — CARBON · WATER · E-WASTE · MINERALS       │ 💧
